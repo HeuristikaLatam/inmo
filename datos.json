@@ -1,5 +1,5 @@
 {
-  "generado": "2026-11-28T17:26:18.156213+00:00",
+  "generado": "2026-11-29T00:57:28.568857+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
@@ -49,30 +49,26 @@
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Socovesa agudiza sus pérdidas y sufre una fuerte caída en sus ingresos ante menor venta de viviendas",
-      "link": "http://www.df.cl/empresas/construccion/socovesa-agudiza-sus-perdidas-y-sufre-una-fuerte-caida-en-sus-ingresos-ante",
-      "fecha": "Fri, 27 Nov 2026 16:27:49 GMT",
+      "titulo": "La columna de J.J Jinks: El Club",
+      "link": "http://www.df.cl/df-mas/opinion/la-columna-de-j-j-jinks-el-club",
+      "fecha": "Sat, 28 Nov 2026 11:27:00 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Guía de Ocio: Gordon y la ruda historia política de Argentina",
-      "link": "http://www.df.cl/df-mas/capital/cultura/guia-de-ocio-gordon-y-la-ruda-historia-politica-de-argentina",
-      "fecha": "Sat, 28 Nov 2026 01:45:50 GMT",
+      "titulo": "La versión chilena de Hims & Hers que respaldó Tantauco ventures ganó el MAS Pitch 2026",
+      "link": "http://www.df.cl/df-mas/punto-de-partida/la-version-chilena-de-hims-hers-que-respaldo-tantauco-ventures-gano-el",
+      "fecha": "Sat, 28 Nov 2026 11:08:25 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Mercados: la semana en datos",
-      "link": "http://www.df.cl/senal-df/senales-financieras/mercados-la-semana-en-datos-0",
-      "fecha": "Sat, 28 Nov 2026 00:01:52 GMT",
+      "titulo": "De las acciones de Apple al cable cortado en Cerro Castillo: Nuevo libro revela desconocidas historias de Piñera",
+      "link": "http://www.df.cl/df-mas/politica/de-las-acciones-de-apple-al-cable-cortado-en-cerro-castillo-nuevo-libro",
+      "fecha": "Sat, 28 Nov 2026 11:02:23 GMT",
       "fuente": "Diario Financiero"
     }
   ],
   "historial": {
     "uf": [
-      {
-        "fecha": "2026-08-30",
-        "valor": 40872.45
-      },
       {
         "fecha": "2026-08-31",
         "valor": 40873.77
@@ -428,13 +424,13 @@
       {
         "fecha": "2026-11-28",
         "valor": 41426.11
+      },
+      {
+        "fecha": "2026-11-29",
+        "valor": 41426.11
       }
     ],
     "dolar": [
-      {
-        "fecha": "2026-08-30",
-        "valor": 925.25
-      },
       {
         "fecha": "2026-08-31",
         "valor": 929.18
@@ -790,13 +786,13 @@
       {
         "fecha": "2026-11-28",
         "valor": 1037.91
+      },
+      {
+        "fecha": "2026-11-29",
+        "valor": 1037.91
       }
     ],
     "tpm": [
-      {
-        "fecha": "2026-08-30",
-        "valor": 4.5
-      },
       {
         "fecha": "2026-08-31",
         "valor": 4.5
@@ -1151,15 +1147,15 @@
       },
       {
         "fecha": "2026-11-28",
+        "valor": 4.5
+      },
+      {
+        "fecha": "2026-11-29",
         "valor": 4.5
       }
     ],
     "tasa_hipotecaria": [
       {
-        "fecha": "2026-08-30",
-        "valor": 4.3
-      },
-      {
         "fecha": "2026-08-31",
         "valor": 4.3
       },
@@ -1513,6 +1509,10 @@
       },
       {
         "fecha": "2026-11-28",
+        "valor": 4.44
+      },
+      {
+        "fecha": "2026-11-29",
         "valor": 4.44
       }
     ]
@@ -1520,10 +1520,10 @@
   "dato_remarcable": {
     "indicador": "uf",
     "nombre": "la UF",
-    "cambio_pct": 0.03,
-    "score": 2.209,
+    "cambio_pct": 0.0,
+    "score": 1.81,
     "modo": "zscore",
     "valor_actual": 41426.11,
-    "fecha": "2026-11-28"
+    "fecha": "2026-11-29"
   }
 }
