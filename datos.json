@@ -1,11 +1,11 @@
 {
-  "generado": "2026-11-29T01:46:02.635458+00:00",
+  "generado": "2026-11-29T16:38:13.047022+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
       "unidad": "Pesos",
-      "valor": 41426.11,
-      "fecha": "2026-11-28T03:00:00.000Z"
+      "valor": 41433,
+      "fecha": "2026-11-29T03:00:00.000Z"
     },
     "dolar": {
       "nombre": "Dólar observado",
@@ -49,21 +49,21 @@
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "La columna de J.J Jinks: El Club",
-      "link": "http://www.df.cl/df-mas/opinion/la-columna-de-j-j-jinks-el-club",
-      "fecha": "Sat, 28 Nov 2026 11:27:00 GMT",
-      "fuente": "Diario Financiero"
+      "titulo": "Crystal Palace sufrió nueva derrota y sigue hundiéndose en Premier: Darío Osorio sumó minutos",
+      "link": "https://www.biobiochile.cl/noticias/deportes/futbol-internacional/chilenos-en-el-exterior/2026/11/29/premier-league-crystal-palace-dario-osorio-goleado-y-colista.shtml",
+      "fecha": "Sun, 29 Nov 2026 16:15:48 +0000",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "La versión chilena de Hims & Hers que respaldó Tantauco ventures ganó el MAS Pitch 2026",
-      "link": "http://www.df.cl/df-mas/punto-de-partida/la-version-chilena-de-hims-hers-que-respaldo-tantauco-ventures-gano-el",
-      "fecha": "Sat, 28 Nov 2026 11:08:25 GMT",
-      "fuente": "Diario Financiero"
+      "titulo": "Grupo de menores protagonizan portonazo frente a nueva vivienda del expresidente Boric en San Miguel",
+      "link": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/11/29/grupo-de-menores-protagonizan-portonazo-frente-a-nueva-vivienda-del-expresidente-boric-en-san-miguel.shtml",
+      "fecha": "Sun, 29 Nov 2026 15:36:22 +0000",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "De las acciones de Apple al cable cortado en Cerro Castillo: Nuevo libro revela desconocidas historias de Piñera",
-      "link": "http://www.df.cl/df-mas/politica/de-las-acciones-de-apple-al-cable-cortado-en-cerro-castillo-nuevo-libro",
-      "fecha": "Sat, 28 Nov 2026 11:02:23 GMT",
+      "titulo": "Ministro del Trabajo anuncia paquete de medidas para reactivar el empleo",
+      "link": "http://www.df.cl/economia-y-politica/politica/ministro-del-trabajo-anuncia-paquete-de-medidas-para-reactivar-el-empleo",
+      "fecha": "Sun, 29 Nov 2026 15:09:38 GMT",
       "fuente": "Diario Financiero"
     }
   ],
@@ -427,7 +427,7 @@
       },
       {
         "fecha": "2026-11-29",
-        "valor": 41426.11
+        "valor": 41433
       }
     ],
     "dolar": [
@@ -1518,12 +1518,12 @@
     ]
   },
   "dato_remarcable": {
-    "indicador": "uf",
-    "nombre": "la UF",
+    "indicador": "dolar",
+    "nombre": "el dólar",
     "cambio_pct": 0.0,
-    "score": 1.81,
+    "score": 0.204,
     "modo": "zscore",
-    "valor_actual": 41426.11,
+    "valor_actual": 1037.91,
     "fecha": "2026-11-29"
   }
 }
