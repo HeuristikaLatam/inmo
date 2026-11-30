@@ -1,5 +1,5 @@
 {
-  "generado": "2026-11-29T17:33:14.328428+00:00",
+  "generado": "2026-11-30T01:42:42.677479+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
@@ -49,30 +49,26 @@
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Crystal Palace sufrió nueva derrota y sigue hundiéndose en Premier: Darío Osorio sumó minutos",
-      "link": "https://www.biobiochile.cl/noticias/deportes/futbol-internacional/chilenos-en-el-exterior/2026/11/29/premier-league-crystal-palace-dario-osorio-goleado-y-colista.shtml",
-      "fecha": "Sun, 29 Nov 2026 16:15:48 +0000",
-      "fuente": "BioBioChile"
+      "titulo": "Salmones Aysén se suma a la puja para adquirir Ventisqueros, filial chilena del grupo alemán Schörghuber",
+      "link": "http://www.df.cl/empresas/industria/salmones-aysen-se-suma-a-la-puja-para-adquirir-ventisqueros-filial-chilena",
+      "fecha": "Mon, 30 Nov 2026 00:35:04 GMT",
+      "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Grupo de menores protagonizan portonazo frente a nueva vivienda del expresidente Boric en San Miguel",
-      "link": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/11/29/grupo-de-menores-protagonizan-portonazo-frente-a-nueva-vivienda-del-expresidente-boric-en-san-miguel.shtml",
-      "fecha": "Sun, 29 Nov 2026 15:36:22 +0000",
-      "fuente": "BioBioChile"
+      "titulo": "La derecha alcanza el poder en España: Núñez Feijóo podrá gobernar con mayoría absoluta junto a Vox y Sánchez reconoce la derrota",
+      "link": "http://www.df.cl/internacional/politica/la-derecha-alcanza-mayoria-absoluta-en-espana-con-el-20-escrutado",
+      "fecha": "Sun, 29 Nov 2026 23:14:37 GMT",
+      "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Ministro del Trabajo anuncia paquete de medidas para reactivar el empleo",
-      "link": "http://www.df.cl/economia-y-politica/politica/ministro-del-trabajo-anuncia-paquete-de-medidas-para-reactivar-el-empleo",
-      "fecha": "Sun, 29 Nov 2026 15:09:38 GMT",
+      "titulo": "Jornada electoral en España: sondeo de RTVE da como ganador al Partido Popular con mayoría absoluta con Vox",
+      "link": "http://www.df.cl/jornada-electoral-en-espana-sondeos-dan-como-ganador-al-partido-popular",
+      "fecha": "Sun, 29 Nov 2026 19:38:10 GMT",
       "fuente": "Diario Financiero"
     }
   ],
   "historial": {
     "uf": [
-      {
-        "fecha": "2026-08-31",
-        "valor": 40873.77
-      },
       {
         "fecha": "2026-09-01",
         "valor": 40875.09
@@ -428,13 +424,13 @@
       {
         "fecha": "2026-11-29",
         "valor": 41433
+      },
+      {
+        "fecha": "2026-11-30",
+        "valor": 41433
       }
     ],
     "dolar": [
-      {
-        "fecha": "2026-08-31",
-        "valor": 929.18
-      },
       {
         "fecha": "2026-09-01",
         "valor": 933.4
@@ -790,13 +786,13 @@
       {
         "fecha": "2026-11-29",
         "valor": 1037.91
+      },
+      {
+        "fecha": "2026-11-30",
+        "valor": 1037.91
       }
     ],
     "tpm": [
-      {
-        "fecha": "2026-08-31",
-        "valor": 4.5
-      },
       {
         "fecha": "2026-09-01",
         "valor": 4.5
@@ -1151,15 +1147,15 @@
       },
       {
         "fecha": "2026-11-29",
+        "valor": 4.5
+      },
+      {
+        "fecha": "2026-11-30",
         "valor": 4.5
       }
     ],
     "tasa_hipotecaria": [
       {
-        "fecha": "2026-08-31",
-        "valor": 4.3
-      },
-      {
         "fecha": "2026-09-01",
         "valor": 4.3
       },
@@ -1514,16 +1510,20 @@
       {
         "fecha": "2026-11-29",
         "valor": 4.44
+      },
+      {
+        "fecha": "2026-11-30",
+        "valor": 4.44
       }
     ]
   },
   "dato_remarcable": {
-    "indicador": "dolar",
-    "nombre": "el dólar",
+    "indicador": "uf",
+    "nombre": "la UF",
     "cambio_pct": 0.0,
-    "score": 0.204,
+    "score": 1.849,
     "modo": "zscore",
-    "valor_actual": 1037.91,
-    "fecha": "2026-11-29"
+    "valor_actual": 41433,
+    "fecha": "2026-11-30"
   }
 }
