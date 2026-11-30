@@ -1,23 +1,23 @@
 {
-  "generado": "2026-11-30T02:20:35.999504+00:00",
+  "generado": "2026-11-30T20:39:54.082448+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
       "unidad": "Pesos",
-      "valor": 41433,
-      "fecha": "2026-11-29T03:00:00.000Z"
+      "valor": 41439.89,
+      "fecha": "2026-11-30T03:00:00.000Z"
     },
     "dolar": {
       "nombre": "Dólar observado",
       "unidad": "Pesos",
-      "valor": 1037.91,
-      "fecha": "2026-11-27T03:00:00.000Z"
+      "valor": 1033.62,
+      "fecha": "2026-11-30T03:00:00.000Z"
     },
     "tpm": {
       "nombre": "Tasa Política Monetaria (TPM)",
       "unidad": "Porcentaje",
       "valor": 4.5,
-      "fecha": "2026-11-27T03:00:00.000Z"
+      "fecha": "2026-11-30T03:00:00.000Z"
     }
   },
   "tasa_hipotecaria": {
@@ -31,40 +31,46 @@
   },
   "titulares": [
     {
-      "titulo": "Dólar al alza: qué diferencia el momento actual del año 2022 y por qué, por ahora, no es necesaria una intervención del Banco Central",
-      "link": "http://www.df.cl/senal-df/factor-economico/dolar-al-alza-que-diferencia-el-momento-actual-del-2022-y-por-que-por",
-      "fecha": "Fri, 27 Nov 2026 23:17:21 GMT",
+      "titulo": "Dólar cierra plano este lunes, pero sube más de $ 40 en noviembre y anota su racha de alzas mensuales más larga desde 2021",
+      "link": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-buzh4",
+      "fecha": "Mon, 30 Nov 2026 19:19:39 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Inmobiliaria Galilea deberá indemnizar a propietarios y reparar viviendas de barrio rancagüino tras dictamen judicial",
-      "link": "http://www.df.cl/regiones/o-higgins/empresas/inmobiliaria-galilea-debera-indemnizar-a-propietarios-y-reparar-viviendas",
-      "fecha": "Fri, 27 Nov 2026 21:03:41 GMT",
+      "titulo": "Para el olvido: el cobre cierra en noviembre su peor mes en más de 15 años y el fortalecimiento del dólar añade presión al metal",
+      "link": "http://www.df.cl/mercados/commodities/para-el-olvido-el-cobre-cierra-en-octubre-su-peor-mes-en-mas-de-15-anos-y",
+      "fecha": "Mon, 30 Nov 2026 19:59:33 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Dólar cierra a la baja y pierde los $ 1.040 mientras el cobre amplía su recuperación tras el apoyo de China a sus mercados",
-      "link": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-xdnjh",
-      "fecha": "Fri, 27 Nov 2026 19:10:37 GMT",
+      "titulo": "Banco Central por Fonavi: “Un deducible demasiado bajo no alinearía adecuadamente los incentivos”",
+      "link": "http://www.df.cl/mercados/fondos-de-inversion/banco-central-por-fonavi-un-deducible-demasiado-bajo-no-alinearia",
+      "fecha": "Mon, 30 Nov 2026 18:33:40 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Salmones Aysén se suma a la puja para adquirir Ventisqueros, filial chilena del grupo alemán Schörghuber",
-      "link": "http://www.df.cl/empresas/industria/salmones-aysen-se-suma-a-la-puja-para-adquirir-ventisqueros-filial-chilena",
-      "fecha": "Mon, 30 Nov 2026 00:35:04 GMT",
+      "titulo": "Traders ven subida de tasas en bonos nominales tras débil peso",
+      "link": "http://www.df.cl/mercados/renta-fija/traders-ven-subida-de-tasas-en-bonos-nominales-tras-debil-peso",
+      "fecha": "Mon, 30 Nov 2026 14:37:10 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "La derecha alcanza el poder en España: Núñez Feijóo podrá gobernar con mayoría absoluta junto a Vox y Sánchez reconoce la derrota",
-      "link": "http://www.df.cl/internacional/politica/la-derecha-alcanza-mayoria-absoluta-en-espana-con-el-20-escrutado",
-      "fecha": "Sun, 29 Nov 2026 23:14:37 GMT",
+      "titulo": "El repunte en los mercados se modera pero desafía al rally del dólar",
+      "link": "http://www.df.cl/primer-click/el-repunte-se-modera-pero-desafia-al-rally-del-dolar",
+      "fecha": "Mon, 30 Nov 2026 10:45:03 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Jornada electoral en España: sondeo de RTVE da como ganador al Partido Popular con mayoría absoluta con Vox",
-      "link": "http://www.df.cl/jornada-electoral-en-espana-sondeos-dan-como-ganador-al-partido-popular",
-      "fecha": "Sun, 29 Nov 2026 19:38:10 GMT",
+      "titulo": "Banco Central se encamina a cumplir un año sin mover la tasa y el mercado se divide sobre su próximo paso",
+      "link": "http://www.df.cl/economia-y-politica/banco-central-se-encamina-a-cumplir-un-ano-sin-mover-la-tasa-y-el-mercado",
+      "fecha": "Mon, 30 Nov 2026 11:46:35 GMT",
       "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Vale Roth anunció el nacimiento de su tercer hijo mientras el padre sufrió complicación médica",
+      "link": "https://www.biobiochile.cl/noticias/espectaculos-y-tv/celebridades/2026/11/30/vale-roth-anuncio-el-nacimiento-de-su-tercer-hijo-mientras-el-padre-sufrio-complicacion-medica.shtml",
+      "fecha": "Mon, 30 Nov 2026 20:33:50 +0000",
+      "fuente": "BioBioChile"
     }
   ],
   "historial": {
@@ -427,7 +433,7 @@
       },
       {
         "fecha": "2026-11-30",
-        "valor": 41433
+        "valor": 41439.89
       }
     ],
     "dolar": [
@@ -789,7 +795,7 @@
       },
       {
         "fecha": "2026-11-30",
-        "valor": 1037.91
+        "valor": 1033.62
       }
     ],
     "tpm": [
@@ -1518,12 +1524,12 @@
     ]
   },
   "dato_remarcable": {
-    "indicador": "uf",
-    "nombre": "la UF",
-    "cambio_pct": 0.0,
-    "score": 1.849,
+    "indicador": "dolar",
+    "nombre": "el dólar",
+    "cambio_pct": -0.41,
+    "score": 0.857,
     "modo": "zscore",
-    "valor_actual": 41433,
+    "valor_actual": 1033.62,
     "fecha": "2026-11-30"
   }
 }
