@@ -1,23 +1,23 @@
 {
-  "generado": "2026-11-30T22:13:40.048892+00:00",
+  "generado": "2026-12-01T09:09:54.636937+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
       "unidad": "Pesos",
-      "valor": 41439.89,
-      "fecha": "2026-11-30T03:00:00.000Z"
+      "valor": 41446.78,
+      "fecha": "2026-12-01T03:00:00.000Z"
     },
     "dolar": {
       "nombre": "Dólar observado",
       "unidad": "Pesos",
-      "valor": 1033.62,
-      "fecha": "2026-11-30T03:00:00.000Z"
+      "valor": 1034.97,
+      "fecha": "2026-12-01T03:00:00.000Z"
     },
     "tpm": {
       "nombre": "Tasa Política Monetaria (TPM)",
       "unidad": "Porcentaje",
       "valor": 4.5,
-      "fecha": "2026-11-30T03:00:00.000Z"
+      "fecha": "2026-12-01T03:00:00.000Z"
     }
   },
   "tasa_hipotecaria": {
@@ -30,6 +30,24 @@
     }
   },
   "titulares": [
+    {
+      "titulo": "Cuando tener razón ya no es suficiente",
+      "link": "http://www.df.cl/opinion/columnistas/axel-christensen/cuando-tener-razon-ya-no-es-suficiente",
+      "fecha": "Mon, 30 Nov 2026 23:14:15 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Fonavi y la crisis de vivienda: un problema extraordinario requiere herramientas extraordinarias",
+      "link": "http://www.df.cl/opinion/columnistas/fonavi-y-la-crisis-de-vivienda-un-problema-extraordinario-requiere",
+      "fecha": "Mon, 30 Nov 2026 23:17:47 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Octubre rojo: bajas en la minería y en manufactura anticipan una nueva caída de la actividad económica",
+      "link": "http://www.df.cl/economia-y-politica/macro/malas-cifras-de-industria-y-mineria-anticipan-una-nueva-caida-de-la",
+      "fecha": "Mon, 30 Nov 2026 23:21:30 GMT",
+      "fuente": "Diario Financiero"
+    },
     {
       "titulo": "Dólar cierra plano este lunes, pero sube más de $ 40 en noviembre y anota su racha de alzas mensuales más larga desde 2021",
       "link": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-buzh4",
@@ -47,38 +65,10 @@
       "link": "http://www.df.cl/mercados/fondos-de-inversion/banco-central-por-fonavi-un-deducible-demasiado-bajo-no-alinearia",
       "fecha": "Mon, 30 Nov 2026 18:33:40 GMT",
       "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Traders ven subida de tasas en bonos nominales tras débil peso",
-      "link": "http://www.df.cl/mercados/renta-fija/traders-ven-subida-de-tasas-en-bonos-nominales-tras-debil-peso",
-      "fecha": "Mon, 30 Nov 2026 14:37:10 GMT",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "El repunte en los mercados se modera pero desafía al rally del dólar",
-      "link": "http://www.df.cl/primer-click/el-repunte-se-modera-pero-desafia-al-rally-del-dolar",
-      "fecha": "Mon, 30 Nov 2026 10:45:03 GMT",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Banco Central se encamina a cumplir un año sin mover la tasa y el mercado se divide sobre su próximo paso",
-      "link": "http://www.df.cl/economia-y-politica/banco-central-se-encamina-a-cumplir-un-ano-sin-mover-la-tasa-y-el-mercado",
-      "fecha": "Mon, 30 Nov 2026 11:46:35 GMT",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Será su debut en UFC 335: Cristopher Ewert participará de pelea estelar en Las Vegas ante Damian Pinas",
-      "link": "https://www.biobiochile.cl/noticias/deportes/mas-deportes/2026/11/30/sera-su-debut-en-ufc-335-cristopher-ewert-participara-de-pelea-estelar-en-las-vegas-ante-damian-pinas.shtml",
-      "fecha": "Mon, 30 Nov 2026 21:16:47 +0000",
-      "fuente": "BioBioChile"
     }
   ],
   "historial": {
     "uf": [
-      {
-        "fecha": "2026-09-01",
-        "valor": 40875.09
-      },
       {
         "fecha": "2026-09-02",
         "valor": 40876.41
@@ -434,13 +424,13 @@
       {
         "fecha": "2026-11-30",
         "valor": 41439.89
+      },
+      {
+        "fecha": "2026-12-01",
+        "valor": 41446.78
       }
     ],
     "dolar": [
-      {
-        "fecha": "2026-09-01",
-        "valor": 933.4
-      },
       {
         "fecha": "2026-09-02",
         "valor": 936.86
@@ -796,13 +786,13 @@
       {
         "fecha": "2026-11-30",
         "valor": 1033.62
+      },
+      {
+        "fecha": "2026-12-01",
+        "valor": 1034.97
       }
     ],
     "tpm": [
-      {
-        "fecha": "2026-09-01",
-        "valor": 4.5
-      },
       {
         "fecha": "2026-09-02",
         "valor": 4.5
@@ -1157,15 +1147,15 @@
       },
       {
         "fecha": "2026-11-30",
+        "valor": 4.5
+      },
+      {
+        "fecha": "2026-12-01",
         "valor": 4.5
       }
     ],
     "tasa_hipotecaria": [
       {
-        "fecha": "2026-09-01",
-        "valor": 4.3
-      },
-      {
         "fecha": "2026-09-02",
         "valor": 4.3
       },
@@ -1520,16 +1510,20 @@
       {
         "fecha": "2026-11-30",
         "valor": 4.44
+      },
+      {
+        "fecha": "2026-12-01",
+        "valor": 4.44
       }
     ]
   },
   "dato_remarcable": {
-    "indicador": "dolar",
-    "nombre": "el dólar",
-    "cambio_pct": -0.41,
-    "score": 0.857,
+    "indicador": "uf",
+    "nombre": "la UF",
+    "cambio_pct": 0.02,
+    "score": 0.13,
     "modo": "zscore",
-    "valor_actual": 1033.62,
-    "fecha": "2026-11-30"
+    "valor_actual": 41446.78,
+    "fecha": "2026-12-01"
   }
 }
