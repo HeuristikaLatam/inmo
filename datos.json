@@ -1,23 +1,23 @@
 {
-  "generado": "2026-12-02T06:42:25.529663+00:00",
+  "generado": "2026-12-03T09:38:51.071312+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
       "unidad": "Pesos",
-      "valor": 41453.67,
-      "fecha": "2026-12-02T03:00:00.000Z"
+      "valor": 41460.56,
+      "fecha": "2026-12-03T03:00:00.000Z"
     },
     "dolar": {
       "nombre": "Dólar observado",
       "unidad": "Pesos",
-      "valor": 1031.93,
-      "fecha": "2026-12-02T03:00:00.000Z"
+      "valor": 1024.61,
+      "fecha": "2026-12-03T03:00:00.000Z"
     },
     "tpm": {
       "nombre": "Tasa Política Monetaria (TPM)",
       "unidad": "Porcentaje",
       "valor": 4.5,
-      "fecha": "2026-12-02T03:00:00.000Z"
+      "fecha": "2026-12-03T03:00:00.000Z"
     }
   },
   "tasa_hipotecaria": {
@@ -31,40 +31,58 @@
   },
   "titulares": [
     {
-      "titulo": "Fallece Warren Buffett, \"el Oráculo de Omaha\", a los 96 años poniendo fin a una era en Wall Street",
-      "link": "http://www.df.cl/empresas/multinacionales/fallece-warren-buffett-el-oraculo-de-omaha-a-los-96-anos",
-      "fecha": "Wed, 02 Dec 2026 00:31:59 GMT",
+      "titulo": "Juan Andrés Camus, presidente de la Bolsa de Santiago: El legado de Buffett es “mirar las cosas a largo plazo y no buscar ganancias de la noche a la mañana”",
+      "link": "http://www.df.cl/mercados/bolsa-monedas/juan-andres-camus-presidente-de-la-bolsa-de-santiago-el-legado-de-buffett",
+      "fecha": "Wed, 02 Dec 2026 23:43:36 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Bolsa chilena frena su recuperación tras el débil Imacec de octubre y cifras que dieron impulso a las tasas en dólares",
-      "link": "http://www.df.cl/mercados/bolsa-monedas/bolsas-hoy-ujddd",
-      "fecha": "Tue, 01 Dec 2026 21:07:35 GMT",
+      "titulo": "Institucionalidad modelo del Banco Central",
+      "link": "http://www.df.cl/opinion/editorial/institucionalidad-modelo-del-banco-central",
+      "fecha": "Wed, 02 Dec 2026 23:37:46 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Presidenta del Banco Central, Rosanna Costa, sorprende y presenta su renuncia al Consejo, que se hará efectiva en febrero",
-      "link": "http://www.df.cl/economia-y-politica/macro/presidenta-del-banco-central-rosanna-costa-sorprende-y-presenta-su",
-      "fecha": "Tue, 01 Dec 2026 23:39:42 GMT",
+      "titulo": "Vivienda 2027: ¿recuperación?",
+      "link": "http://www.df.cl/opinion/columnistas/vivienda-2027-recuperacion",
+      "fecha": "Wed, 02 Dec 2026 23:35:47 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Dólar cierra con fuerte caída bajo los $ 1.030 tras los avances del cobre y el nuevo anuncio de ventas de la Dipres",
-      "link": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-c2r5k",
-      "fecha": "Tue, 01 Dec 2026 19:11:05 GMT",
+      "titulo": "Brasil pone fin a cinco años de crecimiento y aumenta la presión sobre el Banco Central y Lula",
+      "link": "http://www.df.cl/internacional/economia/brasil-pone-fin-a-cinco-anos-de-crecimiento-y-aumenta-la-presion-sobre-el",
+      "fecha": "Wed, 02 Dec 2026 21:57:07 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Serviu de Valparaíso advierte que plan regulador de Viña del Mar podría frenar la construcción de cerca de tres mil viviendas sociales",
-      "link": "http://www.df.cl/regiones/valparaiso/serviu-de-valparaiso-advierte-que-plan-regulador-de-vina-del-mar-podria",
-      "fecha": "Tue, 01 Dec 2026 16:51:21 GMT",
+      "titulo": "Quiroz oficializa inicio de negociaciones y busca un acuerdo amplio para aprobar al reemplazante de Rosanna Costa en el Banco Central",
+      "link": "http://www.df.cl/economia-y-politica/congreso/quiroz-oficializa-inicio-de-negociaciones-y-busca-un-acuerdo-amplio-para",
+      "fecha": "Thu, 03 Dec 2026 09:31:55 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Reajuste del sector público modifica normas de la Ley de Reconstrucción en invariabilidad tributaria, impuesto corporativo y DFL-2",
-      "link": "http://www.df.cl/economia-y-politica/df-tax/reajuste-del-sector-publico-modifica-normas-de-la-ley-de-reconstruccion-en",
-      "fecha": "Tue, 01 Dec 2026 22:13:19 GMT",
+      "titulo": "Muchos intentaron imitar a Warren Buffett, pero hasta ahora ninguno lo ha conseguido ni de cerca",
+      "link": "http://www.df.cl/internacional/economia/muchos-intentaron-imitar-a-warren-buffett-pero-hasta-ahora-ninguno-lo-ha",
+      "fecha": "Wed, 02 Dec 2026 19:09:52 GMT",
       "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Dólar vuelve a caer y cierra próximo a $ 1.020 mientras el cobre sigue recuperando terreno con la vista puesta en focos de escasez",
+      "link": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-srrto",
+      "fecha": "Wed, 02 Dec 2026 19:12:22 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "La receta de Warren Buffett para llegar a los 96 años: Coca-Cola, McDonald’s y helados",
+      "link": "http://www.df.cl/internacional/economia/la-receta-de-warren-buffett-para-llegar-a-los-96-anos-coca-cola",
+      "fecha": "Wed, 02 Dec 2026 18:49:42 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Asoman los primeros nombres para reemplazar a Rosanna Costa en el Banco Central",
+      "link": "https://www.cooperativa.cl/noticias/economia/banco-central/asoman-los-primeros-nombres-para-reemplazar-a-rosanna-costa-en-el-banco/2026-12-02/142920.html",
+      "fecha": "Wed, 02 Dec 2026 14:29:20 -0300",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "A los 96 años murió Warren Buffett, el \"Oráculo de Omaha\" que convirtió la paciencia en fortuna",
@@ -81,10 +99,6 @@
   ],
   "historial": {
     "uf": [
-      {
-        "fecha": "2026-09-03",
-        "valor": 40877.73
-      },
       {
         "fecha": "2026-09-04",
         "valor": 40879.04
@@ -440,13 +454,13 @@
       {
         "fecha": "2026-12-02",
         "valor": 41453.67
+      },
+      {
+        "fecha": "2026-12-03",
+        "valor": 41460.56
       }
     ],
     "dolar": [
-      {
-        "fecha": "2026-09-03",
-        "valor": 936.32
-      },
       {
         "fecha": "2026-09-04",
         "valor": 933.47
@@ -802,13 +816,13 @@
       {
         "fecha": "2026-12-02",
         "valor": 1031.93
+      },
+      {
+        "fecha": "2026-12-03",
+        "valor": 1024.61
       }
     ],
     "tpm": [
-      {
-        "fecha": "2026-09-03",
-        "valor": 4.5
-      },
       {
         "fecha": "2026-09-04",
         "valor": 4.5
@@ -1163,15 +1177,15 @@
       },
       {
         "fecha": "2026-12-02",
+        "valor": 4.5
+      },
+      {
+        "fecha": "2026-12-03",
         "valor": 4.5
       }
     ],
     "tasa_hipotecaria": [
       {
-        "fecha": "2026-09-03",
-        "valor": 4.3
-      },
-      {
         "fecha": "2026-09-04",
         "valor": 4.3
       },
@@ -1525,6 +1539,10 @@
       },
       {
         "fecha": "2026-12-02",
+        "valor": 4.44
+      },
+      {
+        "fecha": "2026-12-03",
         "valor": 4.44
       }
     ]
@@ -1532,10 +1550,10 @@
   "dato_remarcable": {
     "indicador": "dolar",
     "nombre": "el dólar",
-    "cambio_pct": -0.29,
-    "score": 0.653,
+    "cambio_pct": -0.71,
+    "score": 1.317,
     "modo": "zscore",
-    "valor_actual": 1031.93,
-    "fecha": "2026-12-02"
+    "valor_actual": 1024.61,
+    "fecha": "2026-12-03"
   }
 }
