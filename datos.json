@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-04T10:28:59.829654+00:00",
+  "generado": "2026-12-04T16:33:57.691359+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
@@ -31,39 +31,39 @@
   },
   "titulares": [
     {
+      "titulo": "El dólar sube al inicio de la tarde pese a que un sorpresivo dato de empleo en EEUU quitó fuerza a la divisa a nivel global",
+      "link": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-gg8xh",
+      "fecha": "Fri, 04 Dec 2026 16:32:07 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Alexandre Larraín: “Sería un error que el Banco Central de Chile suba la tasa con niveles de crecimiento prácticamente en cero”",
+      "link": "http://www.df.cl/senal-df/senales-financieras/alexandre-larrain-seria-un-error-que-el-banco-central-de-chile-suba-la",
+      "fecha": "Fri, 04 Dec 2026 15:12:05 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "EEUU registra una sorpresiva destrucción de empleos, pero el mercado sigue apostando por un alza de tasas de la Fed",
+      "link": "http://www.df.cl/internacional/economia/eeuu-registra-una-sorpresiva-destruccion-de-empleos-pero-el-mercado-sigue",
+      "fecha": "Fri, 04 Dec 2026 14:11:25 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "La bolsa chilena abre la temporada de dividendos: las acciones que ofrecen retornos de hasta 47%",
+      "link": "http://www.df.cl/senal-df/senales-financieras/la-bolsa-chilena-abre-la-temporada-de-dividendos-las-acciones-que-ofrecen",
+      "fecha": "Fri, 04 Dec 2026 14:24:49 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
       "titulo": "Fernando Concha Bambach: A Warren Buffett “no le gustaba la concentración y el vacío de poder en las grandes empresas de Estados Unidos”",
       "link": "http://www.df.cl/mercados/bolsa-monedas/fernando-concha-bambach-director-de-ventas-globales-de-luma-financial",
-      "fecha": "Fri, 04 Dec 2026 09:29:09 GMT",
+      "fecha": "Fri, 04 Dec 2026 12:03:08 GMT",
       "fuente": "Diario Financiero"
     },
     {
       "titulo": "Ley de Reconstrucción: casi 100 mil adultos mayores ya se han inscrito para acceder a la exención de contribuciones por su vivienda principal",
       "link": "http://www.df.cl/economia-y-politica/df-tax/ley-de-reconstruccion-mas-de-92-mil-adultos-mayores-ya-se-han-inscrito",
       "fecha": "Fri, 04 Dec 2026 09:30:03 GMT",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Dólar cierra con fuerte alza a niveles de $ 1.030 tras un sólido índice de servicios en EEUU y temores globales de ciberseguridad",
-      "link": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-sc9xe",
-      "fecha": "Thu, 03 Dec 2026 19:15:09 GMT",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Novandino Litio aporta al país US$ 2.100 millones: la mitad viene de arriendo de pertenencias a Corfo",
-      "link": "http://www.df.cl/empresas/mineria/novandino-litio-aporta-al-pais-us-2-100-millones-la-mitad-viene-de",
-      "fecha": "Thu, 03 Dec 2026 18:56:22 GMT",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Viviendas sin IVA: la banca afina estrategia para captar la demanda hipotecaria en 2027",
-      "link": "http://www.df.cl/mercados/banca-fintech/viviendas-sin-iva-la-banca-afina-estrategia-para-captar-la-demanda",
-      "fecha": "Thu, 03 Dec 2026 21:30:48 GMT",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Corte de Apelaciones deja sin efecto resolución de Seremi que había permitido reactivar proyecto inmobiliario de US$ 48 millones en Reñaca",
-      "link": "http://www.df.cl/regiones/valparaiso/corte-frena-reactivacion-de-proyecto-inmobiliario-de-us-48-millones-en",
-      "fecha": "Thu, 03 Dec 2026 14:50:13 GMT",
       "fuente": "Diario Financiero"
     },
     {
