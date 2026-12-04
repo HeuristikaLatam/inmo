@@ -1,23 +1,23 @@
 {
-  "generado": "2026-12-03T11:07:44.236604+00:00",
+  "generado": "2026-12-04T10:28:59.829654+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
       "unidad": "Pesos",
-      "valor": 41460.56,
-      "fecha": "2026-12-03T03:00:00.000Z"
+      "valor": 41467.45,
+      "fecha": "2026-12-04T03:00:00.000Z"
     },
     "dolar": {
       "nombre": "Dólar observado",
       "unidad": "Pesos",
-      "valor": 1024.61,
-      "fecha": "2026-12-03T03:00:00.000Z"
+      "valor": 1026.1,
+      "fecha": "2026-12-04T03:00:00.000Z"
     },
     "tpm": {
       "nombre": "Tasa Política Monetaria (TPM)",
       "unidad": "Porcentaje",
       "valor": 4.5,
-      "fecha": "2026-12-03T03:00:00.000Z"
+      "fecha": "2026-12-04T03:00:00.000Z"
     }
   },
   "tasa_hipotecaria": {
@@ -31,51 +31,39 @@
   },
   "titulares": [
     {
-      "titulo": "Juan Andrés Camus, presidente de la Bolsa de Santiago: El legado de Buffett es “mirar las cosas a largo plazo y no buscar ganancias de la noche a la mañana”",
-      "link": "http://www.df.cl/mercados/bolsa-monedas/juan-andres-camus-presidente-de-la-bolsa-de-santiago-el-legado-de-buffett",
-      "fecha": "Thu, 03 Dec 2026 10:54:55 GMT",
+      "titulo": "Fernando Concha Bambach: A Warren Buffett “no le gustaba la concentración y el vacío de poder en las grandes empresas de Estados Unidos”",
+      "link": "http://www.df.cl/mercados/bolsa-monedas/fernando-concha-bambach-director-de-ventas-globales-de-luma-financial",
+      "fecha": "Fri, 04 Dec 2026 09:29:09 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Institucionalidad modelo del Banco Central",
-      "link": "http://www.df.cl/opinion/editorial/institucionalidad-modelo-del-banco-central",
-      "fecha": "Wed, 02 Dec 2026 23:37:46 GMT",
+      "titulo": "Ley de Reconstrucción: casi 100 mil adultos mayores ya se han inscrito para acceder a la exención de contribuciones por su vivienda principal",
+      "link": "http://www.df.cl/economia-y-politica/df-tax/ley-de-reconstruccion-mas-de-92-mil-adultos-mayores-ya-se-han-inscrito",
+      "fecha": "Fri, 04 Dec 2026 09:30:03 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Vivienda 2027: ¿recuperación?",
-      "link": "http://www.df.cl/opinion/columnistas/vivienda-2027-recuperacion",
-      "fecha": "Wed, 02 Dec 2026 23:35:47 GMT",
+      "titulo": "Dólar cierra con fuerte alza a niveles de $ 1.030 tras un sólido índice de servicios en EEUU y temores globales de ciberseguridad",
+      "link": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-sc9xe",
+      "fecha": "Thu, 03 Dec 2026 19:15:09 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Brasil pone fin a cinco años de crecimiento y aumenta la presión sobre el Banco Central y Lula",
-      "link": "http://www.df.cl/internacional/economia/brasil-pone-fin-a-cinco-anos-de-crecimiento-y-aumenta-la-presion-sobre-el",
-      "fecha": "Wed, 02 Dec 2026 21:57:07 GMT",
+      "titulo": "Novandino Litio aporta al país US$ 2.100 millones: la mitad viene de arriendo de pertenencias a Corfo",
+      "link": "http://www.df.cl/empresas/mineria/novandino-litio-aporta-al-pais-us-2-100-millones-la-mitad-viene-de",
+      "fecha": "Thu, 03 Dec 2026 18:56:22 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Quiroz oficializa inicio de negociaciones y busca un acuerdo amplio para aprobar al reemplazante de Rosanna Costa en el Banco Central",
-      "link": "http://www.df.cl/economia-y-politica/congreso/quiroz-oficializa-inicio-de-negociaciones-y-busca-un-acuerdo-amplio-para",
-      "fecha": "Thu, 03 Dec 2026 09:59:01 GMT",
+      "titulo": "Viviendas sin IVA: la banca afina estrategia para captar la demanda hipotecaria en 2027",
+      "link": "http://www.df.cl/mercados/banca-fintech/viviendas-sin-iva-la-banca-afina-estrategia-para-captar-la-demanda",
+      "fecha": "Thu, 03 Dec 2026 21:30:48 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Muchos intentaron imitar a Warren Buffett, pero hasta ahora ninguno lo ha conseguido ni de cerca",
-      "link": "http://www.df.cl/internacional/economia/muchos-intentaron-imitar-a-warren-buffett-pero-hasta-ahora-ninguno-lo-ha",
-      "fecha": "Wed, 02 Dec 2026 19:09:52 GMT",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Dólar vuelve a caer y cierra próximo a $ 1.020 mientras el cobre sigue recuperando terreno con la vista puesta en focos de escasez",
-      "link": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-srrto",
-      "fecha": "Wed, 02 Dec 2026 19:12:22 GMT",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "La receta de Warren Buffett para llegar a los 96 años: Coca-Cola, McDonald’s y helados",
-      "link": "http://www.df.cl/internacional/economia/la-receta-de-warren-buffett-para-llegar-a-los-96-anos-coca-cola",
-      "fecha": "Wed, 02 Dec 2026 18:49:42 GMT",
+      "titulo": "Corte de Apelaciones deja sin efecto resolución de Seremi que había permitido reactivar proyecto inmobiliario de US$ 48 millones en Reñaca",
+      "link": "http://www.df.cl/regiones/valparaiso/corte-frena-reactivacion-de-proyecto-inmobiliario-de-us-48-millones-en",
+      "fecha": "Thu, 03 Dec 2026 14:50:13 GMT",
       "fuente": "Diario Financiero"
     },
     {
@@ -99,10 +87,6 @@
   ],
   "historial": {
     "uf": [
-      {
-        "fecha": "2026-09-04",
-        "valor": 40879.04
-      },
       {
         "fecha": "2026-09-05",
         "valor": 40880.36
@@ -458,13 +442,13 @@
       {
         "fecha": "2026-12-03",
         "valor": 41460.56
+      },
+      {
+        "fecha": "2026-12-04",
+        "valor": 41467.45
       }
     ],
     "dolar": [
-      {
-        "fecha": "2026-09-04",
-        "valor": 933.47
-      },
       {
         "fecha": "2026-09-05",
         "valor": 933.47
@@ -820,13 +804,13 @@
       {
         "fecha": "2026-12-03",
         "valor": 1024.61
+      },
+      {
+        "fecha": "2026-12-04",
+        "valor": 1026.1
       }
     ],
     "tpm": [
-      {
-        "fecha": "2026-09-04",
-        "valor": 4.5
-      },
       {
         "fecha": "2026-09-05",
         "valor": 4.5
@@ -1181,15 +1165,15 @@
       },
       {
         "fecha": "2026-12-03",
+        "valor": 4.5
+      },
+      {
+        "fecha": "2026-12-04",
         "valor": 4.5
       }
     ],
     "tasa_hipotecaria": [
       {
-        "fecha": "2026-09-04",
-        "valor": 4.3
-      },
-      {
         "fecha": "2026-09-05",
         "valor": 4.3
       },
@@ -1544,16 +1528,20 @@
       {
         "fecha": "2026-12-03",
         "valor": 4.44
+      },
+      {
+        "fecha": "2026-12-04",
+        "valor": 4.44
       }
     ]
   },
   "dato_remarcable": {
-    "indicador": "dolar",
-    "nombre": "el dólar",
-    "cambio_pct": -0.71,
-    "score": 1.317,
+    "indicador": "tasa_hipotecaria",
+    "nombre": "la tasa hipotecaria promedio",
+    "cambio_pct": 0.0,
+    "score": 0.118,
     "modo": "zscore",
-    "valor_actual": 1024.61,
-    "fecha": "2026-12-03"
+    "valor_actual": 4.44,
+    "fecha": "2026-12-04"
   }
 }
