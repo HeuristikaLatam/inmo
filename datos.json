@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-04T16:33:57.691359+00:00",
+  "generado": "2026-12-05T02:09:47.668772+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
@@ -31,39 +31,69 @@
   },
   "titulares": [
     {
-      "titulo": "El dólar sube al inicio de la tarde pese a que un sorpresivo dato de empleo en EEUU quitó fuerza a la divisa a nivel global",
+      "titulo": "Quién es Natalia Aguilar, la ingeniera que asumirá el mando de Vivienda en calidad de subrogante",
+      "link": "http://www.df.cl/empresas/construccion/quien-es-natalia-aguilar-la-ingeniera-que-asumira-el-mando-de-vivienda",
+      "fecha": "Sat, 05 Dec 2026 01:49:01 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Los flancos que definieron el paso de Iván Poduje por Vivienda",
+      "link": "http://www.df.cl/empresas/construccion/los-flancos-que-definieron-el-paso-de-poduje-por-vivienda",
+      "fecha": "Sat, 05 Dec 2026 00:11:47 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Juan Andrés Fontaine: “El Banco Central tiene un dilema complejo”",
+      "link": "http://www.df.cl/senal-df/factor-economico/juan-andres-fontaine-el-banco-central-tiene-un-dilema-complejo",
+      "fecha": "Fri, 04 Dec 2026 23:32:31 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Kast remueve al ministro de Vivienda Iván Poduje tras críticas al director de Dipres",
+      "link": "http://www.df.cl/economia-y-politica/politica/poduje-desata-la-molestia-de-la-moneda-tras-sus-duras-criticas-al-director",
+      "fecha": "Sat, 05 Dec 2026 01:39:43 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Lo que debes saber al terminar la semana I El desplome del Imacec, la salida de Costa y el adiós a Warren Buffett",
+      "link": "http://www.df.cl/senal-df/doble-shot/el-desplome-del-imacec-la-salida-de-costa-y-el-adios-a-warren-buffett",
+      "fecha": "Fri, 04 Dec 2026 22:30:58 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Catherine Tornel: “Exigir menos provisiones donde el cliente pone menos pie podría incentivar más crédito\"",
+      "link": "http://www.df.cl/senal-df/senales-financieras/catherine-tornel-exigir-menos-provisiones-donde-el-cliente-pone-menos-pie",
+      "fecha": "Fri, 04 Dec 2026 22:19:18 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "“He tomado esta decisión con la satisfacción del deber cumplido”: el sentido correo de Costa a los funcionarios del Banco Central",
+      "link": "http://www.df.cl/df-mas/coffee-break/he-tomado-esta-decision-con-la-satisfaccion-del-deber-cumplido-el",
+      "fecha": "Fri, 04 Dec 2026 21:17:40 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "El dólar cierra en alza pese a que un sorpresivo dato de empleo en EEUU quitó fuerza a la divisa a nivel global",
       "link": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-gg8xh",
-      "fecha": "Fri, 04 Dec 2026 16:32:07 GMT",
+      "fecha": "Fri, 04 Dec 2026 19:09:44 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Alexandre Larraín: “Sería un error que el Banco Central de Chile suba la tasa con niveles de crecimiento prácticamente en cero”",
-      "link": "http://www.df.cl/senal-df/senales-financieras/alexandre-larrain-seria-un-error-que-el-banco-central-de-chile-suba-la",
-      "fecha": "Fri, 04 Dec 2026 15:12:05 GMT",
+      "titulo": "El perfil y los desafíos que tendrá el sucesor de Rosanna Costa en el Banco Central, según Marcel, Briones y Vergara",
+      "link": "http://www.df.cl/economia-y-politica/macro/el-perfil-y-los-desafios-que-tendra-el-sucesor-de-rosanna-costa-en-el-banco",
+      "fecha": "Fri, 04 Dec 2026 21:14:15 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "EEUU registra una sorpresiva destrucción de empleos, pero el mercado sigue apostando por un alza de tasas de la Fed",
-      "link": "http://www.df.cl/internacional/economia/eeuu-registra-una-sorpresiva-destruccion-de-empleos-pero-el-mercado-sigue",
-      "fecha": "Fri, 04 Dec 2026 14:11:25 GMT",
+      "titulo": "Los 30 activos inmobiliarios de mayor valor en manos de aseguradoras",
+      "link": "http://www.df.cl/senal-df/el-deal/los-30-activos-inmobiliarios-de-mayor-valor-en-manos-de-aseguradoras",
+      "fecha": "Sat, 05 Dec 2026 02:06:55 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "La bolsa chilena abre la temporada de dividendos: las acciones que ofrecen retornos de hasta 47%",
-      "link": "http://www.df.cl/senal-df/senales-financieras/la-bolsa-chilena-abre-la-temporada-de-dividendos-las-acciones-que-ofrecen",
-      "fecha": "Fri, 04 Dec 2026 14:24:49 GMT",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Fernando Concha Bambach: A Warren Buffett “no le gustaba la concentración y el vacío de poder en las grandes empresas de Estados Unidos”",
-      "link": "http://www.df.cl/mercados/bolsa-monedas/fernando-concha-bambach-director-de-ventas-globales-de-luma-financial",
-      "fecha": "Fri, 04 Dec 2026 12:03:08 GMT",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Ley de Reconstrucción: casi 100 mil adultos mayores ya se han inscrito para acceder a la exención de contribuciones por su vivienda principal",
-      "link": "http://www.df.cl/economia-y-politica/df-tax/ley-de-reconstruccion-mas-de-92-mil-adultos-mayores-ya-se-han-inscrito",
-      "fecha": "Fri, 04 Dec 2026 09:30:03 GMT",
+      "titulo": "CMF inicia consulta pública de la normativa que ajusta el método estándar de provisiones para las colocaciones hipotecarias",
+      "link": "http://www.df.cl/mercados/banca-fintech/cmf-inicia-consulta-publica-de-la-normativa-que-ajusta-el-metodo-estandar",
+      "fecha": "Fri, 04 Dec 2026 16:54:53 GMT",
       "fuente": "Diario Financiero"
     },
     {
@@ -71,26 +101,10 @@
       "link": "https://www.cooperativa.cl/noticias/economia/banco-central/asoman-los-primeros-nombres-para-reemplazar-a-rosanna-costa-en-el-banco/2026-12-02/142920.html",
       "fecha": "Wed, 02 Dec 2026 14:29:20 -0300",
       "fuente": "Cooperativa"
-    },
-    {
-      "titulo": "A los 96 años murió Warren Buffett, el \"Oráculo de Omaha\" que convirtió la paciencia en fortuna",
-      "link": "https://www.cooperativa.cl/noticias/mundo/ee-uu/economia/a-los-96-anos-murio-warren-buffett-el-oraculo-de-omaha-que-convirtio/2026-12-01/235437.html",
-      "fecha": "Tue, 01 Dec 2026 23:54:37 -0300",
-      "fuente": "Cooperativa"
-    },
-    {
-      "titulo": "Salida anticipada: Rosanna Costa presentó su renuncia al Banco Central",
-      "link": "https://www.cooperativa.cl/noticias/economia/banco-central/salida-anticipada-rosanna-costa-presento-su-renuncia-al-banco-central/2026-12-01/212003.html",
-      "fecha": "Tue, 01 Dec 2026 21:20:03 -0300",
-      "fuente": "Cooperativa"
     }
   ],
   "historial": {
     "uf": [
-      {
-        "fecha": "2026-09-05",
-        "valor": 40880.36
-      },
       {
         "fecha": "2026-09-06",
         "valor": 40881.68
@@ -446,13 +460,13 @@
       {
         "fecha": "2026-12-04",
         "valor": 41467.45
+      },
+      {
+        "fecha": "2026-12-05",
+        "valor": 41467.45
       }
     ],
     "dolar": [
-      {
-        "fecha": "2026-09-05",
-        "valor": 933.47
-      },
       {
         "fecha": "2026-09-06",
         "valor": 933.47
@@ -808,13 +822,13 @@
       {
         "fecha": "2026-12-04",
         "valor": 1026.1
+      },
+      {
+        "fecha": "2026-12-05",
+        "valor": 1026.1
       }
     ],
     "tpm": [
-      {
-        "fecha": "2026-09-05",
-        "valor": 4.5
-      },
       {
         "fecha": "2026-09-06",
         "valor": 4.5
@@ -1169,15 +1183,15 @@
       },
       {
         "fecha": "2026-12-04",
+        "valor": 4.5
+      },
+      {
+        "fecha": "2026-12-05",
         "valor": 4.5
       }
     ],
     "tasa_hipotecaria": [
       {
-        "fecha": "2026-09-05",
-        "valor": 4.3
-      },
-      {
         "fecha": "2026-09-06",
         "valor": 4.3
       },
@@ -1532,16 +1546,20 @@
       {
         "fecha": "2026-12-04",
         "valor": 4.44
+      },
+      {
+        "fecha": "2026-12-05",
+        "valor": 4.44
       }
     ]
   },
   "dato_remarcable": {
-    "indicador": "tasa_hipotecaria",
-    "nombre": "la tasa hipotecaria promedio",
+    "indicador": "uf",
+    "nombre": "la UF",
     "cambio_pct": 0.0,
-    "score": 0.118,
+    "score": 2.079,
     "modo": "zscore",
-    "valor_actual": 4.44,
-    "fecha": "2026-12-04"
+    "valor_actual": 41467.45,
+    "fecha": "2026-12-05"
   }
 }
