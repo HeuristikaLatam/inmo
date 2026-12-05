@@ -1,11 +1,11 @@
 {
-  "generado": "2026-12-05T02:43:41.511811+00:00",
+  "generado": "2026-12-05T16:42:24.859139+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
       "unidad": "Pesos",
-      "valor": 41467.45,
-      "fecha": "2026-12-04T03:00:00.000Z"
+      "valor": 41474.35,
+      "fecha": "2026-12-05T03:00:00.000Z"
     },
     "dolar": {
       "nombre": "Dólar observado",
@@ -45,13 +45,13 @@
     {
       "titulo": "Juan Andrés Fontaine: “El Banco Central tiene un dilema complejo”",
       "link": "http://www.df.cl/senal-df/factor-economico/juan-andres-fontaine-el-banco-central-tiene-un-dilema-complejo",
-      "fecha": "Fri, 04 Dec 2026 23:32:31 GMT",
+      "fecha": "Sat, 05 Dec 2026 16:30:33 GMT",
       "fuente": "Diario Financiero"
     },
     {
       "titulo": "Kast remueve al ministro de Vivienda Iván Poduje tras críticas al director de Dipres",
       "link": "http://www.df.cl/economia-y-politica/politica/poduje-desata-la-molestia-de-la-moneda-tras-sus-duras-criticas-al-director",
-      "fecha": "Sat, 05 Dec 2026 01:39:43 GMT",
+      "fecha": "Sat, 05 Dec 2026 06:49:36 GMT",
       "fuente": "Diario Financiero"
     },
     {
@@ -87,7 +87,7 @@
     {
       "titulo": "Los 30 activos inmobiliarios de mayor valor en manos de aseguradoras",
       "link": "http://www.df.cl/senal-df/el-deal/los-30-activos-inmobiliarios-de-mayor-valor-en-manos-de-aseguradoras",
-      "fecha": "Sat, 05 Dec 2026 02:06:55 GMT",
+      "fecha": "Sat, 05 Dec 2026 03:01:25 GMT",
       "fuente": "Diario Financiero"
     },
     {
@@ -463,7 +463,7 @@
       },
       {
         "fecha": "2026-12-05",
-        "valor": 41467.45
+        "valor": 41474.35
       }
     ],
     "dolar": [
@@ -1554,12 +1554,12 @@
     ]
   },
   "dato_remarcable": {
-    "indicador": "uf",
-    "nombre": "la UF",
+    "indicador": "dolar",
+    "nombre": "el dólar",
     "cambio_pct": 0.0,
-    "score": 2.079,
+    "score": 0.173,
     "modo": "zscore",
-    "valor_actual": 41467.45,
+    "valor_actual": 1026.1,
     "fecha": "2026-12-05"
   }
 }
