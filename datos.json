@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-05T17:51:03.077155+00:00",
+  "generado": "2026-12-06T01:21:40.849076+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
@@ -30,6 +30,12 @@
     }
   },
   "titulares": [
+    {
+      "titulo": "Rondas, inversionistas y un crédito: cómo se financia la carrera de Nico Pino hacia la Fórmula 1",
+      "link": "http://www.df.cl/df-mas/personaje/rondas-inversionistas-y-un-credito-como-se-financia-la-carrera-de-nico",
+      "fecha": "Sat, 05 Dec 2026 22:10:15 GMT",
+      "fuente": "Diario Financiero"
+    },
     {
       "titulo": "Quién es Natalia Aguilar, la ingeniera que asumirá el mando de Vivienda en calidad de subrogante",
       "link": "http://www.df.cl/empresas/construccion/quien-es-natalia-aguilar-la-ingeniera-que-asumira-el-mando-de-vivienda",
@@ -79,36 +85,20 @@
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "El perfil y los desafíos que tendrá el sucesor de Rosanna Costa en el Banco Central, según Marcel, Briones y Vergara",
-      "link": "http://www.df.cl/economia-y-politica/macro/el-perfil-y-los-desafios-que-tendra-el-sucesor-de-rosanna-costa-en-el-banco",
-      "fecha": "Fri, 04 Dec 2026 21:14:15 GMT",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Los 30 activos inmobiliarios de mayor valor en manos de aseguradoras",
-      "link": "http://www.df.cl/senal-df/el-deal/los-30-activos-inmobiliarios-de-mayor-valor-en-manos-de-aseguradoras",
-      "fecha": "Sat, 05 Dec 2026 16:55:58 GMT",
-      "fuente": "Diario Financiero"
-    },
-    {
       "titulo": "Asoman los primeros nombres para reemplazar a Rosanna Costa en el Banco Central",
       "link": "https://www.cooperativa.cl/noticias/economia/banco-central/asoman-los-primeros-nombres-para-reemplazar-a-rosanna-costa-en-el-banco/2026-12-02/142920.html",
       "fecha": "Wed, 02 Dec 2026 14:29:20 -0300",
       "fuente": "Cooperativa"
     },
     {
-      "titulo": "Dirigentas de Los Lagos rechazan salida de Poduje: \"El mejor ministro de Vivienda que ha tenido Chile\"",
-      "link": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/05/dirigentas-de-los-lagos-rechazan-salida-de-poduje-el-mejor-ministro-de-vivienda-que-ha-tenido-chile.shtml",
-      "fecha": "Sat, 05 Dec 2026 16:42:24 +0000",
+      "titulo": "\"Es una tragedia\": preocupación en el Bío Bío por salida de Poduje y futuro de la reconstrucción",
+      "link": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/05/es-una-tragedia-preocupacion-en-el-bio-bio-por-salida-de-poduje-y-futuro-de-la-reconstruccion.shtml",
+      "fecha": "Sun, 06 Dec 2026 01:08:19 +0000",
       "fuente": "BioBioChile"
     }
   ],
   "historial": {
     "uf": [
-      {
-        "fecha": "2026-09-06",
-        "valor": 40881.68
-      },
       {
         "fecha": "2026-09-07",
         "valor": 40883
@@ -464,13 +454,13 @@
       {
         "fecha": "2026-12-05",
         "valor": 41474.35
+      },
+      {
+        "fecha": "2026-12-06",
+        "valor": 41474.35
       }
     ],
     "dolar": [
-      {
-        "fecha": "2026-09-06",
-        "valor": 933.47
-      },
       {
         "fecha": "2026-09-07",
         "valor": 934.35
@@ -826,13 +816,13 @@
       {
         "fecha": "2026-12-05",
         "valor": 1026.1
+      },
+      {
+        "fecha": "2026-12-06",
+        "valor": 1026.1
       }
     ],
     "tpm": [
-      {
-        "fecha": "2026-09-06",
-        "valor": 4.5
-      },
       {
         "fecha": "2026-09-07",
         "valor": 4.5
@@ -1187,15 +1177,15 @@
       },
       {
         "fecha": "2026-12-05",
+        "valor": 4.5
+      },
+      {
+        "fecha": "2026-12-06",
         "valor": 4.5
       }
     ],
     "tasa_hipotecaria": [
       {
-        "fecha": "2026-09-06",
-        "valor": 4.3
-      },
-      {
         "fecha": "2026-09-07",
         "valor": 4.3
       },
@@ -1550,16 +1540,20 @@
       {
         "fecha": "2026-12-05",
         "valor": 4.44
+      },
+      {
+        "fecha": "2026-12-06",
+        "valor": 4.44
       }
     ]
   },
   "dato_remarcable": {
-    "indicador": "dolar",
-    "nombre": "el dólar",
+    "indicador": "uf",
+    "nombre": "la UF",
     "cambio_pct": 0.0,
-    "score": 0.173,
+    "score": 2.133,
     "modo": "zscore",
-    "valor_actual": 1026.1,
-    "fecha": "2026-12-05"
+    "valor_actual": 41474.35,
+    "fecha": "2026-12-06"
   }
 }
