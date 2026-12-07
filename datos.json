@@ -1,23 +1,23 @@
 {
-  "generado": "2026-12-07T02:10:59.585996+00:00",
+  "generado": "2026-12-07T21:12:35.625900+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
       "unidad": "Pesos",
-      "valor": 41481.24,
-      "fecha": "2026-12-06T03:00:00.000Z"
+      "valor": 41488.14,
+      "fecha": "2026-12-07T03:00:00.000Z"
     },
     "dolar": {
       "nombre": "Dólar observado",
       "unidad": "Pesos",
-      "valor": 1026.1,
-      "fecha": "2026-12-04T03:00:00.000Z"
+      "valor": 1035.9,
+      "fecha": "2026-12-07T03:00:00.000Z"
     },
     "tpm": {
       "nombre": "Tasa Política Monetaria (TPM)",
       "unidad": "Porcentaje",
       "valor": 4.5,
-      "fecha": "2026-12-04T03:00:00.000Z"
+      "fecha": "2026-12-07T03:00:00.000Z"
     }
   },
   "tasa_hipotecaria": {
@@ -31,75 +31,69 @@
   },
   "titulares": [
     {
-      "titulo": "Inmobiliaria de familia Mas busca desarrollar condominio de US$ 23 millones en Copiapó",
-      "link": "http://www.df.cl/empresas/construccion/inmobiliaria-de-familia-mas-busca-desarrollar-condominio-de-us-23-millones",
-      "fecha": "Mon, 07 Dec 2026 00:00:08 GMT",
+      "titulo": "Poduje se despide del Ministerio de Vivienda y La Moneda anuncia que el miércoles jurará su reemplazante",
+      "link": "http://www.df.cl/economia-y-politica/politica/poduje-se-despide-como-un-rockstar-del-ministerio-de-vivienda-y-de-su-breve",
+      "fecha": "Mon, 07 Dec 2026 19:33:54 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Rondas, inversionistas y un crédito: cómo se financia la carrera de Nico Pino hacia la Fórmula 1",
-      "link": "http://www.df.cl/df-mas/personaje/rondas-inversionistas-y-un-credito-como-se-financia-la-carrera-de-nico",
-      "fecha": "Sat, 05 Dec 2026 22:10:15 GMT",
+      "titulo": "Dólar cierra bajo los $1.030 a la espera de posible alza de tasa de la Fed el miércoles y tras un IPC sobre lo anticipado en noviembre en Chile",
+      "link": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-ezycf",
+      "fecha": "Mon, 07 Dec 2026 19:12:03 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Quién es Natalia Aguilar, la ingeniera que asumirá el mando de Vivienda en calidad de subrogante",
-      "link": "http://www.df.cl/empresas/construccion/quien-es-natalia-aguilar-la-ingeniera-que-asumira-el-mando-de-vivienda",
-      "fecha": "Sat, 05 Dec 2026 01:49:01 GMT",
+      "titulo": "Grupo Algeciras, ligado al chileno Eduardo Elberg, proyecta una nueva ciudad al sur de Lima con más de 2.550 viviendas",
+      "link": "http://www.df.cl/df-sud/grupo-algeciras-ligado-al-chileno-eduardo-elberg-proyecta-una-nueva",
+      "fecha": "Mon, 07 Dec 2026 18:50:11 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Los flancos que definieron el paso de Iván Poduje por Vivienda",
-      "link": "http://www.df.cl/empresas/construccion/los-flancos-que-definieron-el-paso-de-poduje-por-vivienda",
-      "fecha": "Sat, 05 Dec 2026 00:11:47 GMT",
+      "titulo": "La Moneda asume encarecimiento del costo de la vida tras alto IPC de noviembre, pero apunta a volver a la meta del Banco Central en 2027",
+      "link": "http://www.df.cl/economia-y-politica/gobierno/la-moneda-asume-encarecimiento-del-costo-de-la-vida-tras-alto-ipc-de",
+      "fecha": "Mon, 07 Dec 2026 18:27:49 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Juan Andrés Fontaine: “El Banco Central tiene un dilema complejo”",
-      "link": "http://www.df.cl/senal-df/factor-economico/juan-andres-fontaine-el-banco-central-tiene-un-dilema-complejo",
-      "fecha": "Sat, 05 Dec 2026 16:30:33 GMT",
+      "titulo": "Tasa sin cambios y una inflación cerca de 5% al cierre de año: la apuesta que se afianzó en el mercado tras el IPC",
+      "link": "http://www.df.cl/economia-y-politica/macro/tasa-sin-cambios-y-una-inflacion-cerca-de-5-al-cierre-de-ano-la-apuesta",
+      "fecha": "Mon, 07 Dec 2026 18:45:29 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Kast remueve al ministro de Vivienda Iván Poduje tras críticas al director de Dipres",
-      "link": "http://www.df.cl/economia-y-politica/politica/poduje-desata-la-molestia-de-la-moneda-tras-sus-duras-criticas-al-director",
-      "fecha": "Sat, 05 Dec 2026 06:49:36 GMT",
+      "titulo": "Economistas esperan alzas consecutivas de tasas por parte de la Reserva Federal, según encuesta del FT",
+      "link": "http://www.df.cl/internacional/ft/los-economistas-esperan-alzas-consecutivas-de-tasas-por-parte-de-la-reserva",
+      "fecha": "Mon, 07 Dec 2026 13:43:35 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Lo que debes saber al terminar la semana I El desplome del Imacec, la salida de Costa y el adiós a Warren Buffett",
-      "link": "http://www.df.cl/senal-df/doble-shot/el-desplome-del-imacec-la-salida-de-costa-y-el-adios-a-warren-buffett",
-      "fecha": "Sat, 05 Dec 2026 16:49:11 GMT",
+      "titulo": "Gobierno en alerta tras solicitud de suspender cambios a normas inmobiliarias: es “un escenario de incertidumbre” y “afectaría la certeza jurídica”",
+      "link": "http://www.df.cl/empresas/construccion/gobierno-en-alerta-tras-solicitud-de-suspender-cambios-a-normas",
+      "fecha": "Mon, 07 Dec 2026 21:12:10 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Catherine Tornel: “Exigir menos provisiones donde el cliente pone menos pie podría incentivar más crédito\"",
-      "link": "http://www.df.cl/senal-df/senales-financieras/catherine-tornel-exigir-menos-provisiones-donde-el-cliente-pone-menos-pie",
-      "fecha": "Sat, 05 Dec 2026 16:52:21 GMT",
-      "fuente": "Diario Financiero"
+      "titulo": "Subsidio a combustibles: México suma 4.052 millones de dólares en 2026",
+      "link": "https://www.cooperativa.cl/noticias/mundo/mexico/subsidio-a-combustibles-mexico-suma-4-052-millones-de-dolares-en-2026/2026-12-07/134021.html",
+      "fecha": "Mon, 07 Dec 2026 13:40:21 -0300",
+      "fuente": "Cooperativa"
     },
     {
-      "titulo": "“He tomado esta decisión con la satisfacción del deber cumplido”: el sentido correo de Costa a los funcionarios del Banco Central",
-      "link": "http://www.df.cl/df-mas/coffee-break/he-tomado-esta-decision-con-la-satisfaccion-del-deber-cumplido-el",
-      "fecha": "Fri, 04 Dec 2026 21:17:40 GMT",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Pellegrini eufórico tras triunfo épico ante Atlético: \"Partidos como éste le hacen bien al fútbol\"",
-      "link": "https://www.biobiochile.cl/noticias/deportes/futbol-internacional/notas-futbol-internacional/2026/12/06/pellegrini-euforico-tras-triunfo-epico-ante-atletico-partidos-como-este-le-hacen-bien-al-futbol.shtml",
-      "fecha": "Mon, 07 Dec 2026 00:39:07 +0000",
+      "titulo": "Comités de vivienda de Penco y Talcahuano lamentan salida de Poduje y esperan que se cumplan promesas",
+      "link": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/07/comites-de-vivienda-de-penco-y-talcahuano-lamentan-salida-de-poduje-y-esperan-que-se-cumplan-promesas.shtml",
+      "fecha": "Mon, 07 Dec 2026 20:55:27 +0000",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Cobresal superó con sufrimiento a Colo Colo y aseguró su permanencia en La Liga de Primera",
-      "link": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/06/cobresal-supero-con-sufrimiento-a-colo-colo-y-aseguro-su-permanencia-en-la-liga-de-primera.shtml",
-      "fecha": "Sun, 06 Dec 2026 23:02:19 +0000",
+      "titulo": "Caso Puerto Coronel sufre nuevo retraso: preparación del juicio oral se aplaza hasta abril",
+      "link": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/07/caso-puerto-coronel-sufre-nuevo-retraso-preparacion-del-juicio-oral-se-aplaza-hasta-abril.shtml",
+      "fecha": "Mon, 07 Dec 2026 20:35:09 +0000",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Irán afirma que al menos cinco petroleros han sufrido incendios o explosiones en el estrecho de Ormuz",
-      "link": "https://www.biobiochile.cl/noticias/internacional/mediooriente/2026/12/06/iran-afirma-que-al-menos-cinco-petroleros-han-sufrido-incendios-o-explosiones-en-el-estrecho-de-ormuz.shtml",
-      "fecha": "Sun, 06 Dec 2026 22:02:10 +0000",
+      "titulo": "Michael Jordan aporta 20 millones de dólares a fondo de ayuda para exjugadores de la NBA",
+      "link": "https://www.biobiochile.cl/noticias/deportes/basquetbol/2026/12/07/michael-jordan-aporta-20-millones-de-dolares-a-fondo-de-ayuda-para-exjugadores-de-la-nba.shtml",
+      "fecha": "Mon, 07 Dec 2026 20:02:46 +0000",
       "fuente": "BioBioChile"
     }
   ],
@@ -463,7 +457,7 @@
       },
       {
         "fecha": "2026-12-07",
-        "valor": 41481.24
+        "valor": 41488.14
       }
     ],
     "dolar": [
@@ -825,7 +819,7 @@
       },
       {
         "fecha": "2026-12-07",
-        "valor": 1026.1
+        "valor": 1035.9
       }
     ],
     "tpm": [
@@ -1554,12 +1548,12 @@
     ]
   },
   "dato_remarcable": {
-    "indicador": "uf",
-    "nombre": "la UF",
-    "cambio_pct": 0.0,
-    "score": 2.19,
+    "indicador": "dolar",
+    "nombre": "el dólar",
+    "cambio_pct": 0.96,
+    "score": 1.337,
     "modo": "zscore",
-    "valor_actual": 41481.24,
+    "valor_actual": 1035.9,
     "fecha": "2026-12-07"
   }
 }
