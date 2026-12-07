@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-06T17:44:09.275833+00:00",
+  "generado": "2026-12-07T01:38:21.335141+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
@@ -30,6 +30,12 @@
     }
   },
   "titulares": [
+    {
+      "titulo": "Inmobiliaria de familia Mas busca desarrollar condominio de US$ 23 millones en Copiapó",
+      "link": "http://www.df.cl/empresas/construccion/inmobiliaria-de-familia-mas-busca-desarrollar-condominio-de-us-23-millones",
+      "fecha": "Mon, 07 Dec 2026 00:00:08 GMT",
+      "fuente": "Diario Financiero"
+    },
     {
       "titulo": "Rondas, inversionistas y un crédito: cómo se financia la carrera de Nico Pino hacia la Fórmula 1",
       "link": "http://www.df.cl/df-mas/personaje/rondas-inversionistas-y-un-credito-como-se-financia-la-carrera-de-nico",
@@ -79,24 +85,26 @@
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "El dólar cierra en alza pese a que un sorpresivo dato de empleo en EEUU quitó fuerza a la divisa a nivel global",
-      "link": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-gg8xh",
-      "fecha": "Fri, 04 Dec 2026 19:09:44 GMT",
-      "fuente": "Diario Financiero"
+      "titulo": "Pellegrini eufórico tras triunfo épico ante Atlético: \"Partidos como éste le hacen bien al fútbol\"",
+      "link": "https://www.biobiochile.cl/noticias/deportes/futbol-internacional/notas-futbol-internacional/2026/12/06/pellegrini-euforico-tras-triunfo-epico-ante-atletico-partidos-como-este-le-hacen-bien-al-futbol.shtml",
+      "fecha": "Mon, 07 Dec 2026 00:39:07 +0000",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "Franco Parisi y salida de Iván Poduje del ministerio de Vivienda: \"Claramente Kast no tiene liderazgo\"",
-      "link": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/06/franco-parisi-y-salida-de-ivan-poduje-del-ministerio-de-vivienda-claramente-kast-no-tiene-liderazgo.shtml",
-      "fecha": "Sun, 06 Dec 2026 16:16:05 +0000",
+      "titulo": "Cobresal superó con sufrimiento a Colo Colo y aseguró su permanencia en La Liga de Primera",
+      "link": "https://www.biobiochile.cl/noticias/deportes/futbol/futbol-nacional/2026/12/06/cobresal-supero-con-sufrimiento-a-colo-colo-y-aseguro-su-permanencia-en-la-liga-de-primera.shtml",
+      "fecha": "Sun, 06 Dec 2026 23:02:19 +0000",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Irán afirma que al menos cinco petroleros han sufrido incendios o explosiones en el estrecho de Ormuz",
+      "link": "https://www.biobiochile.cl/noticias/internacional/mediooriente/2026/12/06/iran-afirma-que-al-menos-cinco-petroleros-han-sufrido-incendios-o-explosiones-en-el-estrecho-de-ormuz.shtml",
+      "fecha": "Sun, 06 Dec 2026 22:02:10 +0000",
       "fuente": "BioBioChile"
     }
   ],
   "historial": {
     "uf": [
-      {
-        "fecha": "2026-09-07",
-        "valor": 40883
-      },
       {
         "fecha": "2026-09-08",
         "valor": 40884.32
@@ -452,13 +460,13 @@
       {
         "fecha": "2026-12-06",
         "valor": 41481.24
+      },
+      {
+        "fecha": "2026-12-07",
+        "valor": 41481.24
       }
     ],
     "dolar": [
-      {
-        "fecha": "2026-09-07",
-        "valor": 934.35
-      },
       {
         "fecha": "2026-09-08",
         "valor": 933.82
@@ -814,13 +822,13 @@
       {
         "fecha": "2026-12-06",
         "valor": 1026.1
+      },
+      {
+        "fecha": "2026-12-07",
+        "valor": 1026.1
       }
     ],
     "tpm": [
-      {
-        "fecha": "2026-09-07",
-        "valor": 4.5
-      },
       {
         "fecha": "2026-09-08",
         "valor": 4.5
@@ -1175,15 +1183,15 @@
       },
       {
         "fecha": "2026-12-06",
+        "valor": 4.5
+      },
+      {
+        "fecha": "2026-12-07",
         "valor": 4.5
       }
     ],
     "tasa_hipotecaria": [
       {
-        "fecha": "2026-09-07",
-        "valor": 4.3
-      },
-      {
         "fecha": "2026-09-08",
         "valor": 4.3
       },
@@ -1538,16 +1546,20 @@
       {
         "fecha": "2026-12-06",
         "valor": 4.44
+      },
+      {
+        "fecha": "2026-12-07",
+        "valor": 4.44
       }
     ]
   },
   "dato_remarcable": {
-    "indicador": "dolar",
-    "nombre": "el dólar",
+    "indicador": "uf",
+    "nombre": "la UF",
     "cambio_pct": 0.0,
-    "score": 0.171,
+    "score": 2.19,
     "modo": "zscore",
-    "valor_actual": 1026.1,
-    "fecha": "2026-12-06"
+    "valor_actual": 41481.24,
+    "fecha": "2026-12-07"
   }
 }
