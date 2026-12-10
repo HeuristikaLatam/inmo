@@ -139,7 +139,7 @@
     </div>
   </div>
   <div class="brand-tagline"><span class="dash"></span>Capacidad Humana Amplificada<span class="dash"></span></div>
-  <div class="update-note">La información que estás viendo fue cargada el 09-12-2026 a las 23:57.</div>
+  <div class="update-note">La información que estás viendo fue cargada el 10-12-2026 a las 08:39.</div>
 
   <section id="resumen" class="section">
     <h1>Indicadores del día</h1>
@@ -147,18 +147,18 @@
     <div class="kpis">
     <div class="kpi">
       <div class="kpi-label">UF</div>
-      <div class="kpi-val">$41.501,94</div>
-      <div class="kpi-fecha">09-12-2026</div>
+      <div class="kpi-val">$41.509,95</div>
+      <div class="kpi-fecha">10-12-2026</div>
     </div>
     <div class="kpi">
       <div class="kpi-label">Dólar obs.</div>
-      <div class="kpi-val">$1.028</div>
-      <div class="kpi-fecha">09-12-2026</div>
+      <div class="kpi-val">$1.024</div>
+      <div class="kpi-fecha">10-12-2026</div>
     </div>
     <div class="kpi">
       <div class="kpi-label">TPM</div>
       <div class="kpi-val">4.50%</div>
-      <div class="kpi-fecha">09-12-2026</div>
+      <div class="kpi-fecha">10-12-2026</div>
     </div>
     <div class="kpi">
       <div class="kpi-label">Tasa hipotecaria prom.</div>
@@ -169,9 +169,9 @@
     <div class="highlight-box">
       <div class="highlight-tag">Lo más inusual hoy</div>
       <div class="highlight-text">
-        El movimiento más fuera de lo común fue en <strong>la UF</strong>,
-        con un cambio de <strong>+0.03%</strong> respecto a su
-        punto anterior (09-12-2026).
+        El movimiento más fuera de lo común fue en <strong>el dólar</strong>,
+        con un cambio de <strong>-0.41%</strong> respecto a su
+        punto anterior (10-12-2026).
       </div>
     </div>
   </section>
@@ -214,6 +214,10 @@
     <div class="section-sub">Economía, finanzas e inmobiliario — filtrado de Diario Financiero, Cooperativa y BioBioChile.</div>
     <ul class="titulares-list">
         <li class="titular">
+          <a href="http://www.df.cl/opinion/editorial/vivienda-ciudad-y-recuperacion-economica" target="_blank" rel="noopener">Vivienda, ciudad y recuperación económica</a>
+          <span class="titular-fuente">Diario Financiero</span>
+        </li>
+        <li class="titular">
           <a href="http://www.df.cl/internacional/economia/banco-central-de-brasil-mantiene-tasa-de-referencia-selic-en-13-75-en" target="_blank" rel="noopener">Banco central de Brasil mantiene tasa de referencia Selic en 13,75%, en decisión unánime</a>
           <span class="titular-fuente">Diario Financiero</span>
         </li>
@@ -239,18 +243,6 @@
         </li>
         <li class="titular">
           <a href="http://www.df.cl/empresas/construccion/industria-inmobiliaria-y-de-la-construccion-aplaude-la-llegada-de-rolando" target="_blank" rel="noopener">Industria inmobiliaria y de la construcción aplaude la llegada de Rolando al Minvu y pide acelerar la reactivación de las viviendas sociales</a>
-          <span class="titular-fuente">Diario Financiero</span>
-        </li>
-        <li class="titular">
-          <a href="http://www.df.cl/economia-y-politica/df-tax/kast-destaca-fin-de-contribuciones-para-primera-vivienda-de-adultos" target="_blank" rel="noopener">Kast destaca fin de contribuciones para primera vivienda de adultos mayores: “Nosotros bajamos los impuestos y los vamos a seguir bajando”</a>
-          <span class="titular-fuente">Diario Financiero</span>
-        </li>
-        <li class="titular">
-          <a href="http://www.df.cl/mercados/fondos-de-inversion/sartor-clark-acude-a-la-corte-de-apelaciones-con-reclamo-de-ilegalidad" target="_blank" rel="noopener">Caso Sartor: Clark acude a la Corte de Apelaciones con reclamo de ilegalidad contra la CMF por multa de UF 20 mil por omisión de OPA</a>
-          <span class="titular-fuente">Diario Financiero</span>
-        </li>
-        <li class="titular">
-          <a href="http://www.df.cl/empresas/construccion/el-minvu-tiene-que-ser-uno-de-los-motores-esenciales-en-recuperacion" target="_blank" rel="noopener">“El Minvu tiene que ser uno de los motores esenciales en recuperación económica”: Las primeras declaraciones de Guillermo Rolando al mando de Vivienda</a>
           <span class="titular-fuente">Diario Financiero</span>
         </li>
         <li class="titular">
@@ -362,7 +354,7 @@ function calcularDividendo() {
     dividendoUF = monto * (iMensual * Math.pow(1 + iMensual, n)) / (Math.pow(1 + iMensual, n) - 1);
   }
 
-  const ufHoy = 41501.94;
+  const ufHoy = 41509.95;
   document.getElementById('calc-resultado-uf').textContent =
     'UF ' + dividendoUF.toFixed(2) + ' / mes';
 
