@@ -1,23 +1,23 @@
 {
-  "generado": "2026-12-11T02:27:01.565681+00:00",
+  "generado": "2026-12-11T09:55:27.389678+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
       "unidad": "Pesos",
-      "valor": 41509.95,
-      "fecha": "2026-12-10T03:00:00.000Z"
+      "valor": 41517.96,
+      "fecha": "2026-12-11T03:00:00.000Z"
     },
     "dolar": {
       "nombre": "Dólar observado",
       "unidad": "Pesos",
-      "valor": 1024.18,
-      "fecha": "2026-12-10T03:00:00.000Z"
+      "valor": 1029.09,
+      "fecha": "2026-12-11T03:00:00.000Z"
     },
     "tpm": {
       "nombre": "Tasa Política Monetaria (TPM)",
       "unidad": "Porcentaje",
       "valor": 4.5,
-      "fecha": "2026-12-10T03:00:00.000Z"
+      "fecha": "2026-12-11T03:00:00.000Z"
     }
   },
   "tasa_hipotecaria": {
@@ -30,6 +30,18 @@
     }
   },
   "titulares": [
+    {
+      "titulo": "Paulina Vodanovic, presidenta del PS y el reemplazo de Costa en el Banco Central: “Es importante preservar una composición plural del Consejo”",
+      "link": "http://www.df.cl/economia-y-politica/macro/paulina-vodanovic-presidenta-del-ps-y-el-reemplazo-de-costa-en-el-banco",
+      "fecha": "Thu, 10 Dec 2026 23:42:43 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "AGF Bice cruza la frontera y lanza fondo de deuda privada automotriz en Perú junto a los Kaufmann",
+      "link": "http://www.df.cl/mercados/bolsa-monedas/agf-bice-cruza-la-frontera-y-lanza-fondo-de-deuda-privada-automotriz-en",
+      "fecha": "Thu, 10 Dec 2026 22:34:38 GMT",
+      "fuente": "Diario Financiero"
+    },
     {
       "titulo": "Un 2026 en recesión, un dólar sobre $ 1.000 y una tasa sin cambios destacan en las últimas proyecciones del mercado",
       "link": "http://www.df.cl/economia-y-politica/macro/mercado-preve-que-el-banco-central-mantendra-la-tasa-clave-en-su-reunion-de",
@@ -46,36 +58,6 @@
       "titulo": "Dólar cierra con alza de $ 16 y arriesga nuevos máximos por la expectativa de que la Fed seguirá subiendo las tasas en 2027",
       "link": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-ewm4c",
       "fecha": "Thu, 10 Dec 2026 19:10:19 GMT",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Fintech Banca.me levanta capital y deuda para aumentar su cartera de créditos hipotecarios no bancarios",
-      "link": "http://www.df.cl/df-lab/innovacion-y-startups/fintech-banca-me-levanta-deuda-y-capital-para-profundizar-su-entrada-al",
-      "fecha": "Thu, 10 Dec 2026 15:04:43 GMT",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Juana Nazal declina asumir como subsecretaria de Vivienda en medio del recambio de autoridades del ministerio",
-      "link": "http://www.df.cl/empresas/construccion/juana-nazal-declina-asumir-como-subsecretaria-de-vivienda-en-medio-del",
-      "fecha": "Thu, 10 Dec 2026 14:49:34 GMT",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "De JPMorgan a Nestlé, las empresas y organizaciones que han sufrido los mayores ciberataques e interrupciones técnicas este trimestre",
-      "link": "http://www.df.cl/df-lab/mundo/de-jpmorgan-a-nestle-las-empresas-y-organizaciones-que-han-sufrido-los",
-      "fecha": "Thu, 10 Dec 2026 11:36:06 GMT",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "De Mapocho Pedaleable a Paseo Fluvial: tras 16 años de trámites, partirá construcción de icónica obra en Santiago",
-      "link": "http://www.df.cl/empresas/construccion/de-mapocho-pedaleable-a-paseo-fluvial-tras-16-anos-de-tramites-en-2027",
-      "fecha": "Thu, 10 Dec 2026 14:19:30 GMT",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Mercados retoman las caídas y el dólar sube tras mensaje de la Fed",
-      "link": "http://www.df.cl/primer-click/mercados-retoman-las-caidas-y-el-dolar-sube-tras-mensaje-de-la-fed",
-      "fecha": "Thu, 10 Dec 2026 10:40:05 GMT",
       "fuente": "Diario Financiero"
     },
     {
@@ -457,7 +439,7 @@
       },
       {
         "fecha": "2026-12-11",
-        "valor": 41509.95
+        "valor": 41517.96
       }
     ],
     "dolar": [
@@ -819,7 +801,7 @@
       },
       {
         "fecha": "2026-12-11",
-        "valor": 1024.18
+        "valor": 1029.09
       }
     ],
     "tpm": [
@@ -1548,12 +1530,12 @@
     ]
   },
   "dato_remarcable": {
-    "indicador": "uf",
-    "nombre": "la UF",
-    "cambio_pct": 0.0,
-    "score": 2.211,
+    "indicador": "dolar",
+    "nombre": "el dólar",
+    "cambio_pct": 0.48,
+    "score": 0.598,
     "modo": "zscore",
-    "valor_actual": 41509.95,
+    "valor_actual": 1029.09,
     "fecha": "2026-12-11"
   }
 }
