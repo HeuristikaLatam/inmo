@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-11T09:55:27.389678+00:00",
+  "generado": "2026-12-12T00:59:39.617115+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
@@ -31,33 +31,21 @@
   },
   "titulares": [
     {
-      "titulo": "Paulina Vodanovic, presidenta del PS y el reemplazo de Costa en el Banco Central: “Es importante preservar una composición plural del Consejo”",
-      "link": "http://www.df.cl/economia-y-politica/macro/paulina-vodanovic-presidenta-del-ps-y-el-reemplazo-de-costa-en-el-banco",
-      "fecha": "Thu, 10 Dec 2026 23:42:43 GMT",
+      "titulo": "Lo que debes saber al terminar la semana I Nuevo ministro de Vivienda, alza del IPC y la Fed",
+      "link": "http://www.df.cl/senal-df/doble-shot/nuevo-ministro-de-vivienda-alza-del-ipc-y-la-fed-marcaron-la-agenda",
+      "fecha": "Fri, 11 Dec 2026 23:04:32 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "AGF Bice cruza la frontera y lanza fondo de deuda privada automotriz en Perú junto a los Kaufmann",
-      "link": "http://www.df.cl/mercados/bolsa-monedas/agf-bice-cruza-la-frontera-y-lanza-fondo-de-deuda-privada-automotriz-en",
-      "fecha": "Thu, 10 Dec 2026 22:34:38 GMT",
+      "titulo": "Dólar cierra con una baja de casi $ 20 mientras el petróleo se hunde por eventos que alivian las expectativas sobre Medio Oriente",
+      "link": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-fk2g9",
+      "fecha": "Fri, 11 Dec 2026 19:18:58 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Un 2026 en recesión, un dólar sobre $ 1.000 y una tasa sin cambios destacan en las últimas proyecciones del mercado",
-      "link": "http://www.df.cl/economia-y-politica/macro/mercado-preve-que-el-banco-central-mantendra-la-tasa-clave-en-su-reunion-de",
-      "fecha": "Thu, 10 Dec 2026 23:10:16 GMT",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Franco Parisi critica medidas del gobierno por desempleo y propone usar Fondo de Cesantía para subsidio",
-      "link": "http://www.df.cl/economia-y-politica/congreso/franco-parisi-critica-medidas-del-gobierno-por-desempleo-y-propone-usar",
-      "fecha": "Thu, 10 Dec 2026 21:32:28 GMT",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Dólar cierra con alza de $ 16 y arriesga nuevos máximos por la expectativa de que la Fed seguirá subiendo las tasas en 2027",
-      "link": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-ewm4c",
-      "fecha": "Thu, 10 Dec 2026 19:10:19 GMT",
+      "titulo": "Brasil aprovecha las bajas tasas de interés de China con su primer “bono panda”",
+      "link": "http://www.df.cl/internacional/economia/brasil-aprovecha-las-bajas-tasas-de-interes-de-china-con-su-primer-bono",
+      "fecha": "Fri, 11 Dec 2026 19:05:03 GMT",
       "fuente": "Diario Financiero"
     },
     {
@@ -73,18 +61,14 @@
       "fuente": "Cooperativa"
     },
     {
-      "titulo": "Poduje y otras autoridades están como imputados tras querella de empresa por reconstrucción en Viña",
-      "link": "https://www.biobiochile.cl/noticias/nacional/region-de-valparaiso/2026/12/10/poduje-y-otras-autoridades-estan-como-imputados-tras-querella-de-empresa-por-reconstruccion-en-vina.shtml",
-      "fecha": "Fri, 11 Dec 2026 02:15:59 +0000",
-      "fuente": "BioBioChile"
+      "titulo": "Mercados: la semana en datos",
+      "link": "http://www.df.cl/senal-df/senales-financieras/mercados-la-semana-en-datos-0",
+      "fecha": "Fri, 11 Dec 2026 23:41:15 GMT",
+      "fuente": "Diario Financiero"
     }
   ],
   "historial": {
     "uf": [
-      {
-        "fecha": "2026-09-11",
-        "valor": 40901.94
-      },
       {
         "fecha": "2026-09-12",
         "valor": 40910.1
@@ -440,13 +424,13 @@
       {
         "fecha": "2026-12-11",
         "valor": 41517.96
+      },
+      {
+        "fecha": "2026-12-12",
+        "valor": 41517.96
       }
     ],
     "dolar": [
-      {
-        "fecha": "2026-09-11",
-        "valor": 937.17
-      },
       {
         "fecha": "2026-09-12",
         "valor": 937.17
@@ -802,13 +786,13 @@
       {
         "fecha": "2026-12-11",
         "valor": 1029.09
+      },
+      {
+        "fecha": "2026-12-12",
+        "valor": 1029.09
       }
     ],
     "tpm": [
-      {
-        "fecha": "2026-09-11",
-        "valor": 4.5
-      },
       {
         "fecha": "2026-09-12",
         "valor": 4.5
@@ -1163,15 +1147,15 @@
       },
       {
         "fecha": "2026-12-11",
+        "valor": 4.5
+      },
+      {
+        "fecha": "2026-12-12",
         "valor": 4.5
       }
     ],
     "tasa_hipotecaria": [
       {
-        "fecha": "2026-09-11",
-        "valor": 4.3
-      },
-      {
         "fecha": "2026-09-12",
         "valor": 4.3
       },
@@ -1526,16 +1510,20 @@
       {
         "fecha": "2026-12-11",
         "valor": 4.44
+      },
+      {
+        "fecha": "2026-12-12",
+        "valor": 4.44
       }
     ]
   },
   "dato_remarcable": {
-    "indicador": "dolar",
-    "nombre": "el dólar",
-    "cambio_pct": 0.48,
-    "score": 0.598,
+    "indicador": "uf",
+    "nombre": "la UF",
+    "cambio_pct": 0.0,
+    "score": 2.211,
     "modo": "zscore",
-    "valor_actual": 1029.09,
-    "fecha": "2026-12-11"
+    "valor_actual": 41517.96,
+    "fecha": "2026-12-12"
   }
 }
