@@ -1,11 +1,11 @@
 {
-  "generado": "2026-12-12T02:18:37.218495+00:00",
+  "generado": "2026-12-12T10:21:44.737853+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
       "unidad": "Pesos",
-      "valor": 41517.96,
-      "fecha": "2026-12-11T03:00:00.000Z"
+      "valor": 41525.97,
+      "fecha": "2026-12-12T03:00:00.000Z"
     },
     "dolar": {
       "nombre": "Dólar observado",
@@ -427,7 +427,7 @@
       },
       {
         "fecha": "2026-12-12",
-        "valor": 41517.96
+        "valor": 41525.97
       }
     ],
     "dolar": [
@@ -1520,10 +1520,10 @@
   "dato_remarcable": {
     "indicador": "uf",
     "nombre": "la UF",
-    "cambio_pct": 0.0,
-    "score": 2.211,
+    "cambio_pct": 0.02,
+    "score": 0.334,
     "modo": "zscore",
-    "valor_actual": 41517.96,
+    "valor_actual": 41525.97,
     "fecha": "2026-12-12"
   }
 }
