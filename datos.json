@@ -1,11 +1,11 @@
 {
-  "generado": "2026-12-13T01:00:54.754282+00:00",
+  "generado": "2026-12-13T08:18:10.548397+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
       "unidad": "Pesos",
-      "valor": 41525.97,
-      "fecha": "2026-12-12T03:00:00.000Z"
+      "valor": 41533.99,
+      "fecha": "2026-12-13T03:00:00.000Z"
     },
     "dolar": {
       "nombre": "Dólar observado",
@@ -61,9 +61,9 @@
       "fuente": "Cooperativa"
     },
     {
-      "titulo": "Betis de Pellegrini sufrió y solo logró un empate ante Racing por La Liga: equipo acabó entre pifias",
-      "link": "https://www.biobiochile.cl/noticias/deportes/futbol-internacional/notas-futbol-internacional/2026/12/12/betis-de-pellegrini-sufrio-y-solo-logro-un-empate-ante-racing-por-la-liga-equipo-acabo-entre-pifias.shtml",
-      "fecha": "Sat, 12 Dec 2026 22:28:10 +0000",
+      "titulo": "No pudo con el favorito: Tanke Ewert cayó por TKO en el primer round ante Damian Pinas en UFC 335",
+      "link": "https://www.biobiochile.cl/noticias/deportes/mas-deportes/2026/12/12/no-hubo-sorpresa-tanke-ewert-cayo-en-el-primer-round-ante-favorito-damian-pinas-en-el-ufc-335.shtml",
+      "fecha": "Sun, 13 Dec 2026 02:38:42 +0000",
       "fuente": "BioBioChile"
     }
   ],
@@ -427,7 +427,7 @@
       },
       {
         "fecha": "2026-12-13",
-        "valor": 41525.97
+        "valor": 41533.99
       }
     ],
     "dolar": [
@@ -1520,10 +1520,10 @@
   "dato_remarcable": {
     "indicador": "uf",
     "nombre": "la UF",
-    "cambio_pct": 0.0,
-    "score": 2.211,
+    "cambio_pct": 0.02,
+    "score": 0.338,
     "modo": "zscore",
-    "valor_actual": 41525.97,
+    "valor_actual": 41533.99,
     "fecha": "2026-12-13"
   }
 }
