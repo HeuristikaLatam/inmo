@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-13T23:21:08.437618+00:00",
+  "generado": "2026-12-14T00:41:04.097020+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
@@ -61,18 +61,14 @@
       "fuente": "Cooperativa"
     },
     {
-      "titulo": "Trump apunta a cerrar acuerdos con India y Vietnam y prolongar la tregua comercial con China en un tenso G20 en Miami",
-      "link": "http://www.df.cl/internacional/politica/trump-rompe-con-dos-decadas-de-tradicion-del-g20-y-lleva-su-propia-agenda-a",
-      "fecha": "Sun, 13 Dec 2026 20:47:23 GMT",
-      "fuente": "Diario Financiero"
+      "titulo": "Boutique Cecilia Sanz de Concepción sufre millonario robo: delincuentes escaparon en vehículo",
+      "link": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/13/boutique-cecilia-sanz-de-concepcion-sufre-millonario-robo-delincuentes-escaparon-en-vehiculo.shtml",
+      "fecha": "Mon, 14 Dec 2026 00:29:47 +0000",
+      "fuente": "BioBioChile"
     }
   ],
   "historial": {
     "uf": [
-      {
-        "fecha": "2026-09-13",
-        "valor": 40918.25
-      },
       {
         "fecha": "2026-09-14",
         "valor": 40926.41
@@ -428,13 +424,13 @@
       {
         "fecha": "2026-12-13",
         "valor": 41533.99
+      },
+      {
+        "fecha": "2026-12-14",
+        "valor": 41533.99
       }
     ],
     "dolar": [
-      {
-        "fecha": "2026-09-13",
-        "valor": 937.17
-      },
       {
         "fecha": "2026-09-14",
         "valor": 940.91
@@ -790,13 +786,13 @@
       {
         "fecha": "2026-12-13",
         "valor": 1029.09
+      },
+      {
+        "fecha": "2026-12-14",
+        "valor": 1029.09
       }
     ],
     "tpm": [
-      {
-        "fecha": "2026-09-13",
-        "valor": 4.5
-      },
       {
         "fecha": "2026-09-14",
         "valor": 4.5
@@ -1151,15 +1147,15 @@
       },
       {
         "fecha": "2026-12-13",
+        "valor": 4.5
+      },
+      {
+        "fecha": "2026-12-14",
         "valor": 4.5
       }
     ],
     "tasa_hipotecaria": [
       {
-        "fecha": "2026-09-13",
-        "valor": 4.3
-      },
-      {
         "fecha": "2026-09-14",
         "valor": 4.3
       },
@@ -1513,6 +1509,10 @@
       },
       {
         "fecha": "2026-12-13",
+        "valor": 4.44
+      },
+      {
+        "fecha": "2026-12-14",
         "valor": 4.44
       }
     ]
@@ -1520,10 +1520,10 @@
   "dato_remarcable": {
     "indicador": "uf",
     "nombre": "la UF",
-    "cambio_pct": 0.02,
-    "score": 0.338,
+    "cambio_pct": 0.0,
+    "score": 2.21,
     "modo": "zscore",
     "valor_actual": 41533.99,
-    "fecha": "2026-12-13"
+    "fecha": "2026-12-14"
   }
 }
