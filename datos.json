@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-14T09:16:42.882897+00:00",
+  "generado": "2026-12-15T04:17:17.948742+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
@@ -23,24 +23,60 @@
   "tasa_hipotecaria": {
     "nombre": "Tasa hipotecaria promedio (TIP)",
     "unidad": "Porcentaje",
-    "valor": 4.44,
-    "fecha": "2026-11-14",
+    "valor": 4.52,
+    "fecha": "2026-12-15",
     "detalle": {
-      "Hipotecario UF (>1 año, hasta 2.000 UF)": 4.44
+      "Hipotecario UF (>1 año, hasta 2.000 UF)": 4.52
     }
   },
   "titulares": [
     {
-      "titulo": "Parque Arauco destinará US$ 125 millones a invertir en nuevos edificios para arriendo y casi duplicará su oferta en Latinoamérica a 2029",
-      "link": "http://www.df.cl/empresas/industria/parque-arauco-destinara-us-125-millones-a-invertir-en-nuevos-edificios",
-      "fecha": "Fri, 11 Dec 2026 22:38:34 GMT",
+      "titulo": "Inversión inmobiliaria: las oportunidades que abre la Ley del 5% y las comunas con mayores retornos por arriendo",
+      "link": "http://www.df.cl/empresas/construccion/ni-las-condes-ni-vitacura-las-comunas-de-santiago-que-lideran-en",
+      "fecha": "Mon, 14 Dec 2026 22:56:44 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Lo que debes saber al terminar la semana I Nuevo ministro de Vivienda, alza del IPC y la Fed",
-      "link": "http://www.df.cl/senal-df/doble-shot/nuevo-ministro-de-vivienda-alza-del-ipc-y-la-fed-marcaron-la-agenda",
-      "fecha": "Fri, 11 Dec 2026 23:04:32 GMT",
+      "titulo": "El testamento de Warren Buffett: dejó US$ 100 millones a su viuda, US$ 20 millones a cada hijo y US$ 3 millones a su histórica asistente",
+      "link": "http://www.df.cl/internacional/testamento-de-warren-buffett-dejo-us-100-millones-a-su-viuda-us-20",
+      "fecha": "Mon, 14 Dec 2026 20:01:07 GMT",
       "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Dólar se dispara casi $ 10 al cierre mientras el cobre resiente un nuevo episodio de aversión al riesgo en los mercados",
+      "link": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-n67wp",
+      "fecha": "Mon, 14 Dec 2026 20:27:24 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "BTG Pactual explica las posibles \"alzas dovish\" del Banco Central y detalla su cartera de bonos chilenos para enfrentar 2027",
+      "link": "http://www.df.cl/mercados/renta-fija/btg-pactual-explica-las-posibles-alzas-dovish-del-banco-central-y-detalla",
+      "fecha": "Mon, 14 Dec 2026 18:58:29 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "“Las agendas y los compromisos se mantienen”: nuevo ministro de Vivienda y Urbanismo garantiza continuidad en reconstrucción del Biobío",
+      "link": "http://www.df.cl/regiones/biobio/las-agendas-y-los-compromisos-se-mantienen-nuevo-ministro-de-vivienda-y",
+      "fecha": "Mon, 14 Dec 2026 17:39:11 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Termas El Corazón, de la familia Bianchini, busca crecer 37% en capacidad hotelera y superar las UF 130 mil en ventas anuales",
+      "link": "http://www.df.cl/regiones/valparaiso/empresas/termas-el-corazon-busca-crecer-un-37-en-capacidad-hotelera-y-superar-las",
+      "fecha": "Mon, 14 Dec 2026 21:50:25 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Cámara de Comercio de Estados Unidos reconoce a AmCham Chile por impulsar avances en propiedad intelectual",
+      "link": "http://www.df.cl/economia-y-politica/comercio-exterior/camara-de-comercio-de-estados-unidos-reconoce-a-amcham-chile-por-impulsar",
+      "fecha": "Mon, 14 Dec 2026 22:15:59 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Grupo de Política Monetaria recomienda que la tasa de interés siga en 4,5%",
+      "link": "https://www.cooperativa.cl/noticias/economia/banco-central/tasa-de-interes/grupo-de-politica-monetaria-recomienda-que-la-tasa-de-interes-siga-en/2026-12-14/144507.html",
+      "fecha": "Mon, 14 Dec 2026 14:45:07 -0300",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "Revés para Trump: Reserva Federal subió la tasa de interés en EE.UU. por segunda vez en el año",
@@ -49,36 +85,14 @@
       "fuente": "Cooperativa"
     },
     {
-      "titulo": "Subsidio a combustibles: México suma 4.052 millones de dólares en 2026",
-      "link": "https://www.cooperativa.cl/noticias/mundo/mexico/subsidio-a-combustibles-mexico-suma-4-052-millones-de-dolares-en-2026/2026-12-07/134021.html",
-      "fecha": "Mon, 07 Dec 2026 13:40:21 -0300",
-      "fuente": "Cooperativa"
-    },
-    {
-      "titulo": "Schalper propone triplicar subsidios al empleo ante inquietud oficialista por aumento de la cesantía",
-      "link": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/13/schalper-propone-triplicar-subsidios-al-empleo-ante-inquietud-oficialista-por-aumento-de-la-cesantia.shtml",
-      "fecha": "Mon, 14 Dec 2026 02:39:17 +0000",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Participante de la \"Casa de Cristal\" de ’GH’ sufre crisis de pánico tras pelea: \"Estoy muy agotado\"",
-      "link": "https://www.biobiochile.cl/noticias/espectaculos-y-tv/notas-espectaculos-tv/2026/12/13/participante-de-la-casa-de-cristal-de-gh-sufre-crisis-de-panico-tras-pelea-estoy-muy-agotado.shtml",
-      "fecha": "Mon, 14 Dec 2026 01:55:09 +0000",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Boutique Cecilia Sanz de Concepción sufre millonario robo: delincuentes escaparon en vehículo",
-      "link": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/13/boutique-cecilia-sanz-de-concepcion-sufre-millonario-robo-delincuentes-escaparon-en-vehiculo.shtml",
-      "fecha": "Mon, 14 Dec 2026 00:29:47 +0000",
+      "titulo": "Valenzuela pide a Quiroz condonar deudas de pymes y advierte: Le queda poca línea de crédito política",
+      "link": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/14/valenzuela-pide-a-quiroz-condonar-deudas-de-pymes-y-advierte-le-queda-poca-linea-de-credito-politica.shtml",
+      "fecha": "Tue, 15 Dec 2026 00:02:06 +0000",
       "fuente": "BioBioChile"
     }
   ],
   "historial": {
     "uf": [
-      {
-        "fecha": "2026-09-14",
-        "valor": 40926.41
-      },
       {
         "fecha": "2026-09-15",
         "valor": 40934.58
@@ -434,13 +448,13 @@
       {
         "fecha": "2026-12-14",
         "valor": 41542
+      },
+      {
+        "fecha": "2026-12-15",
+        "valor": 41542
       }
     ],
     "dolar": [
-      {
-        "fecha": "2026-09-14",
-        "valor": 940.91
-      },
       {
         "fecha": "2026-09-15",
         "valor": 957.53
@@ -796,13 +810,13 @@
       {
         "fecha": "2026-12-14",
         "valor": 1031.2
+      },
+      {
+        "fecha": "2026-12-15",
+        "valor": 1031.2
       }
     ],
     "tpm": [
-      {
-        "fecha": "2026-09-14",
-        "valor": 4.5
-      },
       {
         "fecha": "2026-09-15",
         "valor": 4.5
@@ -1157,15 +1171,15 @@
       },
       {
         "fecha": "2026-12-14",
+        "valor": 4.5
+      },
+      {
+        "fecha": "2026-12-15",
         "valor": 4.5
       }
     ],
     "tasa_hipotecaria": [
       {
-        "fecha": "2026-09-14",
-        "valor": 4.3
-      },
-      {
         "fecha": "2026-09-15",
         "valor": 4.34
       },
@@ -1520,16 +1534,20 @@
       {
         "fecha": "2026-12-14",
         "valor": 4.44
+      },
+      {
+        "fecha": "2026-12-15",
+        "valor": 4.52
       }
     ]
   },
   "dato_remarcable": {
-    "indicador": "uf",
-    "nombre": "la UF",
-    "cambio_pct": 0.02,
-    "score": 0.335,
+    "indicador": "tasa_hipotecaria",
+    "nombre": "la tasa hipotecaria promedio",
+    "cambio_pct": 1.8,
+    "score": 5.938,
     "modo": "zscore",
-    "valor_actual": 41542,
-    "fecha": "2026-12-14"
+    "valor_actual": 4.52,
+    "fecha": "2026-12-15"
   }
 }
