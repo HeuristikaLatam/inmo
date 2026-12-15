@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-15T06:23:43.726754+00:00",
+  "generado": "2026-12-15T14:53:33.417297+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
@@ -31,6 +31,42 @@
   },
   "titulares": [
     {
+      "titulo": "Dólar pierde los $ 1.030 tras la caída de los precios al productor en EEUU y previo a la decisión de política del Banco Central",
+      "link": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-9ewbg",
+      "fecha": "Tue, 15 Dec 2026 14:44:46 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Chile se enfrenta a una difícil decisión sobre las tasas de interés ante la recesión y una inflación elevada",
+      "link": "http://www.df.cl/economia-y-politica/macro/chile-se-enfrenta-a-una-dificil-decision-sobre-las-tasas-de-interes-entre",
+      "fecha": "Tue, 15 Dec 2026 14:26:43 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "El precio del cobre toca en Londres su mínimo de un año por el alza del dólar y las preocupaciones sobre la demanda de la IA",
+      "link": "http://www.df.cl/mercados/commodities/el-cobre-se-estabiliza-en-londres-tras-tocar-su-menor-precio-en-un-ano-ante",
+      "fecha": "Tue, 15 Dec 2026 10:51:43 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Gobierno anuncia nuevas medidas pro empleo con foco en reforzar los subsidios del plan “Chile Despega”",
+      "link": "http://www.df.cl/economia-y-politica/laboral-personas/gobierno-anuncia-nuevas-medidas-pro-empleo-con-foco-en-reforzar-los",
+      "fecha": "Tue, 15 Dec 2026 00:18:51 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Gobierno nominaría la próxima semana a Fontaine para reemplazar a Costa en el Banco Central",
+      "link": "http://www.df.cl/economia-y-politica/macro/gobierno-nominaria-la-proxima-semana-a-fontaine-para-reemplazar-a-costa-en",
+      "fecha": "Tue, 15 Dec 2026 10:09:40 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Economistas del GPM sugieren mantener la tasa con la lupa puesta en el impacto del dólar en la inflación",
+      "link": "http://www.df.cl/economia-y-politica/macro/economistas-del-gpm-sugieren-mantener-la-tasa-con-la-lupa-puesta-en-el",
+      "fecha": "Mon, 14 Dec 2026 22:41:48 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
       "titulo": "Inversión inmobiliaria: las oportunidades que abre la Ley del 5% y las comunas con mayores retornos por arriendo",
       "link": "http://www.df.cl/empresas/construccion/ni-las-condes-ni-vitacura-las-comunas-de-santiago-que-lideran-en",
       "fecha": "Mon, 14 Dec 2026 22:56:44 GMT",
@@ -49,30 +85,6 @@
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "BTG Pactual explica las posibles \"alzas dovish\" del Banco Central y detalla su cartera de bonos chilenos para enfrentar 2027",
-      "link": "http://www.df.cl/mercados/renta-fija/btg-pactual-explica-las-posibles-alzas-dovish-del-banco-central-y-detalla",
-      "fecha": "Mon, 14 Dec 2026 18:58:29 GMT",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "“Las agendas y los compromisos se mantienen”: nuevo ministro de Vivienda y Urbanismo garantiza continuidad en reconstrucción del Biobío",
-      "link": "http://www.df.cl/regiones/biobio/las-agendas-y-los-compromisos-se-mantienen-nuevo-ministro-de-vivienda-y",
-      "fecha": "Mon, 14 Dec 2026 17:39:11 GMT",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Termas El Corazón, de la familia Bianchini, busca crecer 37% en capacidad hotelera y superar las UF 130 mil en ventas anuales",
-      "link": "http://www.df.cl/regiones/valparaiso/empresas/termas-el-corazon-busca-crecer-un-37-en-capacidad-hotelera-y-superar-las",
-      "fecha": "Mon, 14 Dec 2026 21:50:25 GMT",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Cámara de Comercio de Estados Unidos reconoce a AmCham Chile por impulsar avances en propiedad intelectual",
-      "link": "http://www.df.cl/economia-y-politica/comercio-exterior/camara-de-comercio-de-estados-unidos-reconoce-a-amcham-chile-por-impulsar",
-      "fecha": "Mon, 14 Dec 2026 22:15:59 GMT",
-      "fuente": "Diario Financiero"
-    },
-    {
       "titulo": "Grupo de Política Monetaria recomienda que la tasa de interés siga en 4,5%",
       "link": "https://www.cooperativa.cl/noticias/economia/banco-central/tasa-de-interes/grupo-de-politica-monetaria-recomienda-que-la-tasa-de-interes-siga-en/2026-12-14/144507.html",
       "fecha": "Mon, 14 Dec 2026 14:45:07 -0300",
@@ -85,9 +97,9 @@
       "fuente": "Cooperativa"
     },
     {
-      "titulo": "Valenzuela pide a Quiroz condonar deudas de pymes y advierte: Le queda poca línea de crédito política",
-      "link": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/14/valenzuela-pide-a-quiroz-condonar-deudas-de-pymes-y-advierte-le-queda-poca-linea-de-credito-politica.shtml",
-      "fecha": "Tue, 15 Dec 2026 00:02:06 +0000",
+      "titulo": "Último llamado del año para postular a una estufa a pellet si vives en una de estas comunas",
+      "link": "https://www.biobiochile.cl/noticias/servicios/toma-nota/2026/12/15/ultimo-llamado-del-ano-para-postular-a-una-estufa-a-pellet-si-vives-en-una-de-estas-comunas.shtml",
+      "fecha": "Tue, 15 Dec 2026 13:53:48 +0000",
       "fuente": "BioBioChile"
     }
   ],
