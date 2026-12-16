@@ -1,23 +1,23 @@
 {
-  "generado": "2026-12-16T03:21:07.285082+00:00",
+  "generado": "2026-12-16T04:13:17.989230+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
       "unidad": "Pesos",
-      "valor": 41550.02,
-      "fecha": "2026-12-15T03:00:00.000Z"
+      "valor": 41558.04,
+      "fecha": "2026-12-16T03:00:00.000Z"
     },
     "dolar": {
       "nombre": "Dólar observado",
       "unidad": "Pesos",
-      "valor": 1030.7,
-      "fecha": "2026-12-15T03:00:00.000Z"
+      "valor": 1023.86,
+      "fecha": "2026-12-16T03:00:00.000Z"
     },
     "tpm": {
       "nombre": "Tasa Política Monetaria (TPM)",
       "unidad": "Porcentaje",
-      "valor": 4.5,
-      "fecha": "2026-12-15T03:00:00.000Z"
+      "valor": 4.75,
+      "fecha": "2026-12-16T03:00:00.000Z"
     }
   },
   "tasa_hipotecaria": {
@@ -463,7 +463,7 @@
       },
       {
         "fecha": "2026-12-16",
-        "valor": 41550.02
+        "valor": 41558.04
       }
     ],
     "dolar": [
@@ -825,7 +825,7 @@
       },
       {
         "fecha": "2026-12-16",
-        "valor": 1030.7
+        "valor": 1023.86
       }
     ],
     "tpm": [
@@ -1187,7 +1187,7 @@
       },
       {
         "fecha": "2026-12-16",
-        "valor": 4.5
+        "valor": 4.75
       }
     ],
     "tasa_hipotecaria": [
@@ -1554,12 +1554,12 @@
     ]
   },
   "dato_remarcable": {
-    "indicador": "uf",
-    "nombre": "la UF",
-    "cambio_pct": 0.0,
-    "score": 2.21,
+    "indicador": "tpm",
+    "nombre": "la TPM",
+    "cambio_pct": 5.56,
+    "score": 5.556,
     "modo": "zscore",
-    "valor_actual": 41550.02,
+    "valor_actual": 4.75,
     "fecha": "2026-12-16"
   }
 }
