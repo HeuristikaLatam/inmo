@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-16T04:13:17.989230+00:00",
+  "generado": "2026-12-16T09:02:31.751462+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
@@ -30,6 +30,24 @@
     }
   },
   "titulares": [
+    {
+      "titulo": "La exención de IVA no resuelve quiénes pueden invertir en vivienda",
+      "link": "http://www.df.cl/opinion/cartas/la-exencion-de-iva-no-resuelve-quienes-pueden-invertir-en-vivienda",
+      "fecha": "Tue, 15 Dec 2026 22:26:39 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Seremi de Vivienda rechaza reclamación de Clínica Alemana y deja en jaque proyecto de salud mental en Lo Barnechea",
+      "link": "http://www.df.cl/empresas/salud/seremi-de-vivienda-rechaza-reclamacion-de-clinica-alemana-y-deja-en-jaque",
+      "fecha": "Tue, 15 Dec 2026 23:20:30 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Más de 134 mil adultos mayores han solicitado exención de contribuciones para su vivienda principal",
+      "link": "http://www.df.cl/economia-y-politica/df-tax/mas-de-134-mil-adultos-mayores-han-solicitado-exencion-de-contribuciones",
+      "fecha": "Tue, 15 Dec 2026 23:13:19 GMT",
+      "fuente": "Diario Financiero"
+    },
     {
       "titulo": "MK4: indicación sobre doble autenticación para compras en internet levanta alarmas de CMF y Banco Central",
       "link": "http://www.df.cl/mercados/bolsa-monedas/mk4-indicacion-sobre-doble-autenticacion-para-compras-en-internet-levanta",
@@ -79,28 +97,10 @@
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Chile se enfrenta a una difícil decisión sobre las tasas de interés ante la recesión y una inflación elevada",
-      "link": "http://www.df.cl/economia-y-politica/macro/chile-se-enfrenta-a-una-dificil-decision-sobre-las-tasas-de-interes-entre",
-      "fecha": "Tue, 15 Dec 2026 14:26:43 GMT",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "El precio del cobre toca en Londres su mínimo de un año por el alza del dólar y las preocupaciones sobre la demanda de la IA",
-      "link": "http://www.df.cl/mercados/commodities/el-cobre-se-estabiliza-en-londres-tras-tocar-su-menor-precio-en-un-ano-ante",
-      "fecha": "Tue, 15 Dec 2026 10:51:43 GMT",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Gobierno anuncia nuevas medidas pro empleo con foco en reforzar los subsidios del plan “Chile Despega”",
-      "link": "http://www.df.cl/economia-y-politica/laboral-personas/gobierno-anuncia-nuevas-medidas-pro-empleo-con-foco-en-reforzar-los",
-      "fecha": "Tue, 15 Dec 2026 00:18:51 GMT",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Gobierno nominaría la próxima semana a Fontaine para reemplazar a Costa en el Banco Central",
-      "link": "http://www.df.cl/economia-y-politica/macro/gobierno-nominaria-la-proxima-semana-a-fontaine-para-reemplazar-a-costa-en",
-      "fecha": "Tue, 15 Dec 2026 10:09:40 GMT",
-      "fuente": "Diario Financiero"
+      "titulo": "Banco Central decidió subir la tasa de interés ante \"la mayor inflación proyectada\"",
+      "link": "https://www.cooperativa.cl/noticias/economia/banco-central/tasa-de-interes/banco-central-decidio-subir-la-tasa-de-interes-ante-la-mayor-inflacion/2026-12-15/181202.html",
+      "fecha": "Tue, 15 Dec 2026 18:12:02 -0300",
+      "fuente": "Cooperativa"
     }
   ],
   "historial": {
