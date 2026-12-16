@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-15T14:53:33.417297+00:00",
+  "generado": "2026-12-16T03:21:07.285082+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
@@ -31,9 +31,51 @@
   },
   "titulares": [
     {
-      "titulo": "Dólar pierde los $ 1.030 tras la caída de los precios al productor en EEUU y previo a la decisión de política del Banco Central",
+      "titulo": "MK4: indicación sobre doble autenticación para compras en internet levanta alarmas de CMF y Banco Central",
+      "link": "http://www.df.cl/mercados/bolsa-monedas/mk4-indicacion-sobre-doble-autenticacion-para-compras-en-internet-levanta",
+      "fecha": "Wed, 16 Dec 2026 00:17:08 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "En penúltima reunión de Costa, Banco Central sube la tasa por primera vez en cuatro años y posterga a 2028 regreso de la inflación a la meta",
+      "link": "http://www.df.cl/economia-y-politica/macro/en-la-penultima-reunion-monetaria-de-rosanna-costa-el-banco-central-sube",
+      "fecha": "Tue, 15 Dec 2026 23:59:34 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Reajuste del sector público: comisión de Hacienda del Senado elimina el IFE para cesantes y visa ampliación de la invariabilidad tributaria de la Ley de Reconstrucción",
+      "link": "http://www.df.cl/economia-y-politica/laboral-personas/reajuste-del-sector-publico-comision-de-hacienda-del-senado-elimina-el-ife",
+      "fecha": "Tue, 15 Dec 2026 22:56:42 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "IPSA cierra a la baja previo a la decisión del Banco Central, que sorprendió con una subida de tasas de interés",
+      "link": "http://www.df.cl/mercados/bolsa-monedas/bolsas-hoy-yb2de",
+      "fecha": "Tue, 15 Dec 2026 21:37:38 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "El presidente de la Fed de Nueva York anticipa alza de tasas adicionales en EEUU",
+      "link": "http://www.df.cl/internacional/economia/el-presidente-de-la-fed-de-nueva-york-anticipa-alza-de-tasas-adicionales-en",
+      "fecha": "Tue, 15 Dec 2026 21:41:34 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Dólar cierra con una fuerte caída por especulaciones sobre alzas de tasas del Banco Central justo antes de su anuncio de política",
       "link": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-9ewbg",
-      "fecha": "Tue, 15 Dec 2026 14:44:46 GMT",
+      "fecha": "Tue, 15 Dec 2026 19:21:43 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "NASA y agencias de energía y patentes de EEUU sufren nueva ola de ciberataques impulsados por IA",
+      "link": "http://www.df.cl/df-lab/mundo/nasa-y-agencias-de-energia-y-patentes-de-eeuu-sufren-nueva-ola-de",
+      "fecha": "Tue, 15 Dec 2026 16:07:07 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "El auge de la minería y la inversión en IA impulsan los dividendos globales, con un alza de 19% en América Latina",
+      "link": "http://www.df.cl/mercados/bolsa-monedas/el-auge-de-la-mineria-y-la-inversion-en-ia-impulsan-los-dividendos",
+      "fecha": "Tue, 15 Dec 2026 15:35:12 GMT",
       "fuente": "Diario Financiero"
     },
     {
@@ -59,56 +101,10 @@
       "link": "http://www.df.cl/economia-y-politica/macro/gobierno-nominaria-la-proxima-semana-a-fontaine-para-reemplazar-a-costa-en",
       "fecha": "Tue, 15 Dec 2026 10:09:40 GMT",
       "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Economistas del GPM sugieren mantener la tasa con la lupa puesta en el impacto del dólar en la inflación",
-      "link": "http://www.df.cl/economia-y-politica/macro/economistas-del-gpm-sugieren-mantener-la-tasa-con-la-lupa-puesta-en-el",
-      "fecha": "Mon, 14 Dec 2026 22:41:48 GMT",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Inversión inmobiliaria: las oportunidades que abre la Ley del 5% y las comunas con mayores retornos por arriendo",
-      "link": "http://www.df.cl/empresas/construccion/ni-las-condes-ni-vitacura-las-comunas-de-santiago-que-lideran-en",
-      "fecha": "Mon, 14 Dec 2026 22:56:44 GMT",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "El testamento de Warren Buffett: dejó US$ 100 millones a su viuda, US$ 20 millones a cada hijo y US$ 3 millones a su histórica asistente",
-      "link": "http://www.df.cl/internacional/testamento-de-warren-buffett-dejo-us-100-millones-a-su-viuda-us-20",
-      "fecha": "Mon, 14 Dec 2026 20:01:07 GMT",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Dólar se dispara casi $ 10 al cierre mientras el cobre resiente un nuevo episodio de aversión al riesgo en los mercados",
-      "link": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-n67wp",
-      "fecha": "Mon, 14 Dec 2026 20:27:24 GMT",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Grupo de Política Monetaria recomienda que la tasa de interés siga en 4,5%",
-      "link": "https://www.cooperativa.cl/noticias/economia/banco-central/tasa-de-interes/grupo-de-politica-monetaria-recomienda-que-la-tasa-de-interes-siga-en/2026-12-14/144507.html",
-      "fecha": "Mon, 14 Dec 2026 14:45:07 -0300",
-      "fuente": "Cooperativa"
-    },
-    {
-      "titulo": "Revés para Trump: Reserva Federal subió la tasa de interés en EE.UU. por segunda vez en el año",
-      "link": "https://www.cooperativa.cl/noticias/mundo/ee-uu/economia/reves-para-trump-reserva-federal-subio-la-tasa-de-interes-en-ee-uu-por/2026-12-09/174737.html",
-      "fecha": "Wed, 09 Dec 2026 17:47:37 -0300",
-      "fuente": "Cooperativa"
-    },
-    {
-      "titulo": "Último llamado del año para postular a una estufa a pellet si vives en una de estas comunas",
-      "link": "https://www.biobiochile.cl/noticias/servicios/toma-nota/2026/12/15/ultimo-llamado-del-ano-para-postular-a-una-estufa-a-pellet-si-vives-en-una-de-estas-comunas.shtml",
-      "fecha": "Tue, 15 Dec 2026 13:53:48 +0000",
-      "fuente": "BioBioChile"
     }
   ],
   "historial": {
     "uf": [
-      {
-        "fecha": "2026-09-15",
-        "valor": 40934.58
-      },
       {
         "fecha": "2026-09-16",
         "valor": 40942.74
@@ -464,13 +460,13 @@
       {
         "fecha": "2026-12-15",
         "valor": 41550.02
+      },
+      {
+        "fecha": "2026-12-16",
+        "valor": 41550.02
       }
     ],
     "dolar": [
-      {
-        "fecha": "2026-09-15",
-        "valor": 957.53
-      },
       {
         "fecha": "2026-09-16",
         "valor": 955.37
@@ -826,13 +822,13 @@
       {
         "fecha": "2026-12-15",
         "valor": 1030.7
+      },
+      {
+        "fecha": "2026-12-16",
+        "valor": 1030.7
       }
     ],
     "tpm": [
-      {
-        "fecha": "2026-09-15",
-        "valor": 4.5
-      },
       {
         "fecha": "2026-09-16",
         "valor": 4.5
@@ -1188,13 +1184,13 @@
       {
         "fecha": "2026-12-15",
         "valor": 4.5
+      },
+      {
+        "fecha": "2026-12-16",
+        "valor": 4.5
       }
     ],
     "tasa_hipotecaria": [
-      {
-        "fecha": "2026-09-15",
-        "valor": 4.34
-      },
       {
         "fecha": "2026-09-16",
         "valor": 4.34
@@ -1550,16 +1546,20 @@
       {
         "fecha": "2026-12-15",
         "valor": 4.52
+      },
+      {
+        "fecha": "2026-12-16",
+        "valor": 4.52
       }
     ]
   },
   "dato_remarcable": {
-    "indicador": "tasa_hipotecaria",
-    "nombre": "la tasa hipotecaria promedio",
-    "cambio_pct": 1.8,
-    "score": 5.938,
+    "indicador": "uf",
+    "nombre": "la UF",
+    "cambio_pct": 0.0,
+    "score": 2.21,
     "modo": "zscore",
-    "valor_actual": 4.52,
-    "fecha": "2026-12-15"
+    "valor_actual": 41550.02,
+    "fecha": "2026-12-16"
   }
 }
