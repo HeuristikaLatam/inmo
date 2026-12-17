@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-16T19:23:16.343408+00:00",
+  "generado": "2026-12-17T01:13:11.151082+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
@@ -31,15 +31,27 @@
   },
   "titulares": [
     {
-      "titulo": "Grupo Errázuriz invertirá UF 250 mil para recuperar emblemático edificio abandonado en el centro de Concepción con proyecto habitacional",
-      "link": "http://www.df.cl/regiones/biobio/empresas/grupo-errazuriz-invertira-uf-250-mil-para-recuperar-edificio-abandonado-de",
-      "fecha": "Wed, 16 Dec 2026 19:14:20 GMT",
+      "titulo": "Dólar aparece como riesgo inflacionario, con la mitad de la canasta del IPC expuesta a sus variaciones",
+      "link": "http://www.df.cl/economia-y-politica/macro/alza-del-dolar-y-precio-del-petroleo-los-principales-riesgos",
+      "fecha": "Thu, 17 Dec 2026 00:11:18 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "IPSA pierde los 10.700 puntos y muestra uno de los peores desempeño de la región tras el aumento de tasas del Banco Central",
+      "titulo": "Banco Central confirma recesión este año, modera pronóstico de recuperación para 2027 y le pone fichas a 2028",
+      "link": "http://www.df.cl/economia-y-politica/macro/banco-central-asume-un-2026-en-recesion-y-reduce-el-rango-de-crecimiento",
+      "fecha": "Thu, 17 Dec 2026 00:33:49 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Economistas respaldan alza de la TPM ante presiones inflacionarias, pero advierten sobre limitado margen para reactivar la economía",
+      "link": "http://www.df.cl/economia-y-politica/macro/economistas-respaldan-alza-de-la-tpm-ante-presiones-inflacionarias-pero",
+      "fecha": "Wed, 16 Dec 2026 22:26:13 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "IPSA cierra con fuerte caída y muestra uno de los peores desempeños de la región tras el aumento de tasas del Banco Central",
       "link": "http://www.df.cl/mercados/bolsa-monedas/bolsas-hoy-4tb53",
-      "fecha": "Wed, 16 Dec 2026 19:22:58 GMT",
+      "fecha": "Wed, 16 Dec 2026 21:15:41 GMT",
       "fuente": "Diario Financiero"
     },
     {
@@ -51,13 +63,7 @@
     {
       "titulo": "La Moneda oficializa a Juan Andrés Fontaine como candidato a suceder a Rosanna Costa en el Banco Central",
       "link": "http://www.df.cl/economia-y-politica/macro/la-moneda-oficializa-a-juan-andres-fontaine-como-candidato-a-suceder-a",
-      "fecha": "Wed, 16 Dec 2026 19:22:13 GMT",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "El mensaje de despedida de Costa en su último IPoM: “El trabajo del Banco Central debe ser un continuo que no comienza ni termina en una presidencia”",
-      "link": "http://www.df.cl/economia-y-politica/macro/el-mensaje-de-despedida-de-costa-en-su-ultimo-ipom-el-trabajo-del-banco",
-      "fecha": "Wed, 16 Dec 2026 16:22:49 GMT",
+      "fecha": "Wed, 16 Dec 2026 23:12:42 GMT",
       "fuente": "Diario Financiero"
     },
     {
@@ -69,46 +75,36 @@
     {
       "titulo": "Mercado de oficinas vive su mejor año desde 2020: Colliers proyecta un nuevo ciclo de desarrollo inmobiliario",
       "link": "http://www.df.cl/empresas/construccion/mercado-de-oficinas-vive-su-mejor-ano-desde-2020-colliers-proyecta-un",
-      "fecha": "Wed, 16 Dec 2026 15:18:42 GMT",
+      "fecha": "Wed, 16 Dec 2026 22:00:14 GMT",
       "fuente": "Diario Financiero"
     },
     {
       "titulo": "Fondo de capital privado en salud de LarrainVial en Europa cierra la cortina tras orden de la CMF por patrimonio insuficiente",
       "link": "http://www.df.cl/mercados/fondos-de-inversion/fondo-de-capital-privado-en-salud-de-larrainvial-en-europa-cierra-la",
-      "fecha": "Wed, 16 Dec 2026 15:01:40 GMT",
+      "fecha": "Wed, 16 Dec 2026 22:13:58 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Alza del dólar y precio del petróleo: los principales riesgos inflacionarios que el Banco Central advierte para 2027",
-      "link": "http://www.df.cl/economia-y-politica/macro/alza-del-dolar-y-precio-del-petroleo-los-principales-riesgos",
-      "fecha": "Wed, 16 Dec 2026 15:28:30 GMT",
-      "fuente": "Diario Financiero"
+      "titulo": "Corfo proyecta 700 millones de dólares para escalar negocios chilenos",
+      "link": "https://www.cooperativa.cl/noticias/economia/pymes/corfo-proyecta-700-millones-de-dolares-para-escalar-negocios-chilenos/2026-12-16/171801.html",
+      "fecha": "Wed, 16 Dec 2026 17:18:01 -0300",
+      "fuente": "Cooperativa"
     },
     {
-      "titulo": "Banco Central advierte sobre los impactos macro de El Niño y calcula que le restaría 0,3 décimas al PIB chileno este año",
-      "link": "http://www.df.cl/economia-y-politica/macro/banco-central-advierte-sobre-los-impactos-macro-de-el-nino-y-calcula-que-le",
-      "fecha": "Wed, 16 Dec 2026 18:57:35 GMT",
-      "fuente": "Diario Financiero"
+      "titulo": "Gobierno propuso a Juan Andrés Fontaine como nuevo consejero del Banco Central",
+      "link": "https://www.cooperativa.cl/noticias/economia/banco-central/gobierno-propuso-a-juan-andres-fontaine-como-nuevo-consejero-del-banco/2026-12-16/155805.html",
+      "fecha": "Wed, 16 Dec 2026 15:58:05 -0300",
+      "fuente": "Cooperativa"
     },
     {
-      "titulo": "Banco Central asume un 2026 en recesión y reduce el rango de crecimiento del PIB para el próximo año a 1,75%-2,75%",
-      "link": "http://www.df.cl/economia-y-politica/macro/banco-central-asume-un-2026-en-recesion-y-reduce-el-rango-de-crecimiento",
-      "fecha": "Wed, 16 Dec 2026 14:38:43 GMT",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Tono más duro de banqueros centrales da renovado impulso al dólar",
-      "link": "http://www.df.cl/primer-click/tono-mas-duro-de-banqueros-centrales-da-renovado-impulso-al-dolar",
-      "fecha": "Wed, 16 Dec 2026 10:37:04 GMT",
-      "fuente": "Diario Financiero"
+      "titulo": "Banco Central proyectó que Chile decrecerá 0,5% este 2026",
+      "link": "https://www.cooperativa.cl/noticias/economia/crecimiento/banco-central-proyecto-que-chile-decrecera-0-5-este-2026/2026-12-16/093043.html",
+      "fecha": "Wed, 16 Dec 2026 09:30:43 -0300",
+      "fuente": "Cooperativa"
     }
   ],
   "historial": {
     "uf": [
-      {
-        "fecha": "2026-09-16",
-        "valor": 40942.74
-      },
       {
         "fecha": "2026-09-17",
         "valor": 40950.9
@@ -464,13 +460,13 @@
       {
         "fecha": "2026-12-16",
         "valor": 41558.04
+      },
+      {
+        "fecha": "2026-12-17",
+        "valor": 41558.04
       }
     ],
     "dolar": [
-      {
-        "fecha": "2026-09-16",
-        "valor": 955.37
-      },
       {
         "fecha": "2026-09-17",
         "valor": 954.85
@@ -826,13 +822,13 @@
       {
         "fecha": "2026-12-16",
         "valor": 1023.86
+      },
+      {
+        "fecha": "2026-12-17",
+        "valor": 1023.86
       }
     ],
     "tpm": [
-      {
-        "fecha": "2026-09-16",
-        "valor": 4.5
-      },
       {
         "fecha": "2026-09-17",
         "valor": 4.5
@@ -1188,13 +1184,13 @@
       {
         "fecha": "2026-12-16",
         "valor": 4.75
+      },
+      {
+        "fecha": "2026-12-17",
+        "valor": 4.75
       }
     ],
     "tasa_hipotecaria": [
-      {
-        "fecha": "2026-09-16",
-        "valor": 4.34
-      },
       {
         "fecha": "2026-09-17",
         "valor": 4.34
@@ -1550,16 +1546,20 @@
       {
         "fecha": "2026-12-16",
         "valor": 4.52
+      },
+      {
+        "fecha": "2026-12-17",
+        "valor": 4.52
       }
     ]
   },
   "dato_remarcable": {
-    "indicador": "tpm",
-    "nombre": "la TPM",
-    "cambio_pct": 5.56,
-    "score": 5.556,
+    "indicador": "uf",
+    "nombre": "la UF",
+    "cambio_pct": 0.0,
+    "score": 2.21,
     "modo": "zscore",
-    "valor_actual": 4.75,
-    "fecha": "2026-12-16"
+    "valor_actual": 41558.04,
+    "fecha": "2026-12-17"
   }
 }
