@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-17T23:16:25.813553+00:00",
+  "generado": "2026-12-18T00:04:25.696568+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
@@ -31,6 +31,12 @@
   },
   "titulares": [
     {
+      "titulo": "Fondo con sede en Dubái se suma como socio de inmobiliaria Fundamenta: aportará US$ 280 millones",
+      "link": "http://www.df.cl/empresas/construccion/fondo-con-sede-en-dubai-se-suma-como-socio-de-inmobiliaria-fundamenta",
+      "fecha": "Fri, 18 Dec 2026 00:01:37 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
       "titulo": "Banco Central de Brasil reduce a la mitad su previsión de crecimiento para 2027",
       "link": "http://www.df.cl/internacional/economia/banco-central-de-brasil-reduce-a-la-mitad-su-prevision-de-crecimiento-para",
       "fecha": "Thu, 17 Dec 2026 22:16:03 GMT",
@@ -39,7 +45,7 @@
     {
       "titulo": "Nominación de Fontaine al Banco Central se aprobaría el próximo martes en el Senado con votos del oficialismo y del PPD",
       "link": "http://www.df.cl/economia-y-politica/congreso/nominacion-de-fontaine-al-banco-central-se-aprobaria-el-proximo-martes-en",
-      "fecha": "Thu, 17 Dec 2026 21:36:52 GMT",
+      "fecha": "Thu, 17 Dec 2026 23:59:04 GMT",
       "fuente": "Diario Financiero"
     },
     {
@@ -77,20 +83,10 @@
       "link": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/17/quiroz-busca-respaldo-del-ppd-para-facilitar-la-llegada-de-fontaine-al-banco-central.shtml",
       "fecha": "Thu, 17 Dec 2026 23:08:02 +0000",
       "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Alcalde de Puerto Montt critica que Senapred no decrete Alerta Roja tras tornado que dañó 76 viviendas",
-      "link": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/17/alcalde-de-puerto-montt-critica-que-senapred-no-decrete-alerta-roja-tras-tornado-que-dano-76-viviendas.shtml",
-      "fecha": "Thu, 17 Dec 2026 21:39:03 +0000",
-      "fuente": "BioBioChile"
     }
   ],
   "historial": {
     "uf": [
-      {
-        "fecha": "2026-09-17",
-        "valor": 40950.9
-      },
       {
         "fecha": "2026-09-18",
         "valor": 40959.07
@@ -446,13 +442,13 @@
       {
         "fecha": "2026-12-17",
         "valor": 41566.06
+      },
+      {
+        "fecha": "2026-12-18",
+        "valor": 41566.06
       }
     ],
     "dolar": [
-      {
-        "fecha": "2026-09-17",
-        "valor": 954.85
-      },
       {
         "fecha": "2026-09-18",
         "valor": 954.85
@@ -808,13 +804,13 @@
       {
         "fecha": "2026-12-17",
         "valor": 1009.79
+      },
+      {
+        "fecha": "2026-12-18",
+        "valor": 1009.79
       }
     ],
     "tpm": [
-      {
-        "fecha": "2026-09-17",
-        "valor": 4.5
-      },
       {
         "fecha": "2026-09-18",
         "valor": 4.5
@@ -1169,15 +1165,15 @@
       },
       {
         "fecha": "2026-12-17",
+        "valor": 4.75
+      },
+      {
+        "fecha": "2026-12-18",
         "valor": 4.75
       }
     ],
     "tasa_hipotecaria": [
       {
-        "fecha": "2026-09-17",
-        "valor": 4.34
-      },
-      {
         "fecha": "2026-09-18",
         "valor": 4.34
       },
@@ -1532,16 +1528,20 @@
       {
         "fecha": "2026-12-17",
         "valor": 4.52
+      },
+      {
+        "fecha": "2026-12-18",
+        "valor": 4.52
       }
     ]
   },
   "dato_remarcable": {
-    "indicador": "dolar",
-    "nombre": "el dólar",
-    "cambio_pct": -1.37,
-    "score": 2.389,
+    "indicador": "uf",
+    "nombre": "la UF",
+    "cambio_pct": 0.0,
+    "score": 2.21,
     "modo": "zscore",
-    "valor_actual": 1009.79,
-    "fecha": "2026-12-17"
+    "valor_actual": 41566.06,
+    "fecha": "2026-12-18"
   }
 }
