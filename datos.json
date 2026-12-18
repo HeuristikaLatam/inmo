@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-18T15:41:58.899581+00:00",
+  "generado": "2026-12-18T23:14:33.841580+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
@@ -31,15 +31,27 @@
   },
   "titulares": [
     {
-      "titulo": "IPSA pierde los 10.600 puntos y camina a cerrar en baja una semana marcada por las señales del Banco Central",
-      "link": "http://www.df.cl/mercados/bolsa-monedas/bolsas-hoy-8rbxr",
-      "fecha": "Fri, 18 Dec 2026 15:37:16 GMT",
+      "titulo": "Colombia subió inesperadamente la tasa de interés hasta 12,5%",
+      "link": "http://www.df.cl/internacional/economia/colombia-subio-inesperadamente-la-tasa-de-interes-hasta-12-5",
+      "fecha": "Fri, 18 Dec 2026 20:32:05 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Dólar cotiza plano mientras se calma el entusiasmo por acciones tecnológicas y su efecto en el precio del cobre",
+      "titulo": "Dólar cierra plano y completa una baja de $ 10 a nivel semanal mientras el cobre estabiliza sus recientes ganancias",
       "link": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-meglx",
-      "fecha": "Fri, 18 Dec 2026 15:15:43 GMT",
+      "fecha": "Fri, 18 Dec 2026 19:08:53 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Fontaine en ruta al Banco Central: sus posiciones sobre política monetaria y autonomía",
+      "link": "http://www.df.cl/senal-df/factor-economico/fontaine-en-ruta-al-banco-central-sus-posiciones-sobre-politica-monetaria",
+      "fecha": "Fri, 18 Dec 2026 17:44:08 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "El millonario fundo que Saieh vende en Santo Domingo para desarrollar un proyecto inmobiliario",
+      "link": "http://www.df.cl/df-mas/coffee-break/el-millonario-fundo-que-saieh-vende-en-santo-domingo-para-desarrollar-un",
+      "fecha": "Fri, 18 Dec 2026 18:06:05 GMT",
       "fuente": "Diario Financiero"
     },
     {
@@ -51,44 +63,8 @@
     {
       "titulo": "El regreso de las tasas altas: las acciones chilenas que pueden sacar ventaja del nuevo escenario",
       "link": "http://www.df.cl/senal-df/senales-financieras/el-regreso-de-las-tasas-altas-las-acciones-chilenas-que-pueden-sacar",
-      "fecha": "Fri, 18 Dec 2026 13:16:37 GMT",
+      "fecha": "Fri, 18 Dec 2026 19:35:32 GMT",
       "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "El dividendo pendiente de la IA en Chile",
-      "link": "http://www.df.cl/opinion/cartas/el-dividendo-pendiente-de-la-ia-en-chile",
-      "fecha": "Thu, 17 Dec 2026 23:31:59 GMT",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Más subsidios, inversión pública y adaptabilidad: las prioridades que esperan a Schalper en Trabajo",
-      "link": "http://www.df.cl/economia-y-politica/laboral-personas/mas-subsidios-inversion-publica-y-adaptabilidad-las-prioridades-que",
-      "fecha": "Fri, 18 Dec 2026 10:36:36 GMT",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Fondo con sede en Dubái se suma como socio de inmobiliaria Fundamenta: aportará US$ 280 millones",
-      "link": "http://www.df.cl/empresas/construccion/fondo-con-sede-en-dubai-se-suma-como-socio-de-inmobiliaria-fundamenta",
-      "fecha": "Fri, 18 Dec 2026 09:52:03 GMT",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Banco Central de Brasil reduce a la mitad su previsión de crecimiento para 2027",
-      "link": "http://www.df.cl/internacional/economia/banco-central-de-brasil-reduce-a-la-mitad-su-prevision-de-crecimiento-para",
-      "fecha": "Thu, 17 Dec 2026 22:16:03 GMT",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Nominación de Fontaine al Banco Central se aprobaría el próximo martes en el Senado con votos del oficialismo y del PPD",
-      "link": "http://www.df.cl/economia-y-politica/congreso/nominacion-de-fontaine-al-banco-central-se-aprobaria-el-proximo-martes-en",
-      "fecha": "Thu, 17 Dec 2026 23:59:04 GMT",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Corfo proyecta 700 millones de dólares para escalar negocios chilenos",
-      "link": "https://www.cooperativa.cl/noticias/economia/pymes/corfo-proyecta-700-millones-de-dolares-para-escalar-negocios-chilenos/2026-12-16/171801.html",
-      "fecha": "Wed, 16 Dec 2026 17:18:01 -0300",
-      "fuente": "Cooperativa"
     }
   ],
   "historial": {
