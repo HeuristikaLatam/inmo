@@ -139,7 +139,7 @@
     </div>
   </div>
   <div class="brand-tagline"><span class="dash"></span>Capacidad Humana Amplificada<span class="dash"></span></div>
-  <div class="update-note">La información que estás viendo fue cargada el 18-12-2026 a las 00:04.</div>
+  <div class="update-note">La información que estás viendo fue cargada el 18-12-2026 a las 14:31.</div>
 
   <section id="resumen" class="section">
     <h1>Indicadores del día</h1>
@@ -147,18 +147,18 @@
     <div class="kpis">
     <div class="kpi">
       <div class="kpi-label">UF</div>
-      <div class="kpi-val">$41.566,06</div>
-      <div class="kpi-fecha">17-12-2026</div>
+      <div class="kpi-val">$41.574,08</div>
+      <div class="kpi-fecha">18-12-2026</div>
     </div>
     <div class="kpi">
       <div class="kpi-label">Dólar obs.</div>
-      <div class="kpi-val">$1.010</div>
-      <div class="kpi-fecha">17-12-2026</div>
+      <div class="kpi-val">$1.013</div>
+      <div class="kpi-fecha">18-12-2026</div>
     </div>
     <div class="kpi">
       <div class="kpi-label">TPM</div>
       <div class="kpi-val">4.75%</div>
-      <div class="kpi-fecha">17-12-2026</div>
+      <div class="kpi-fecha">18-12-2026</div>
     </div>
     <div class="kpi">
       <div class="kpi-label">Tasa hipotecaria prom.</div>
@@ -169,8 +169,8 @@
     <div class="highlight-box">
       <div class="highlight-tag">Lo más inusual hoy</div>
       <div class="highlight-text">
-        El movimiento más fuera de lo común fue en <strong>la UF</strong>,
-        con un cambio de <strong>+0.0%</strong> respecto a su
+        El movimiento más fuera de lo común fue en <strong>el dólar</strong>,
+        con un cambio de <strong>+0.29%</strong> respecto a su
         punto anterior (18-12-2026).
       </div>
     </div>
@@ -214,6 +214,22 @@
     <div class="section-sub">Economía, finanzas e inmobiliario — filtrado de Diario Financiero, Cooperativa y BioBioChile.</div>
     <ul class="titulares-list">
         <li class="titular">
+          <a href="http://www.df.cl/senal-df/senales-financieras/el-regreso-de-las-tasas-altas-las-acciones-chilenas-que-pueden-sacar" target="_blank" rel="noopener">El regreso de las tasas altas: las acciones chilenas que pueden sacar ventaja del nuevo escenario</a>
+          <span class="titular-fuente">Diario Financiero</span>
+        </li>
+        <li class="titular">
+          <a href="http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-meglx" target="_blank" rel="noopener">Dólar abre con leve alza mientras se calma el entusiasmo por acciones tecnológicas y su efecto en el precio del cobre</a>
+          <span class="titular-fuente">Diario Financiero</span>
+        </li>
+        <li class="titular">
+          <a href="http://www.df.cl/opinion/cartas/el-dividendo-pendiente-de-la-ia-en-chile" target="_blank" rel="noopener">El dividendo pendiente de la IA en Chile</a>
+          <span class="titular-fuente">Diario Financiero</span>
+        </li>
+        <li class="titular">
+          <a href="http://www.df.cl/economia-y-politica/laboral-personas/mas-subsidios-inversion-publica-y-adaptabilidad-las-prioridades-que" target="_blank" rel="noopener">Más subsidios, inversión pública y adaptabilidad: las prioridades que esperan a Schalper en Trabajo</a>
+          <span class="titular-fuente">Diario Financiero</span>
+        </li>
+        <li class="titular">
           <a href="http://www.df.cl/empresas/construccion/fondo-con-sede-en-dubai-se-suma-como-socio-de-inmobiliaria-fundamenta" target="_blank" rel="noopener">Fondo con sede en Dubái se suma como socio de inmobiliaria Fundamenta: aportará US$ 280 millones</a>
           <span class="titular-fuente">Diario Financiero</span>
         </li>
@@ -234,20 +250,12 @@
           <span class="titular-fuente">Diario Financiero</span>
         </li>
         <li class="titular">
-          <a href="http://www.df.cl/internacional/economia/el-bce-sube-la-tasa-de-interes-hasta-2-75-su-nivel-mas-alto-en-casi-dos" target="_blank" rel="noopener">El BCE sube la tasa de interés hasta 2,75%, su nivel más alto en casi dos años</a>
-          <span class="titular-fuente">Diario Financiero</span>
-        </li>
-        <li class="titular">
           <a href="https://www.cooperativa.cl/noticias/economia/pymes/corfo-proyecta-700-millones-de-dolares-para-escalar-negocios-chilenos/2026-12-16/171801.html" target="_blank" rel="noopener">Corfo proyecta 700 millones de dólares para escalar negocios chilenos</a>
           <span class="titular-fuente">Cooperativa</span>
         </li>
         <li class="titular">
           <a href="https://www.cooperativa.cl/noticias/economia/banco-central/gobierno-propuso-a-juan-andres-fontaine-como-nuevo-consejero-del-banco/2026-12-16/155805.html" target="_blank" rel="noopener">Gobierno propuso a Juan Andrés Fontaine como nuevo consejero del Banco Central</a>
           <span class="titular-fuente">Cooperativa</span>
-        </li>
-        <li class="titular">
-          <a href="https://www.biobiochile.cl/noticias/nacional/chile/2026/12/17/quiroz-busca-respaldo-del-ppd-para-facilitar-la-llegada-de-fontaine-al-banco-central.shtml" target="_blank" rel="noopener">Quiroz busca respaldo del PPD para facilitar la llegada de Fontaine al Banco Central</a>
-          <span class="titular-fuente">BioBioChile</span>
         </li>
     </ul>
   </section>
@@ -350,7 +358,7 @@ function calcularDividendo() {
     dividendoUF = monto * (iMensual * Math.pow(1 + iMensual, n)) / (Math.pow(1 + iMensual, n) - 1);
   }
 
-  const ufHoy = 41566.06;
+  const ufHoy = 41574.08;
   document.getElementById('calc-resultado-uf').textContent =
     'UF ' + dividendoUF.toFixed(2) + ' / mes';
 
