@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-18T14:31:35.396326+00:00",
+  "generado": "2026-12-18T15:41:58.899581+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
@@ -31,15 +31,27 @@
   },
   "titulares": [
     {
-      "titulo": "El regreso de las tasas altas: las acciones chilenas que pueden sacar ventaja del nuevo escenario",
-      "link": "http://www.df.cl/senal-df/senales-financieras/el-regreso-de-las-tasas-altas-las-acciones-chilenas-que-pueden-sacar",
-      "fecha": "Fri, 18 Dec 2026 13:16:37 GMT",
+      "titulo": "IPSA pierde los 10.600 puntos y camina a cerrar en baja una semana marcada por las señales del Banco Central",
+      "link": "http://www.df.cl/mercados/bolsa-monedas/bolsas-hoy-8rbxr",
+      "fecha": "Fri, 18 Dec 2026 15:37:16 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Dólar abre con leve alza mientras se calma el entusiasmo por acciones tecnológicas y su efecto en el precio del cobre",
+      "titulo": "Dólar cotiza plano mientras se calma el entusiasmo por acciones tecnológicas y su efecto en el precio del cobre",
       "link": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-meglx",
-      "fecha": "Fri, 18 Dec 2026 11:51:06 GMT",
+      "fecha": "Fri, 18 Dec 2026 15:15:43 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Moneda Patria se estrena en la deuda inmobiliaria y prepara primer fondo para invertir en financiamiento residencial",
+      "link": "http://www.df.cl/mercados/fondos-de-inversion/moneda-patria-se-estrena-en-la-deuda-inmobiliaria-y-prepara-primer-fondo",
+      "fecha": "Fri, 18 Dec 2026 15:38:15 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "El regreso de las tasas altas: las acciones chilenas que pueden sacar ventaja del nuevo escenario",
+      "link": "http://www.df.cl/senal-df/senales-financieras/el-regreso-de-las-tasas-altas-las-acciones-chilenas-que-pueden-sacar",
+      "fecha": "Fri, 18 Dec 2026 13:16:37 GMT",
       "fuente": "Diario Financiero"
     },
     {
@@ -73,27 +85,9 @@
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Tornado provoca daños en viviendas y deja una persona lesionada en Puerto Montt con vientos de más 100 km por hora",
-      "link": "http://www.df.cl/regiones/los-lagos/tornado-deja-viviendas-damnificadas-y-una-persona-lesionada-en-puerto-montt",
-      "fecha": "Thu, 17 Dec 2026 19:50:39 GMT",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Dólar cierra a la baja por tercera sesión y el cobre sube más de 3% en medio del repunte de la confianza en torno a la IA",
-      "link": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-m3ecm",
-      "fecha": "Thu, 17 Dec 2026 19:08:19 GMT",
-      "fuente": "Diario Financiero"
-    },
-    {
       "titulo": "Corfo proyecta 700 millones de dólares para escalar negocios chilenos",
       "link": "https://www.cooperativa.cl/noticias/economia/pymes/corfo-proyecta-700-millones-de-dolares-para-escalar-negocios-chilenos/2026-12-16/171801.html",
       "fecha": "Wed, 16 Dec 2026 17:18:01 -0300",
-      "fuente": "Cooperativa"
-    },
-    {
-      "titulo": "Gobierno propuso a Juan Andrés Fontaine como nuevo consejero del Banco Central",
-      "link": "https://www.cooperativa.cl/noticias/economia/banco-central/gobierno-propuso-a-juan-andres-fontaine-como-nuevo-consejero-del-banco/2026-12-16/155805.html",
-      "fecha": "Wed, 16 Dec 2026 15:58:05 -0300",
       "fuente": "Cooperativa"
     }
   ],
