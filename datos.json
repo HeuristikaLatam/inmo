@@ -1,11 +1,11 @@
 {
-  "generado": "2026-12-18T23:14:33.841580+00:00",
+  "generado": "2026-12-19T13:44:16.728361+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
       "unidad": "Pesos",
-      "valor": 41574.08,
-      "fecha": "2026-12-18T03:00:00.000Z"
+      "valor": 41582.1,
+      "fecha": "2026-12-19T03:00:00.000Z"
     },
     "dolar": {
       "nombre": "Dólar observado",
@@ -30,6 +30,12 @@
     }
   },
   "titulares": [
+    {
+      "titulo": "Lo que debes saber al terminar la semana I Cuarto cambio de gabinete, alza de tasas y cargos contra Anglo American",
+      "link": "http://www.df.cl/senal-df/doble-shot/cuarto-cambio-de-gabinete-alza-de-tasas-y-cargos-contra-anglo-american",
+      "fecha": "Sat, 19 Dec 2026 09:48:06 GMT",
+      "fuente": "Diario Financiero"
+    },
     {
       "titulo": "Colombia subió inesperadamente la tasa de interés hasta 12,5%",
       "link": "http://www.df.cl/internacional/economia/colombia-subio-inesperadamente-la-tasa-de-interes-hasta-12-5",
@@ -61,18 +67,14 @@
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "El regreso de las tasas altas: las acciones chilenas que pueden sacar ventaja del nuevo escenario",
-      "link": "http://www.df.cl/senal-df/senales-financieras/el-regreso-de-las-tasas-altas-las-acciones-chilenas-que-pueden-sacar",
-      "fecha": "Fri, 18 Dec 2026 19:35:32 GMT",
-      "fuente": "Diario Financiero"
+      "titulo": "Embarcación de pesca artesanal naufragó en las costas de la región de Los Ríos",
+      "link": "https://www.biobiochile.cl/noticias/nacional/region-de-los-rios/2026/12/19/embarcacion-de-pesca-artesanal-naufrago-con-8-tripulantes-en-las-costas-de-la-region-de-los-rios.shtml",
+      "fecha": "Sat, 19 Dec 2026 11:54:08 +0000",
+      "fuente": "BioBioChile"
     }
   ],
   "historial": {
     "uf": [
-      {
-        "fecha": "2026-09-18",
-        "valor": 40959.07
-      },
       {
         "fecha": "2026-09-19",
         "valor": 40967.24
@@ -428,13 +430,13 @@
       {
         "fecha": "2026-12-18",
         "valor": 41574.08
+      },
+      {
+        "fecha": "2026-12-19",
+        "valor": 41582.1
       }
     ],
     "dolar": [
-      {
-        "fecha": "2026-09-18",
-        "valor": 954.85
-      },
       {
         "fecha": "2026-09-19",
         "valor": 954.85
@@ -790,13 +792,13 @@
       {
         "fecha": "2026-12-18",
         "valor": 1012.7
+      },
+      {
+        "fecha": "2026-12-19",
+        "valor": 1012.7
       }
     ],
     "tpm": [
-      {
-        "fecha": "2026-09-18",
-        "valor": 4.5
-      },
       {
         "fecha": "2026-09-19",
         "valor": 4.5
@@ -1151,15 +1153,15 @@
       },
       {
         "fecha": "2026-12-18",
+        "valor": 4.75
+      },
+      {
+        "fecha": "2026-12-19",
         "valor": 4.75
       }
     ],
     "tasa_hipotecaria": [
       {
-        "fecha": "2026-09-18",
-        "valor": 4.34
-      },
-      {
         "fecha": "2026-09-19",
         "valor": 4.34
       },
@@ -1514,16 +1516,20 @@
       {
         "fecha": "2026-12-18",
         "valor": 4.52
+      },
+      {
+        "fecha": "2026-12-19",
+        "valor": 4.52
       }
     ]
   },
   "dato_remarcable": {
-    "indicador": "dolar",
-    "nombre": "el dólar",
-    "cambio_pct": 0.29,
-    "score": 0.354,
+    "indicador": "uf",
+    "nombre": "la UF",
+    "cambio_pct": 0.02,
+    "score": 0.341,
     "modo": "zscore",
-    "valor_actual": 1012.7,
-    "fecha": "2026-12-18"
+    "valor_actual": 41582.1,
+    "fecha": "2026-12-19"
   }
 }
