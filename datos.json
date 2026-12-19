@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-19T22:39:48.312029+00:00",
+  "generado": "2026-12-19T23:41:34.294314+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
@@ -20,15 +20,7 @@
       "fecha": "2026-12-18T03:00:00.000Z"
     }
   },
-  "tasa_hipotecaria": {
-    "nombre": "Tasa hipotecaria promedio (TIP)",
-    "unidad": "Porcentaje",
-    "valor": 4.52,
-    "fecha": "2026-12-15",
-    "detalle": {
-      "Hipotecario UF (>1 año, hasta 2.000 UF)": 4.52
-    }
-  },
+  "tasa_hipotecaria": null,
   "titulares": [
     {
       "titulo": "Lo que debes saber al terminar la semana I Cuarto cambio de gabinete, alza de tasas y cargos contra Anglo American",
@@ -65,12 +57,6 @@
       "link": "http://www.df.cl/mercados/fondos-de-inversion/moneda-patria-se-estrena-en-la-deuda-inmobiliaria-y-prepara-primer-fondo",
       "fecha": "Fri, 18 Dec 2026 15:38:15 GMT",
       "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Terrible imagen de Mario Gila: defensa del Milan sufrió grave lesión de rodilla en duelo ante Como",
-      "link": "https://www.biobiochile.cl/noticias/deportes/futbol-internacional/notas-futbol-internacional/2026/12/19/mario-gila-ac-milan-terrible-lesion-de-rodilla-serie-a-italia.shtml",
-      "fecha": "Sat, 19 Dec 2026 19:33:41 +0000",
-      "fuente": "BioBioChile"
     }
   ],
   "historial": {
