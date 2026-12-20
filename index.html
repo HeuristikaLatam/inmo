@@ -139,7 +139,7 @@
     </div>
   </div>
   <div class="brand-tagline"><span class="dash"></span>Capacidad Humana Amplificada<span class="dash"></span></div>
-  <div class="update-note">La información que estás viendo fue cargada el 19-12-2026 a las 23:41.</div>
+  <div class="update-note">La información que estás viendo fue cargada el 20-12-2026 a las 13:57.</div>
 
   <section id="resumen" class="section">
     <h1>Indicadores del día</h1>
@@ -147,8 +147,8 @@
     <div class="kpis">
     <div class="kpi">
       <div class="kpi-label">UF</div>
-      <div class="kpi-val">$41.582,10</div>
-      <div class="kpi-fecha">19-12-2026</div>
+      <div class="kpi-val">$41.590,13</div>
+      <div class="kpi-fecha">20-12-2026</div>
     </div>
     <div class="kpi">
       <div class="kpi-label">Dólar obs.</div>
@@ -160,10 +160,10 @@
       <div class="kpi-val">4.75%</div>
       <div class="kpi-fecha">18-12-2026</div>
     </div>
-    <div class="kpi kpi-empty">
+    <div class="kpi">
       <div class="kpi-label">Tasa hipotecaria prom.</div>
-      <div class="kpi-val">—</div>
-      <div class="kpi-fecha">Sin datos (revisa CMF_API_KEY)</div>
+      <div class="kpi-val">4.52%</div>
+      <div class="kpi-fecha">15-12-2026</div>
     </div></div>
     
     <div class="highlight-box">
@@ -171,7 +171,7 @@
       <div class="highlight-text">
         El movimiento más fuera de lo común fue en <strong>la UF</strong>,
         con un cambio de <strong>+0.02%</strong> respecto a su
-        punto anterior (19-12-2026).
+        punto anterior (20-12-2026).
       </div>
     </div>
   </section>
@@ -236,6 +236,14 @@
         <li class="titular">
           <a href="http://www.df.cl/mercados/fondos-de-inversion/moneda-patria-se-estrena-en-la-deuda-inmobiliaria-y-prepara-primer-fondo" target="_blank" rel="noopener">Moneda Patria se estrena en la deuda inmobiliaria y prepara primer fondo para invertir en financiamiento residencial</a>
           <span class="titular-fuente">Diario Financiero</span>
+        </li>
+        <li class="titular">
+          <a href="https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/20/reducidas-a-cenizas-asi-quedaron-las-cabanas-de-exjefe-de-la-pdi-que-sufrieron-ataque-en-canete.shtml" target="_blank" rel="noopener">Reducidas a cenizas: así quedaron las cabañas de exjefe de la PDI que sufrieron ataque en Cañete</a>
+          <span class="titular-fuente">BioBioChile</span>
+        </li>
+        <li class="titular">
+          <a href="https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/20/rosanna-costa-aborda-caida-de-la-economia-chilena-y-defiende-alza-de-tasas-fue-un-muy-mal-ano.shtml" target="_blank" rel="noopener">Rosanna Costa aborda caída de la economía chilena y defiende alza de tasas: "Fue un muy mal año"</a>
+          <span class="titular-fuente">BioBioChile</span>
         </li>
     </ul>
   </section>
@@ -338,7 +346,7 @@ function calcularDividendo() {
     dividendoUF = monto * (iMensual * Math.pow(1 + iMensual, n)) / (Math.pow(1 + iMensual, n) - 1);
   }
 
-  const ufHoy = 41582.1;
+  const ufHoy = 41590.13;
   document.getElementById('calc-resultado-uf').textContent =
     'UF ' + dividendoUF.toFixed(2) + ' / mes';
 

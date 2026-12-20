@@ -1,11 +1,11 @@
 {
-  "generado": "2026-12-19T23:41:34.294314+00:00",
+  "generado": "2026-12-20T13:57:15.490263+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
       "unidad": "Pesos",
-      "valor": 41582.1,
-      "fecha": "2026-12-19T03:00:00.000Z"
+      "valor": 41590.13,
+      "fecha": "2026-12-20T03:00:00.000Z"
     },
     "dolar": {
       "nombre": "Dólar observado",
@@ -20,7 +20,15 @@
       "fecha": "2026-12-18T03:00:00.000Z"
     }
   },
-  "tasa_hipotecaria": null,
+  "tasa_hipotecaria": {
+    "nombre": "Tasa hipotecaria promedio (TIP)",
+    "unidad": "Porcentaje",
+    "valor": 4.52,
+    "fecha": "2026-12-15",
+    "detalle": {
+      "Hipotecario UF (>1 año, hasta 2.000 UF)": 4.52
+    }
+  },
   "titulares": [
     {
       "titulo": "Lo que debes saber al terminar la semana I Cuarto cambio de gabinete, alza de tasas y cargos contra Anglo American",
@@ -57,14 +65,22 @@
       "link": "http://www.df.cl/mercados/fondos-de-inversion/moneda-patria-se-estrena-en-la-deuda-inmobiliaria-y-prepara-primer-fondo",
       "fecha": "Fri, 18 Dec 2026 15:38:15 GMT",
       "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Reducidas a cenizas: así quedaron las cabañas de exjefe de la PDI que sufrieron ataque en Cañete",
+      "link": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/20/reducidas-a-cenizas-asi-quedaron-las-cabanas-de-exjefe-de-la-pdi-que-sufrieron-ataque-en-canete.shtml",
+      "fecha": "Sun, 20 Dec 2026 13:20:01 +0000",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "Rosanna Costa aborda caída de la economía chilena y defiende alza de tasas: \"Fue un muy mal año\"",
+      "link": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/20/rosanna-costa-aborda-caida-de-la-economia-chilena-y-defiende-alza-de-tasas-fue-un-muy-mal-ano.shtml",
+      "fecha": "Sun, 20 Dec 2026 12:46:53 +0000",
+      "fuente": "BioBioChile"
     }
   ],
   "historial": {
     "uf": [
-      {
-        "fecha": "2026-09-19",
-        "valor": 40967.24
-      },
       {
         "fecha": "2026-09-20",
         "valor": 40975.41
@@ -420,13 +436,13 @@
       {
         "fecha": "2026-12-19",
         "valor": 41582.1
+      },
+      {
+        "fecha": "2026-12-20",
+        "valor": 41590.13
       }
     ],
     "dolar": [
-      {
-        "fecha": "2026-09-19",
-        "valor": 954.85
-      },
       {
         "fecha": "2026-09-20",
         "valor": 954.85
@@ -782,13 +798,13 @@
       {
         "fecha": "2026-12-19",
         "valor": 1012.7
+      },
+      {
+        "fecha": "2026-12-20",
+        "valor": 1012.7
       }
     ],
     "tpm": [
-      {
-        "fecha": "2026-09-19",
-        "valor": 4.5
-      },
       {
         "fecha": "2026-09-20",
         "valor": 4.5
@@ -1143,15 +1159,15 @@
       },
       {
         "fecha": "2026-12-19",
+        "valor": 4.75
+      },
+      {
+        "fecha": "2026-12-20",
         "valor": 4.75
       }
     ],
     "tasa_hipotecaria": [
       {
-        "fecha": "2026-09-19",
-        "valor": 4.34
-      },
-      {
         "fecha": "2026-09-20",
         "valor": 4.34
       },
@@ -1505,6 +1521,10 @@
       },
       {
         "fecha": "2026-12-19",
+        "valor": 4.52
+      },
+      {
+        "fecha": "2026-12-20",
         "valor": 4.52
       }
     ]
@@ -1513,9 +1533,9 @@
     "indicador": "uf",
     "nombre": "la UF",
     "cambio_pct": 0.02,
-    "score": 0.341,
+    "score": 0.345,
     "modo": "zscore",
-    "valor_actual": 41582.1,
-    "fecha": "2026-12-19"
+    "valor_actual": 41590.13,
+    "fecha": "2026-12-20"
   }
 }
