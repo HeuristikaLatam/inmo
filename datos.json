@@ -1,23 +1,23 @@
 {
-  "generado": "2026-12-20T22:58:44.739239+00:00",
+  "generado": "2026-12-21T17:26:32.894819+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
       "unidad": "Pesos",
-      "valor": 41590.13,
-      "fecha": "2026-12-20T03:00:00.000Z"
+      "valor": 41598.15,
+      "fecha": "2026-12-21T03:00:00.000Z"
     },
     "dolar": {
       "nombre": "Dólar observado",
       "unidad": "Pesos",
-      "valor": 1012.7,
-      "fecha": "2026-12-18T03:00:00.000Z"
+      "valor": 1013.92,
+      "fecha": "2026-12-21T03:00:00.000Z"
     },
     "tpm": {
       "nombre": "Tasa Política Monetaria (TPM)",
       "unidad": "Porcentaje",
       "valor": 4.75,
-      "fecha": "2026-12-18T03:00:00.000Z"
+      "fecha": "2026-12-21T03:00:00.000Z"
     }
   },
   "tasa_hipotecaria": {
@@ -31,48 +31,56 @@
   },
   "titulares": [
     {
-      "titulo": "Lo que debes saber al terminar la semana I Cuarto cambio de gabinete, alza de tasas y cargos contra Anglo American",
-      "link": "http://www.df.cl/senal-df/doble-shot/cuarto-cambio-de-gabinete-alza-de-tasas-y-cargos-contra-anglo-american",
-      "fecha": "Sat, 19 Dec 2026 09:48:06 GMT",
+      "titulo": "Dólar se hunde hasta los $ 1.000 al inicio de la tarde frente a una semana corta por el feriado de Navidad",
+      "link": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-sxblu",
+      "fecha": "Mon, 21 Dec 2026 16:38:13 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Colombia subió inesperadamente la tasa de interés hasta 12,5%",
-      "link": "http://www.df.cl/internacional/economia/colombia-subio-inesperadamente-la-tasa-de-interes-hasta-12-5",
-      "fecha": "Fri, 18 Dec 2026 20:32:05 GMT",
+      "titulo": "Fisco de Chile sale en defensa de cuestionado proyecto inmobiliario de US$ 48 millones en Reñaca",
+      "link": "http://www.df.cl/empresas/construccion/fisco-de-chile-sale-en-defensa-de-cuestionado-proyecto-inmobiliario-de-us",
+      "fecha": "Mon, 21 Dec 2026 12:14:31 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Dólar cierra plano y completa una baja de $ 10 a nivel semanal mientras el cobre estabiliza sus recientes ganancias",
-      "link": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-meglx",
-      "fecha": "Fri, 18 Dec 2026 19:08:53 GMT",
+      "titulo": "Ley de Reconstrucción: SII recibe 68 solicitudes de devolución de IVA a la vivienda por más $ 1.600 millones",
+      "link": "http://www.df.cl/economia-y-politica/df-tax/ley-de-reconstruccion-sii-recibe-68-solicitudes-de-devolucion-de-iva-a-la",
+      "fecha": "Fri, 18 Dec 2026 21:32:41 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Fontaine en ruta al Banco Central: sus posiciones sobre política monetaria y autonomía",
-      "link": "http://www.df.cl/senal-df/factor-economico/fontaine-en-ruta-al-banco-central-sus-posiciones-sobre-politica-monetaria",
-      "fecha": "Fri, 18 Dec 2026 17:44:08 GMT",
+      "titulo": "BTG y mercado inmobiliario: “Todavía es muy temprano para la inversión en capital puro y duro”",
+      "link": "http://www.df.cl/mercados/bolsa-monedas/btg-y-mercado-inmobiliario-todavia-es-muy-temprano-para-la-inversion-en",
+      "fecha": "Fri, 18 Dec 2026 20:50:03 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Anglo American admite que aún trabaja para frenar las descargas y no entrega fecha para poner fin a la emergencia en Los Bronces",
-      "link": "http://www.df.cl/empresas/medio-ambiente/anglo-american-admite-que-aun-trabaja-para-frenar-las-descargas-y-no",
-      "fecha": "Sun, 20 Dec 2026 21:22:13 GMT",
+      "titulo": "Corte rechaza solicitud de suspender aplicación de decreto con nuevas normas inmobiliarias del gobierno",
+      "link": "http://www.df.cl/empresas/industria/corte-rechaza-solicitud-de-suspender-aplicacion-de-decreto-con-nuevas",
+      "fecha": "Fri, 18 Dec 2026 19:24:27 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Tras nuevo derrame, 40 alcaldes de la Región Metropolitana piden la revisión de permisos ambientales y RCA de Los Bronces",
-      "link": "http://www.df.cl/empresas/medio-ambiente/tras-nuevo-derrame-40-alcaldes-de-la-region-metropolitana-piden-la",
-      "fecha": "Sun, 20 Dec 2026 20:29:19 GMT",
+      "titulo": "Luis Eduardo Escobar, economista y director de Chile 21: “Veo con preocupación el 2027 y creo que por eso el Banco Central rebajó sus proyecciones de crecimiento”",
+      "link": "http://www.df.cl/economia-y-politica/macro/luis-eduardo-escobar-economista-y-director-de-chile-21-veo-con",
+      "fecha": "Fri, 18 Dec 2026 19:21:35 GMT",
       "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Andrea Silva, gerenta general de BancoEstado:“En 2027 pondremos énfasis en vivienda, empresas y medios de pago”",
+      "link": "http://www.df.cl/mercados/banca-fintech/andrea-silva-gerenta-general-de-bancoestado-en-2027-pondremos-enfasis-en",
+      "fecha": "Fri, 18 Dec 2026 18:49:06 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Italia: liberan a dos condenados por el mortal naufragio de migrantes en 2023 tras rebajar penas",
+      "link": "https://www.biobiochile.cl/noticias/internacional/europa/2026/12/21/italia-liberan-a-dos-condenados-por-el-mortal-naufragio-de-migrantes-en-2023-tras-rebajar-penas.shtml",
+      "fecha": "Mon, 21 Dec 2026 16:17:34 +0000",
+      "fuente": "BioBioChile"
     }
   ],
   "historial": {
     "uf": [
-      {
-        "fecha": "2026-09-20",
-        "valor": 40975.41
-      },
       {
         "fecha": "2026-09-21",
         "valor": 40983.58
@@ -428,13 +436,13 @@
       {
         "fecha": "2026-12-20",
         "valor": 41590.13
+      },
+      {
+        "fecha": "2026-12-21",
+        "valor": 41598.15
       }
     ],
     "dolar": [
-      {
-        "fecha": "2026-09-20",
-        "valor": 954.85
-      },
       {
         "fecha": "2026-09-21",
         "valor": 958.42
@@ -790,13 +798,13 @@
       {
         "fecha": "2026-12-20",
         "valor": 1012.7
+      },
+      {
+        "fecha": "2026-12-21",
+        "valor": 1013.92
       }
     ],
     "tpm": [
-      {
-        "fecha": "2026-09-20",
-        "valor": 4.5
-      },
       {
         "fecha": "2026-09-21",
         "valor": 4.5
@@ -1151,15 +1159,15 @@
       },
       {
         "fecha": "2026-12-20",
+        "valor": 4.75
+      },
+      {
+        "fecha": "2026-12-21",
         "valor": 4.75
       }
     ],
     "tasa_hipotecaria": [
       {
-        "fecha": "2026-09-20",
-        "valor": 4.34
-      },
-      {
         "fecha": "2026-09-21",
         "valor": 4.34
       },
@@ -1513,6 +1521,10 @@
       },
       {
         "fecha": "2026-12-20",
+        "valor": 4.52
+      },
+      {
+        "fecha": "2026-12-21",
         "valor": 4.52
       }
     ]
@@ -1521,9 +1533,9 @@
     "indicador": "uf",
     "nombre": "la UF",
     "cambio_pct": 0.02,
-    "score": 0.345,
+    "score": 0.342,
     "modo": "zscore",
-    "valor_actual": 41590.13,
-    "fecha": "2026-12-20"
+    "valor_actual": 41598.15,
+    "fecha": "2026-12-21"
   }
 }
