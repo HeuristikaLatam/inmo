@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-22T01:58:13.648396+00:00",
+  "generado": "2026-12-22T02:29:20.122776+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
@@ -20,7 +20,15 @@
       "fecha": "2026-12-21T03:00:00.000Z"
     }
   },
-  "tasa_hipotecaria": null,
+  "tasa_hipotecaria": {
+    "nombre": "Tasa hipotecaria promedio (TIP)",
+    "unidad": "Porcentaje",
+    "valor": 4.52,
+    "fecha": "2026-12-15",
+    "detalle": {
+      "Hipotecario UF (>1 año, hasta 2.000 UF)": 4.52
+    }
+  },
   "titulares": [
     {
       "titulo": "La sobreproducción industrial de China pone en jaque a las manufacturas del mundo y acelera las barreras comerciales",
@@ -43,7 +51,7 @@
     {
       "titulo": "La Moneda pierde la confianza en Anglo American, reconoce posibilidad de racionamiento de agua y el principal ejecutivo de la minera arriba a Chile este martes",
       "link": "http://www.df.cl/economia-y-politica/politica/la-moneda-pierde-la-confianza-en-anglo-american-reconoce-posibilidad-de",
-      "fecha": "Tue, 22 Dec 2026 01:43:24 GMT",
+      "fecha": "Tue, 22 Dec 2026 02:15:04 GMT",
       "fuente": "Diario Financiero"
     },
     {
@@ -1148,10 +1156,6 @@
     ],
     "tasa_hipotecaria": [
       {
-        "fecha": "2026-09-21",
-        "valor": 4.34
-      },
-      {
         "fecha": "2026-09-22",
         "valor": 4.34
       },
@@ -1505,6 +1509,10 @@
       },
       {
         "fecha": "2026-12-21",
+        "valor": 4.52
+      },
+      {
+        "fecha": "2026-12-22",
         "valor": 4.52
       }
     ]
