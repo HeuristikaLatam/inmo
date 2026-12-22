@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-21T17:26:32.894819+00:00",
+  "generado": "2026-12-22T01:58:13.648396+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
@@ -20,71 +20,47 @@
       "fecha": "2026-12-21T03:00:00.000Z"
     }
   },
-  "tasa_hipotecaria": {
-    "nombre": "Tasa hipotecaria promedio (TIP)",
-    "unidad": "Porcentaje",
-    "valor": 4.52,
-    "fecha": "2026-12-15",
-    "detalle": {
-      "Hipotecario UF (>1 año, hasta 2.000 UF)": 4.52
-    }
-  },
+  "tasa_hipotecaria": null,
   "titulares": [
     {
-      "titulo": "Dólar se hunde hasta los $ 1.000 al inicio de la tarde frente a una semana corta por el feriado de Navidad",
+      "titulo": "La sobreproducción industrial de China pone en jaque a las manufacturas del mundo y acelera las barreras comerciales",
+      "link": "http://www.df.cl/internacional/economia/la-sobreproduccion-industrial-de-china-pone-en-jaque-a-las-manufacturas-del",
+      "fecha": "Mon, 21 Dec 2026 19:24:44 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Dólar cierra con una fuerte caída y ronda los $ 1.000 al inicio de una semana corta por el feriado de Navidad",
       "link": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-sxblu",
-      "fecha": "Mon, 21 Dec 2026 16:38:13 GMT",
+      "fecha": "Mon, 21 Dec 2026 19:12:20 GMT",
       "fuente": "Diario Financiero"
     },
     {
       "titulo": "Fisco de Chile sale en defensa de cuestionado proyecto inmobiliario de US$ 48 millones en Reñaca",
       "link": "http://www.df.cl/empresas/construccion/fisco-de-chile-sale-en-defensa-de-cuestionado-proyecto-inmobiliario-de-us",
-      "fecha": "Mon, 21 Dec 2026 12:14:31 GMT",
+      "fecha": "Mon, 21 Dec 2026 21:17:58 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Ley de Reconstrucción: SII recibe 68 solicitudes de devolución de IVA a la vivienda por más $ 1.600 millones",
-      "link": "http://www.df.cl/economia-y-politica/df-tax/ley-de-reconstruccion-sii-recibe-68-solicitudes-de-devolucion-de-iva-a-la",
-      "fecha": "Fri, 18 Dec 2026 21:32:41 GMT",
+      "titulo": "La Moneda pierde la confianza en Anglo American, reconoce posibilidad de racionamiento de agua y el principal ejecutivo de la minera arriba a Chile este martes",
+      "link": "http://www.df.cl/economia-y-politica/politica/la-moneda-pierde-la-confianza-en-anglo-american-reconoce-posibilidad-de",
+      "fecha": "Tue, 22 Dec 2026 01:43:24 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "BTG y mercado inmobiliario: “Todavía es muy temprano para la inversión en capital puro y duro”",
-      "link": "http://www.df.cl/mercados/bolsa-monedas/btg-y-mercado-inmobiliario-todavia-es-muy-temprano-para-la-inversion-en",
-      "fecha": "Fri, 18 Dec 2026 20:50:03 GMT",
+      "titulo": "Cámara da portazo a las apuestas en línea: aprueba prohibir su explotación no autorizada y su publicidad en el deporte",
+      "link": "http://www.df.cl/empresas/industria/camara-da-portazo-a-las-apuestas-en-linea-aprueba-prohibir-su-explotacion",
+      "fecha": "Tue, 22 Dec 2026 00:48:34 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Corte rechaza solicitud de suspender aplicación de decreto con nuevas normas inmobiliarias del gobierno",
-      "link": "http://www.df.cl/empresas/industria/corte-rechaza-solicitud-de-suspender-aplicacion-de-decreto-con-nuevas",
-      "fecha": "Fri, 18 Dec 2026 19:24:27 GMT",
+      "titulo": "Protestas contra Anglo American llegan hasta sus oficinas corporativas en Las Condes y cacerolazos se suman a la manifestación",
+      "link": "http://www.df.cl/empresas/medio-ambiente/protestas-contra-anglo-american-llegan-hasta-sus-oficinas-corporativas-en",
+      "fecha": "Tue, 22 Dec 2026 00:21:02 GMT",
       "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Luis Eduardo Escobar, economista y director de Chile 21: “Veo con preocupación el 2027 y creo que por eso el Banco Central rebajó sus proyecciones de crecimiento”",
-      "link": "http://www.df.cl/economia-y-politica/macro/luis-eduardo-escobar-economista-y-director-de-chile-21-veo-con",
-      "fecha": "Fri, 18 Dec 2026 19:21:35 GMT",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Andrea Silva, gerenta general de BancoEstado:“En 2027 pondremos énfasis en vivienda, empresas y medios de pago”",
-      "link": "http://www.df.cl/mercados/banca-fintech/andrea-silva-gerenta-general-de-bancoestado-en-2027-pondremos-enfasis-en",
-      "fecha": "Fri, 18 Dec 2026 18:49:06 GMT",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Italia: liberan a dos condenados por el mortal naufragio de migrantes en 2023 tras rebajar penas",
-      "link": "https://www.biobiochile.cl/noticias/internacional/europa/2026/12/21/italia-liberan-a-dos-condenados-por-el-mortal-naufragio-de-migrantes-en-2023-tras-rebajar-penas.shtml",
-      "fecha": "Mon, 21 Dec 2026 16:17:34 +0000",
-      "fuente": "BioBioChile"
     }
   ],
   "historial": {
     "uf": [
-      {
-        "fecha": "2026-09-21",
-        "valor": 40983.58
-      },
       {
         "fecha": "2026-09-22",
         "valor": 40991.75
@@ -440,13 +416,13 @@
       {
         "fecha": "2026-12-21",
         "valor": 41598.15
+      },
+      {
+        "fecha": "2026-12-22",
+        "valor": 41598.15
       }
     ],
     "dolar": [
-      {
-        "fecha": "2026-09-21",
-        "valor": 958.42
-      },
       {
         "fecha": "2026-09-22",
         "valor": 952
@@ -802,13 +778,13 @@
       {
         "fecha": "2026-12-21",
         "valor": 1013.92
+      },
+      {
+        "fecha": "2026-12-22",
+        "valor": 1013.92
       }
     ],
     "tpm": [
-      {
-        "fecha": "2026-09-21",
-        "valor": 4.5
-      },
       {
         "fecha": "2026-09-22",
         "valor": 4.5
@@ -1163,6 +1139,10 @@
       },
       {
         "fecha": "2026-12-21",
+        "valor": 4.75
+      },
+      {
+        "fecha": "2026-12-22",
         "valor": 4.75
       }
     ],
@@ -1532,10 +1512,10 @@
   "dato_remarcable": {
     "indicador": "uf",
     "nombre": "la UF",
-    "cambio_pct": 0.02,
-    "score": 0.342,
+    "cambio_pct": 0.0,
+    "score": 2.209,
     "modo": "zscore",
     "valor_actual": 41598.15,
-    "fecha": "2026-12-21"
+    "fecha": "2026-12-22"
   }
 }
