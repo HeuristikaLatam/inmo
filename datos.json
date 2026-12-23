@@ -1,23 +1,23 @@
 {
-  "generado": "2026-12-22T02:29:20.122776+00:00",
+  "generado": "2026-12-23T00:54:02.426271+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
       "unidad": "Pesos",
-      "valor": 41598.15,
-      "fecha": "2026-12-21T03:00:00.000Z"
+      "valor": 41606.18,
+      "fecha": "2026-12-22T03:00:00.000Z"
     },
     "dolar": {
       "nombre": "Dólar observado",
       "unidad": "Pesos",
-      "valor": 1013.92,
-      "fecha": "2026-12-21T03:00:00.000Z"
+      "valor": 1005.62,
+      "fecha": "2026-12-22T03:00:00.000Z"
     },
     "tpm": {
       "nombre": "Tasa Política Monetaria (TPM)",
       "unidad": "Porcentaje",
       "valor": 4.75,
-      "fecha": "2026-12-21T03:00:00.000Z"
+      "fecha": "2026-12-22T03:00:00.000Z"
     }
   },
   "tasa_hipotecaria": {
@@ -31,48 +31,44 @@
   },
   "titulares": [
     {
-      "titulo": "La sobreproducción industrial de China pone en jaque a las manufacturas del mundo y acelera las barreras comerciales",
-      "link": "http://www.df.cl/internacional/economia/la-sobreproduccion-industrial-de-china-pone-en-jaque-a-las-manufacturas-del",
-      "fecha": "Mon, 21 Dec 2026 19:24:44 GMT",
+      "titulo": "Por amplio margen, el Senado ratifica al economista Juan Andrés Fontaine como consejero del Banco Central",
+      "link": "http://www.df.cl/economia-y-politica/congreso/comision-de-hacienda-del-senado-respalda-nominacion-de-juan-andres-fontaine",
+      "fecha": "Tue, 22 Dec 2026 22:42:31 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Dólar cierra con una fuerte caída y ronda los $ 1.000 al inicio de una semana corta por el feriado de Navidad",
-      "link": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-sxblu",
-      "fecha": "Mon, 21 Dec 2026 19:12:20 GMT",
+      "titulo": "El dólar despega en la jornada y cierra próximo a los $ 1.020 a medida que la crisis ambiental por Los Bronces entra al radar de los inversionistas",
+      "link": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-4e7ps",
+      "fecha": "Tue, 22 Dec 2026 19:19:46 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Fisco de Chile sale en defensa de cuestionado proyecto inmobiliario de US$ 48 millones en Reñaca",
-      "link": "http://www.df.cl/empresas/construccion/fisco-de-chile-sale-en-defensa-de-cuestionado-proyecto-inmobiliario-de-us",
-      "fecha": "Mon, 21 Dec 2026 21:17:58 GMT",
+      "titulo": "Kast nombra a César Rodríguez como nuevo subsecretario de Vivienda y Urbanismo",
+      "link": "http://www.df.cl/empresas/construccion/presidente-jose-antonio-kast-nombra-a-cesar-rodriguez-como-nuevo",
+      "fecha": "Tue, 22 Dec 2026 13:19:10 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "La Moneda pierde la confianza en Anglo American, reconoce posibilidad de racionamiento de agua y el principal ejecutivo de la minera arriba a Chile este martes",
-      "link": "http://www.df.cl/economia-y-politica/politica/la-moneda-pierde-la-confianza-en-anglo-american-reconoce-posibilidad-de",
-      "fecha": "Tue, 22 Dec 2026 02:15:04 GMT",
+      "titulo": "Juan Andrés Fontaine será consejero del Banco Central en reemplazo de Rosanna Costa",
+      "link": "https://www.cooperativa.cl/noticias/economia/banco-central/juan-andres-fontaine-sera-consejero-del-banco-central-en-reemplazo-de/2026-12-22/184736.html",
+      "fecha": "Tue, 22 Dec 2026 18:47:36 -0300",
+      "fuente": "Cooperativa"
+    },
+    {
+      "titulo": "Saieh vende el 4,5% de SMU a EuroAmerica pero mantiene el control de la empresa",
+      "link": "http://www.df.cl/empresas/retail/saieh-vende-el-4-5-de-smu-a-euroamerica-pero-mantiene-el-control-de-la",
+      "fecha": "Wed, 23 Dec 2026 00:52:32 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Cámara da portazo a las apuestas en línea: aprueba prohibir su explotación no autorizada y su publicidad en el deporte",
-      "link": "http://www.df.cl/empresas/industria/camara-da-portazo-a-las-apuestas-en-linea-aprueba-prohibir-su-explotacion",
-      "fecha": "Tue, 22 Dec 2026 00:48:34 GMT",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Protestas contra Anglo American llegan hasta sus oficinas corporativas en Las Condes y cacerolazos se suman a la manifestación",
-      "link": "http://www.df.cl/empresas/medio-ambiente/protestas-contra-anglo-american-llegan-hasta-sus-oficinas-corporativas-en",
-      "fecha": "Tue, 22 Dec 2026 00:21:02 GMT",
+      "titulo": "MK4 a ley: Congreso despacha la reforma al mercado de capitales tras aprobación en la Cámara de Diputados",
+      "link": "http://www.df.cl/mercados/bolsa-monedas/camara-de-diputados-aprueba-modificaciones-del-senado-y-despacha-mk4-a-ley",
+      "fecha": "Tue, 22 Dec 2026 23:01:45 GMT",
       "fuente": "Diario Financiero"
     }
   ],
   "historial": {
     "uf": [
-      {
-        "fecha": "2026-09-22",
-        "valor": 40991.75
-      },
       {
         "fecha": "2026-09-23",
         "valor": 40999.93
@@ -428,13 +424,13 @@
       {
         "fecha": "2026-12-22",
         "valor": 41598.15
+      },
+      {
+        "fecha": "2026-12-23",
+        "valor": 41606.18
       }
     ],
     "dolar": [
-      {
-        "fecha": "2026-09-22",
-        "valor": 952
-      },
       {
         "fecha": "2026-09-23",
         "valor": 945.87
@@ -790,13 +786,13 @@
       {
         "fecha": "2026-12-22",
         "valor": 1013.92
+      },
+      {
+        "fecha": "2026-12-23",
+        "valor": 1005.62
       }
     ],
     "tpm": [
-      {
-        "fecha": "2026-09-22",
-        "valor": 4.5
-      },
       {
         "fecha": "2026-09-23",
         "valor": 4.5
@@ -1151,15 +1147,15 @@
       },
       {
         "fecha": "2026-12-22",
+        "valor": 4.75
+      },
+      {
+        "fecha": "2026-12-23",
         "valor": 4.75
       }
     ],
     "tasa_hipotecaria": [
       {
-        "fecha": "2026-09-22",
-        "valor": 4.34
-      },
-      {
         "fecha": "2026-09-23",
         "valor": 4.34
       },
@@ -1514,16 +1510,20 @@
       {
         "fecha": "2026-12-22",
         "valor": 4.52
+      },
+      {
+        "fecha": "2026-12-23",
+        "valor": 4.52
       }
     ]
   },
   "dato_remarcable": {
-    "indicador": "uf",
-    "nombre": "la UF",
-    "cambio_pct": 0.0,
-    "score": 2.209,
+    "indicador": "dolar",
+    "nombre": "el dólar",
+    "cambio_pct": -0.82,
+    "score": 1.455,
     "modo": "zscore",
-    "valor_actual": 41598.15,
-    "fecha": "2026-12-22"
+    "valor_actual": 1005.62,
+    "fecha": "2026-12-23"
   }
 }
