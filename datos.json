@@ -1,23 +1,23 @@
 {
-  "generado": "2026-12-23T00:54:02.426271+00:00",
+  "generado": "2026-12-23T23:54:31.524854+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
       "unidad": "Pesos",
-      "valor": 41606.18,
-      "fecha": "2026-12-22T03:00:00.000Z"
+      "valor": 41614.21,
+      "fecha": "2026-12-23T03:00:00.000Z"
     },
     "dolar": {
       "nombre": "Dólar observado",
       "unidad": "Pesos",
-      "valor": 1005.62,
-      "fecha": "2026-12-22T03:00:00.000Z"
+      "valor": 1010.87,
+      "fecha": "2026-12-23T03:00:00.000Z"
     },
     "tpm": {
       "nombre": "Tasa Política Monetaria (TPM)",
       "unidad": "Porcentaje",
       "valor": 4.75,
-      "fecha": "2026-12-22T03:00:00.000Z"
+      "fecha": "2026-12-23T03:00:00.000Z"
     }
   },
   "tasa_hipotecaria": {
@@ -31,39 +31,45 @@
   },
   "titulares": [
     {
-      "titulo": "Por amplio margen, el Senado ratifica al economista Juan Andrés Fontaine como consejero del Banco Central",
-      "link": "http://www.df.cl/economia-y-politica/congreso/comision-de-hacienda-del-senado-respalda-nominacion-de-juan-andres-fontaine",
-      "fecha": "Tue, 22 Dec 2026 22:42:31 GMT",
+      "titulo": "IPSA borra sus alzas del día en la subasta de cierre y termina plano aun cuando el petróleo sufre una fuerte caída",
+      "link": "http://www.df.cl/mercados/bolsa-monedas/bolsas-hoy-p3cmy",
+      "fecha": "Wed, 23 Dec 2026 21:11:04 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "El dólar despega en la jornada y cierra próximo a los $ 1.020 a medida que la crisis ambiental por Los Bronces entra al radar de los inversionistas",
-      "link": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-4e7ps",
-      "fecha": "Tue, 22 Dec 2026 19:19:46 GMT",
+      "titulo": "Dólar cierra con leve baja mientras el petróleo cae fuerte y agentes revisan los últimos datos de inflación en EEUU",
+      "link": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-nhvjy",
+      "fecha": "Wed, 23 Dec 2026 19:09:05 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Kast nombra a César Rodríguez como nuevo subsecretario de Vivienda y Urbanismo",
-      "link": "http://www.df.cl/empresas/construccion/presidente-jose-antonio-kast-nombra-a-cesar-rodriguez-como-nuevo",
-      "fecha": "Tue, 22 Dec 2026 13:19:10 GMT",
+      "titulo": "Bodegas San Francisco sufre revés judicial y es condenada a pagar más de US$ 17 millones a aseguradoras por incendio en Pudahuel",
+      "link": "http://www.df.cl/empresas/construccion/bodegas-san-francisco-sufre-reves-judicial-y-es-condenada-a-pagar-mas-de",
+      "fecha": "Wed, 23 Dec 2026 23:28:50 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Juan Andrés Fontaine será consejero del Banco Central en reemplazo de Rosanna Costa",
-      "link": "https://www.cooperativa.cl/noticias/economia/banco-central/juan-andres-fontaine-sera-consejero-del-banco-central-en-reemplazo-de/2026-12-22/184736.html",
-      "fecha": "Tue, 22 Dec 2026 18:47:36 -0300",
-      "fuente": "Cooperativa"
-    },
-    {
-      "titulo": "Saieh vende el 4,5% de SMU a EuroAmerica pero mantiene el control de la empresa",
-      "link": "http://www.df.cl/empresas/retail/saieh-vende-el-4-5-de-smu-a-euroamerica-pero-mantiene-el-control-de-la",
-      "fecha": "Wed, 23 Dec 2026 00:52:32 GMT",
+      "titulo": "Consejeros del Banco Central asumen impacto económico por Los Bronces, pero llaman a priorizar el bienestar de la ciudadanía",
+      "link": "http://www.df.cl/economia-y-politica/macro/consejeros-del-banco-central-anticipan-impacto-economico-por-los-bronces",
+      "fecha": "Wed, 23 Dec 2026 17:37:46 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "MK4 a ley: Congreso despacha la reforma al mercado de capitales tras aprobación en la Cámara de Diputados",
-      "link": "http://www.df.cl/mercados/bolsa-monedas/camara-de-diputados-aprueba-modificaciones-del-senado-y-despacha-mk4-a-ley",
-      "fecha": "Tue, 22 Dec 2026 23:01:45 GMT",
+      "titulo": "CAP refinancia y eleva a US$ 100 millones crédito con agencia estatal canadiense",
+      "link": "http://www.df.cl/empresas/mineria/cap-refinancia-y-eleva-a-us-100-millones-credito-con-agencia-estatal",
+      "fecha": "Wed, 23 Dec 2026 12:56:13 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Banco Central consideró mantener la tasa en su reunión de diciembre y minuta revela los argumentos del vicepresidente para votar por un alza de 50 puntos base",
+      "link": "http://www.df.cl/economia-y-politica/macro/banco-central-considero-mantener-la-tasa-en-su-reunion-de-diciembre-y",
+      "fecha": "Wed, 23 Dec 2026 22:45:47 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Los controles internos de Anthropic resultan insuficientes para poder detectar a los agentes de IA \"rebeldes\"",
+      "link": "http://www.df.cl/internacional/ft/los-controles-internos-de-anthropic-resultan-insuficientes-para-poder",
+      "fecha": "Wed, 23 Dec 2026 11:21:05 GMT",
       "fuente": "Diario Financiero"
     }
   ],
@@ -427,7 +433,7 @@
       },
       {
         "fecha": "2026-12-23",
-        "valor": 41606.18
+        "valor": 41614.21
       }
     ],
     "dolar": [
@@ -789,7 +795,7 @@
       },
       {
         "fecha": "2026-12-23",
-        "valor": 1005.62
+        "valor": 1010.87
       }
     ],
     "tpm": [
@@ -1518,12 +1524,12 @@
     ]
   },
   "dato_remarcable": {
-    "indicador": "dolar",
-    "nombre": "el dólar",
-    "cambio_pct": -0.82,
-    "score": 1.455,
+    "indicador": "uf",
+    "nombre": "la UF",
+    "cambio_pct": 0.04,
+    "score": 2.858,
     "modo": "zscore",
-    "valor_actual": 1005.62,
+    "valor_actual": 41614.21,
     "fecha": "2026-12-23"
   }
 }
