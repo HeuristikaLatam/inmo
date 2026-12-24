@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-24T15:17:03.193825+00:00",
+  "generado": "2026-12-24T16:14:50.027888+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
@@ -31,6 +31,12 @@
   },
   "titulares": [
     {
+      "titulo": "SMA multa a Movitex Construcción por falta grave: extrajo áridos en área protegida de Ancud por volumen superior al permitido y afectó bosque nativo",
+      "link": "http://www.df.cl/regiones/los-lagos/empresas/sma-aplica-multa-de-1-132-millones-a-movitex-construccion-tras-comprobar",
+      "fecha": "Thu, 24 Dec 2026 16:10:06 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
       "titulo": "Vittorio Corbo por alza de tasas: “El BC trabajó con la visión de que la economía va a tomar fuerza en los próximos meses. Yo discrepo”",
       "link": "http://www.df.cl/senal-df/factor-economico/vittorio-corbo-por-alza-de-tasas-el-bc-trabajo-con-la-vision-de-que-la",
       "fecha": "Thu, 24 Dec 2026 14:58:23 GMT",
@@ -43,27 +49,21 @@
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Rescatan a turista australiano de 55 años tras sufrir fuerte caída en mirador de Torres del Paine",
-      "link": "https://www.biobiochile.cl/noticias/nacional/region-de-magallanes/2026/12/24/rescatan-a-turista-australiano-de-55-anos-tras-sufrir-fuere-caida-en-mirador-de-torres-del-paine.shtml",
-      "fecha": "Thu, 24 Dec 2026 14:51:00 +0000",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Ex NBA argentino sufrió conmoción y está internado tras caer por falta en partido: piden orar por él",
-      "link": "https://www.biobiochile.cl/noticias/deportes/basquetbol/2026/12/24/ex-nba-argentino-sufrio-conmocion-y-esta-internado-tras-caer-por-falta-en-partido-piden-orar-por-el.shtml",
-      "fecha": "Thu, 24 Dec 2026 14:19:10 +0000",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Las criptos ante el reto de una fuerte escalada en 2027",
-      "link": "http://www.df.cl/senal-df/criptomania/las-criptos-ante-el-reto-de-una-fuerte-escalada-en-2027",
-      "fecha": "Thu, 24 Dec 2026 15:12:48 GMT",
+      "titulo": "Brecha de género en pensiones: el desafío de igualar la edad de jubilación",
+      "link": "http://www.df.cl/opinion/columnistas/brecha-de-genero-en-pensiones-el-desafio-de-igualar-la-edad-de-jubilacion",
+      "fecha": "Thu, 24 Dec 2026 16:00:49 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Codelco, Mitsui y Mitsubishi, los socios incómodos de Los Bronces",
-      "link": "http://www.df.cl/senal-df/el-deal/codelco-mitsui-y-mitsubishi-los-socios-incomodos-de-los-bronces",
-      "fecha": "Thu, 24 Dec 2026 15:06:50 GMT",
+      "titulo": "Fintual concreta fichaje del exsuperintendente Osvaldo Macías para su proyecto de AFP",
+      "link": "http://www.df.cl/mercados/pensiones/fintual-concreta-fichaje-del-exsuperintendente-osvaldo-macias-para-su",
+      "fecha": "Thu, 24 Dec 2026 15:56:24 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Pimco evalúa un acuerdo de derechos de transferencia de fútbol por US$ 300 millones con Apollo",
+      "link": "http://www.df.cl/internacional/ft/pimco-evalua-un-acuerdo-de-derechos-de-transferencia-de-futbol-por-usd-300",
+      "fecha": "Thu, 24 Dec 2026 15:53:48 GMT",
       "fuente": "Diario Financiero"
     }
   ],
