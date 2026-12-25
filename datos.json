@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-24T23:50:54.728754+00:00",
+  "generado": "2026-12-25T00:58:37.250357+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
@@ -69,10 +69,6 @@
   ],
   "historial": {
     "uf": [
-      {
-        "fecha": "2026-09-24",
-        "valor": 41008.1
-      },
       {
         "fecha": "2026-09-25",
         "valor": 41016.28
@@ -428,13 +424,13 @@
       {
         "fecha": "2026-12-24",
         "valor": 41622.24
+      },
+      {
+        "fecha": "2026-12-25",
+        "valor": 41622.24
       }
     ],
     "dolar": [
-      {
-        "fecha": "2026-09-24",
-        "valor": 959.39
-      },
       {
         "fecha": "2026-09-25",
         "valor": 965.71
@@ -790,13 +786,13 @@
       {
         "fecha": "2026-12-24",
         "valor": 1017.05
+      },
+      {
+        "fecha": "2026-12-25",
+        "valor": 1017.05
       }
     ],
     "tpm": [
-      {
-        "fecha": "2026-09-24",
-        "valor": 4.5
-      },
       {
         "fecha": "2026-09-25",
         "valor": 4.5
@@ -1151,15 +1147,15 @@
       },
       {
         "fecha": "2026-12-24",
+        "valor": 4.75
+      },
+      {
+        "fecha": "2026-12-25",
         "valor": 4.75
       }
     ],
     "tasa_hipotecaria": [
       {
-        "fecha": "2026-09-24",
-        "valor": 4.34
-      },
-      {
         "fecha": "2026-09-25",
         "valor": 4.34
       },
@@ -1514,16 +1510,20 @@
       {
         "fecha": "2026-12-24",
         "valor": 4.52
+      },
+      {
+        "fecha": "2026-12-25",
+        "valor": 4.52
       }
     ]
   },
   "dato_remarcable": {
-    "indicador": "dolar",
-    "nombre": "el dólar",
-    "cambio_pct": 0.61,
-    "score": 0.913,
+    "indicador": "uf",
+    "nombre": "la UF",
+    "cambio_pct": 0.0,
+    "score": 2.061,
     "modo": "zscore",
-    "valor_actual": 1017.05,
-    "fecha": "2026-12-24"
+    "valor_actual": 41622.24,
+    "fecha": "2026-12-25"
   }
 }
