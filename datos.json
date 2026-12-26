@@ -1,11 +1,11 @@
 {
-  "generado": "2026-12-26T00:45:39.909663+00:00",
+  "generado": "2026-12-26T14:35:16.758796+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
       "unidad": "Pesos",
-      "valor": 41630.28,
-      "fecha": "2026-12-25T03:00:00.000Z"
+      "valor": 41638.31,
+      "fecha": "2026-12-26T03:00:00.000Z"
     },
     "dolar": {
       "nombre": "Dólar observado",
@@ -55,15 +55,15 @@
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Los Bronces: Gobierno anuncia primeras pruebas de succión en Pérez Caldera y cita a presidenta interina de Anglo American en Chile",
-      "link": "http://www.df.cl/empresas/mineria/gobierno-descarta-vinculo-entre-niveles-de-manganeso-y-emergencia-de-los",
-      "fecha": "Fri, 25 Dec 2026 21:51:41 GMT",
+      "titulo": "China prevé \"caos\" en las cadenas de suministro si Trump firma la ley de restricción de chips",
+      "link": "http://www.df.cl/internacional/china-preve-caos-en-las-cadenas-de-suministro-si-trump-firma-la-ley-de",
+      "fecha": "Sat, 26 Dec 2026 13:56:23 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Tres trombas marinas sorprenden en Tomé durante la mañana de Navidad y autoridades refuerzan llamado a la precaución",
-      "link": "http://www.df.cl/tres-trombas-marinas-sorprenden-en-tome-durante-la-manana-de-navidad-y",
-      "fecha": "Fri, 25 Dec 2026 16:48:45 GMT",
+      "titulo": "De costa a costa: La historia de la tienda-restaurant de productos del mar que acaba de abrir su quinto local",
+      "link": "http://www.df.cl/df-mas/punto-de-partida/de-costa-a-costa-la-historia-de-la-tienda-restaurant-de-productos-del-mar",
+      "fecha": "Thu, 24 Dec 2026 17:40:10 GMT",
       "fuente": "Diario Financiero"
     }
   ],
@@ -427,7 +427,7 @@
       },
       {
         "fecha": "2026-12-26",
-        "valor": 41630.28
+        "valor": 41638.31
       }
     ],
     "dolar": [
@@ -1520,10 +1520,10 @@
   "dato_remarcable": {
     "indicador": "uf",
     "nombre": "la UF",
-    "cambio_pct": 0.0,
-    "score": 2.061,
+    "cambio_pct": 0.02,
+    "score": 0.325,
     "modo": "zscore",
-    "valor_actual": 41630.28,
+    "valor_actual": 41638.31,
     "fecha": "2026-12-26"
   }
 }
