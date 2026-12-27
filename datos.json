@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-26T23:14:45.542672+00:00",
+  "generado": "2026-12-27T00:15:32.878006+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
@@ -55,24 +55,20 @@
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "China prevé \"caos\" en las cadenas de suministro si Trump firma la ley de restricción de chips",
-      "link": "http://www.df.cl/internacional/china-preve-caos-en-las-cadenas-de-suministro-si-trump-firma-la-ley-de",
-      "fecha": "Sat, 26 Dec 2026 13:56:23 GMT",
+      "titulo": "Emanuel Ibarra: “Anglo American ha estado lejos de actuar con el estándar técnico de la gran minería”",
+      "link": "http://www.df.cl/df-mas/personaje/emanuel-ibarra-anglo-american-ha-estado-lejos-de-actuar-con-el-estandar",
+      "fecha": "Sat, 26 Dec 2026 23:26:06 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "De costa a costa: La historia de la tienda-restaurant de productos del mar que acaba de abrir su quinto local",
-      "link": "http://www.df.cl/df-mas/punto-de-partida/de-costa-a-costa-la-historia-de-la-tienda-restaurant-de-productos-del-mar",
-      "fecha": "Thu, 24 Dec 2026 17:40:10 GMT",
+      "titulo": "Los Bronces puertas adentro, en la nefasta semana en que hizo crisis su operación",
+      "link": "http://www.df.cl/df-mas/por-dentro/los-bronces-puertas-adentro-en-la-nefasta-semana-en-que-hizo-crisis-su",
+      "fecha": "Sat, 26 Dec 2026 16:15:36 GMT",
       "fuente": "Diario Financiero"
     }
   ],
   "historial": {
     "uf": [
-      {
-        "fecha": "2026-09-26",
-        "valor": 41024.46
-      },
       {
         "fecha": "2026-09-27",
         "valor": 41032.64
@@ -428,13 +424,13 @@
       {
         "fecha": "2026-12-26",
         "valor": 41638.31
+      },
+      {
+        "fecha": "2026-12-27",
+        "valor": 41638.31
       }
     ],
     "dolar": [
-      {
-        "fecha": "2026-09-26",
-        "valor": 965.71
-      },
       {
         "fecha": "2026-09-27",
         "valor": 965.71
@@ -790,13 +786,13 @@
       {
         "fecha": "2026-12-26",
         "valor": 1017.05
+      },
+      {
+        "fecha": "2026-12-27",
+        "valor": 1017.05
       }
     ],
     "tpm": [
-      {
-        "fecha": "2026-09-26",
-        "valor": 4.5
-      },
       {
         "fecha": "2026-09-27",
         "valor": 4.5
@@ -1151,15 +1147,15 @@
       },
       {
         "fecha": "2026-12-26",
+        "valor": 4.75
+      },
+      {
+        "fecha": "2026-12-27",
         "valor": 4.75
       }
     ],
     "tasa_hipotecaria": [
       {
-        "fecha": "2026-09-26",
-        "valor": 4.34
-      },
-      {
         "fecha": "2026-09-27",
         "valor": 4.34
       },
@@ -1513,6 +1509,10 @@
       },
       {
         "fecha": "2026-12-26",
+        "valor": 4.52
+      },
+      {
+        "fecha": "2026-12-27",
         "valor": 4.52
       }
     ]
@@ -1520,10 +1520,10 @@
   "dato_remarcable": {
     "indicador": "uf",
     "nombre": "la UF",
-    "cambio_pct": 0.02,
-    "score": 0.325,
+    "cambio_pct": 0.0,
+    "score": 2.06,
     "modo": "zscore",
     "valor_actual": 41638.31,
-    "fecha": "2026-12-26"
+    "fecha": "2026-12-27"
   }
 }
