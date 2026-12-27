@@ -1,11 +1,11 @@
 {
-  "generado": "2026-12-27T00:15:32.878006+00:00",
+  "generado": "2026-12-27T14:58:05.769483+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
       "unidad": "Pesos",
-      "valor": 41638.31,
-      "fecha": "2026-12-26T03:00:00.000Z"
+      "valor": 41646.35,
+      "fecha": "2026-12-27T03:00:00.000Z"
     },
     "dolar": {
       "nombre": "Dólar observado",
@@ -55,15 +55,15 @@
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Emanuel Ibarra: “Anglo American ha estado lejos de actuar con el estándar técnico de la gran minería”",
-      "link": "http://www.df.cl/df-mas/personaje/emanuel-ibarra-anglo-american-ha-estado-lejos-de-actuar-con-el-estandar",
-      "fecha": "Sat, 26 Dec 2026 23:26:06 GMT",
-      "fuente": "Diario Financiero"
+      "titulo": "Una vivienda destruida dejó incendio en Cerro Alegre de Valparáiso: vecinos temieron propagación",
+      "link": "https://www.biobiochile.cl/noticias/nacional/region-de-valparaiso/2026/12/27/una-vivienda-destruida-dejo-incendio-en-cerro-alegre-de-valparaiso-vecinos-temieron-propagacion.shtml",
+      "fecha": "Sun, 27 Dec 2026 12:36:29 +0000",
+      "fuente": "BioBioChile"
     },
     {
-      "titulo": "Los Bronces puertas adentro, en la nefasta semana en que hizo crisis su operación",
-      "link": "http://www.df.cl/df-mas/por-dentro/los-bronces-puertas-adentro-en-la-nefasta-semana-en-que-hizo-crisis-su",
-      "fecha": "Sat, 26 Dec 2026 16:15:36 GMT",
+      "titulo": "Los Bronces: Gobierno ve un menor riesgo de racionamiento de agua y exige a Anglo American acelerar compensaciones",
+      "link": "http://www.df.cl/empresas/mineria/gobierno-ve-un-menor-riesgo-de-racionamiento-de-agua-y-exige-a-anglo",
+      "fecha": "Sun, 27 Dec 2026 14:15:27 GMT",
       "fuente": "Diario Financiero"
     }
   ],
@@ -427,7 +427,7 @@
       },
       {
         "fecha": "2026-12-27",
-        "valor": 41638.31
+        "valor": 41646.35
       }
     ],
     "dolar": [
@@ -1520,10 +1520,10 @@
   "dato_remarcable": {
     "indicador": "uf",
     "nombre": "la UF",
-    "cambio_pct": 0.0,
-    "score": 2.06,
+    "cambio_pct": 0.02,
+    "score": 0.329,
     "modo": "zscore",
-    "valor_actual": 41638.31,
+    "valor_actual": 41646.35,
     "fecha": "2026-12-27"
   }
 }
