@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-28T18:21:24.111396+00:00",
+  "generado": "2026-12-28T19:55:32.940339+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
@@ -31,9 +31,9 @@
   },
   "titulares": [
     {
-      "titulo": "Dólar vuelve al alza del fin de semana largo por compras globales tras el ataque de EEUU contra Cuba",
+      "titulo": "Dólar cierra con leve alza de vuelta del fin de semana largo por compras globales tras el ataque de EEUU contra Cuba",
       "link": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-84yac",
-      "fecha": "Mon, 28 Dec 2026 16:18:06 GMT",
+      "fecha": "Mon, 28 Dec 2026 19:07:06 GMT",
       "fuente": "Diario Financiero"
     },
     {
@@ -49,21 +49,21 @@
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "\"No está funcionando\": Horizontal propone rediseñar subsidio al empleo según cada regíon",
-      "link": "https://www.biobiochile.cl/biobiotv/programas/expreso-bio-bio/2026/12/28/no-esta-funcionando-horizontal-propone-redisenar-subsidio-al-empleo-segun-cada-region.shtml",
-      "fecha": "Mon, 28 Dec 2026 17:53:47 +0000",
-      "fuente": "BioBioChile"
-    },
-    {
-      "titulo": "Corte Suprema ratificó la remoción de 18 jueces por viajar al extranjero con licencia médica",
-      "link": "http://www.df.cl/empresas/entre-codigos/corte-suprema-ratifico-la-remocion-de-18-jueces-por-viajar-al-extranjero",
-      "fecha": "Mon, 28 Dec 2026 18:19:05 GMT",
+      "titulo": "Trump advierte que el ataque contra Cuba es solo una primera fase y La Habana niega que exista diálogo con Washington",
+      "link": "http://www.df.cl/internacional/politica/trump-afirma-que-eeuu-lanzo-un-ataque-de-precision-contra-objetivos",
+      "fecha": "Mon, 28 Dec 2026 19:51:03 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "La inversión ejecutada en grandes proyectos continúa a la baja y solo un sector se salvó durante el tercer trimestre",
-      "link": "http://www.df.cl/economia-y-politica/macro/la-inversion-ejecutada-en-grandes-proyectos-continua-a-la-baja-y-solo-un",
-      "fecha": "Mon, 28 Dec 2026 18:12:12 GMT",
+      "titulo": "Luis Carlos Battista, abogado cubanoamericano: “Si Cuba se convierte en otro Irán, se termina la carrera política de Marco Rubio”",
+      "link": "http://www.df.cl/internacional/politica/luis-carlos-battista-abogado-cubanoamericano-si-cuba-se-convierte-en",
+      "fecha": "Mon, 28 Dec 2026 19:40:45 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "El bitcoin se estanca por debajo de los US$ 50.000 tras los ataques aéreos de EEUU contra Cuba",
+      "link": "http://www.df.cl/internacional/multinacionales/el-bitcoin-se-estanca-por-debajo-de-los-us-50-000-tras-los-ataques-aereos",
+      "fecha": "Mon, 28 Dec 2026 19:24:35 GMT",
       "fuente": "Diario Financiero"
     }
   ],
