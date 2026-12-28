@@ -1,23 +1,23 @@
 {
-  "generado": "2026-12-28T00:26:28.447027+00:00",
+  "generado": "2026-12-28T18:21:24.111396+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
       "unidad": "Pesos",
-      "valor": 41646.35,
-      "fecha": "2026-12-27T03:00:00.000Z"
+      "valor": 41654.38,
+      "fecha": "2026-12-28T03:00:00.000Z"
     },
     "dolar": {
       "nombre": "Dólar observado",
       "unidad": "Pesos",
-      "valor": 1017.05,
-      "fecha": "2026-12-24T03:00:00.000Z"
+      "valor": 1015.18,
+      "fecha": "2026-12-28T03:00:00.000Z"
     },
     "tpm": {
       "nombre": "Tasa Política Monetaria (TPM)",
       "unidad": "Porcentaje",
       "valor": 4.75,
-      "fecha": "2026-12-24T03:00:00.000Z"
+      "fecha": "2026-12-28T03:00:00.000Z"
     }
   },
   "tasa_hipotecaria": {
@@ -31,39 +31,39 @@
   },
   "titulares": [
     {
-      "titulo": "La deuda de las inmobiliarias en Chile: postventa lleva siete años sin superar el 27% de satisfacción",
-      "link": "http://www.df.cl/empresas/construccion/la-deuda-de-las-inmobiliarias-en-chile-postventa-lleva-siete-anos-sin",
-      "fecha": "Thu, 24 Dec 2026 19:21:21 GMT",
+      "titulo": "Dólar vuelve al alza del fin de semana largo por compras globales tras el ataque de EEUU contra Cuba",
+      "link": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-84yac",
+      "fecha": "Mon, 28 Dec 2026 16:18:06 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Dólar sube un poco en la víspera de Navidad mientras agentes siguen atentos la política comercial de EEUU",
-      "link": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-9p36r",
-      "fecha": "Thu, 24 Dec 2026 16:39:17 GMT",
+      "titulo": "Los primeros movimientos tras los cambios a la normativa inmobiliaria: Paz modifica proyecto en Providencia e incorpora más departamentos",
+      "link": "http://www.df.cl/empresas/construccion/los-primeros-movimientos-tras-los-cambios-a-la-normativa-inmobiliaria-paz",
+      "fecha": "Mon, 28 Dec 2026 12:05:07 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "SMA multa a Movitex Construcción por falta grave: extrajo áridos en área protegida de Ancud por volumen superior al permitido y afectó bosque nativo",
-      "link": "http://www.df.cl/regiones/los-lagos/empresas/sma-aplica-multa-de-1-132-millones-a-movitex-construccion-tras-comprobar",
-      "fecha": "Thu, 24 Dec 2026 16:30:11 GMT",
+      "titulo": "Inmobiliarias apuestan por un 2027 de recuperación, aunque lejos de sus niveles históricos",
+      "link": "http://www.df.cl/empresas/industria/inmobiliarias-apuestan-por-un-2027-de-recuperacion-aunque-lejos-de-sus",
+      "fecha": "Mon, 28 Dec 2026 11:42:40 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Vittorio Corbo por alza de tasas: “El BC trabajó con la visión de que la economía va a tomar fuerza en los próximos meses. Yo discrepo”",
-      "link": "http://www.df.cl/senal-df/factor-economico/vittorio-corbo-por-alza-de-tasas-el-bc-trabajo-con-la-vision-de-que-la",
-      "fecha": "Thu, 24 Dec 2026 17:19:11 GMT",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "\"Estoy para un año\": crack argentino reveló que Gianluigi Buffon le ofreció a Vidal jugar en Colo Colo",
-      "link": "https://www.biobiochile.cl/noticias/deportes/adlp/2026/12/27/crack-argentino-revelo-gianluigi-buffon-se-ofrecio-a-colo-colo.shtml",
-      "fecha": "Sun, 27 Dec 2026 20:24:38 +0000",
+      "titulo": "\"No está funcionando\": Horizontal propone rediseñar subsidio al empleo según cada regíon",
+      "link": "https://www.biobiochile.cl/biobiotv/programas/expreso-bio-bio/2026/12/28/no-esta-funcionando-horizontal-propone-redisenar-subsidio-al-empleo-segun-cada-region.shtml",
+      "fecha": "Mon, 28 Dec 2026 17:53:47 +0000",
       "fuente": "BioBioChile"
     },
     {
-      "titulo": "Sectores económicos proyectan repunte del empleo en el próximo año, pero exigen medidas de impulso",
-      "link": "http://www.df.cl/empresas/industria/sectores-economicos-proyectan-repunte-del-empleo-en-el-proximo-ano-pero",
-      "fecha": "Sun, 27 Dec 2026 20:11:08 GMT",
+      "titulo": "Corte Suprema ratificó la remoción de 18 jueces por viajar al extranjero con licencia médica",
+      "link": "http://www.df.cl/empresas/entre-codigos/corte-suprema-ratifico-la-remocion-de-18-jueces-por-viajar-al-extranjero",
+      "fecha": "Mon, 28 Dec 2026 18:19:05 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "La inversión ejecutada en grandes proyectos continúa a la baja y solo un sector se salvó durante el tercer trimestre",
+      "link": "http://www.df.cl/economia-y-politica/macro/la-inversion-ejecutada-en-grandes-proyectos-continua-a-la-baja-y-solo-un",
+      "fecha": "Mon, 28 Dec 2026 18:12:12 GMT",
       "fuente": "Diario Financiero"
     }
   ],
@@ -427,7 +427,7 @@
       },
       {
         "fecha": "2026-12-28",
-        "valor": 41646.35
+        "valor": 41654.38
       }
     ],
     "dolar": [
@@ -789,7 +789,7 @@
       },
       {
         "fecha": "2026-12-28",
-        "valor": 1017.05
+        "valor": 1015.18
       }
     ],
     "tpm": [
@@ -1518,12 +1518,12 @@
     ]
   },
   "dato_remarcable": {
-    "indicador": "uf",
-    "nombre": "la UF",
-    "cambio_pct": 0.0,
-    "score": 2.06,
+    "indicador": "dolar",
+    "nombre": "el dólar",
+    "cambio_pct": -0.18,
+    "score": 0.41,
     "modo": "zscore",
-    "valor_actual": 41646.35,
+    "valor_actual": 1015.18,
     "fecha": "2026-12-28"
   }
 }
