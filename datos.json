@@ -1,23 +1,23 @@
 {
-  "generado": "2026-12-29T03:19:53.438808+00:00",
+  "generado": "2026-12-29T16:06:17.944269+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
       "unidad": "Pesos",
-      "valor": 41654.38,
-      "fecha": "2026-12-28T03:00:00.000Z"
+      "valor": 41662.42,
+      "fecha": "2026-12-29T03:00:00.000Z"
     },
     "dolar": {
       "nombre": "Dólar observado",
       "unidad": "Pesos",
-      "valor": 1015.18,
-      "fecha": "2026-12-28T03:00:00.000Z"
+      "valor": 1019.27,
+      "fecha": "2026-12-29T03:00:00.000Z"
     },
     "tpm": {
       "nombre": "Tasa Política Monetaria (TPM)",
       "unidad": "Porcentaje",
       "valor": 4.75,
-      "fecha": "2026-12-28T03:00:00.000Z"
+      "fecha": "2026-12-29T03:00:00.000Z"
     }
   },
   "tasa_hipotecaria": {
@@ -31,39 +31,39 @@
   },
   "titulares": [
     {
-      "titulo": "Tribunal Ambiental acoge reclamación de vecinos de Brisas del Sol en contra de megaproyecto inmobiliario de Valmar",
+      "titulo": "Dólar sube con fuerza sobre los $ 1.020 mientras agentes evalúan riesgos geopolíticos a pocos días de Año Nuevo",
+      "link": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-lr7zv",
+      "fecha": "Tue, 29 Dec 2026 16:02:11 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Tribunal Ambiental acoge reclamación de vecinos de Brisas del Sol en contra de megaproyecto inmobiliario de Valmar en Talcahuano",
       "link": "http://www.df.cl/regiones/biobio/empresas/tribunal-ambiental-acoge-reclamo-de-vecinos-de-brisas-del-sol-y-rechaza",
-      "fecha": "Tue, 29 Dec 2026 00:40:12 GMT",
+      "fecha": "Tue, 29 Dec 2026 10:20:29 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Dólar cierra con leve alza de vuelta del fin de semana largo por compras globales tras el ataque de EEUU contra Cuba",
-      "link": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-84yac",
-      "fecha": "Mon, 28 Dec 2026 19:07:06 GMT",
+      "titulo": "Bolsa chilena se estabiliza en medio de la calma de los mercados globales a medida que 2026 se dirige a su término",
+      "link": "http://www.df.cl/mercados/bolsa-monedas/bolsas-hoy-g6ui7",
+      "fecha": "Tue, 29 Dec 2026 16:05:06 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Los primeros movimientos tras los cambios a la normativa inmobiliaria: Paz modifica proyecto en Providencia e incorpora más departamentos",
-      "link": "http://www.df.cl/empresas/construccion/los-primeros-movimientos-tras-los-cambios-a-la-normativa-inmobiliaria-paz",
-      "fecha": "Mon, 28 Dec 2026 12:05:07 GMT",
+      "titulo": "CEO de Empresas Copec: \"Aspiramos a que el 2027 sea el año en que el empleo se convierta en una prioridad compartida, con un acuerdo amplio y metas concretas\"",
+      "link": "http://www.df.cl/empresas/energia/ceo-de-empresas-copec-aspiramos-a-que-el-2027-sea-el-ano-en-que-el-empleo",
+      "fecha": "Tue, 29 Dec 2026 16:04:05 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Anglo se compromete a agilizar fondos para afectados y reconoce que persisten filtraciones de ácido al cauce",
-      "link": "http://www.df.cl/empresas/actualidad/anglo-american-reconoce-que-persisten-las-filtraciones-de-acido-al-estero",
-      "fecha": "Tue, 29 Dec 2026 00:25:09 GMT",
+      "titulo": "Boutique de inversiones de Cristián Moreno prepara terreno para compra de la exAGF de Quest tras fusión con MBI",
+      "link": "http://www.df.cl/mercados/fondos-de-inversion/boutique-de-inversiones-de-cristian-moreno-prepara-terreno-para-compra-de-0",
+      "fecha": "Tue, 29 Dec 2026 15:38:09 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "TAG y peajes subirán 4,8% en 2027: se pone fin a tres años de desaceleración en sus reajustes tarifarios",
-      "link": "http://www.df.cl/empresas/industria/tag-y-peajes-subiran-4-8-en-2027-se-pone-fin-a-tres-anos-de",
-      "fecha": "Mon, 28 Dec 2026 23:35:16 GMT",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Gobierno define con alcaldes mecanismo para identificar a los agricultores afectados por emergencia ambiental",
-      "link": "http://www.df.cl/empresas/medio-ambiente/gobierno-se-reune-con-alcaldes-de-zonas-afectas-por-emergencia-ambiental-y",
-      "fecha": "Mon, 28 Dec 2026 22:10:25 GMT",
+      "titulo": "Citi Banchile proyecta alza de más de 46% para la acción de Pampa Investments en los próximos 12 meses",
+      "link": "http://www.df.cl/mercados/bolsa-monedas/citi-banchile-proyecta-alza-de-mas-de-46-para-la-accion-de-pampa",
+      "fecha": "Tue, 29 Dec 2026 15:35:45 GMT",
       "fuente": "Diario Financiero"
     }
   ],
@@ -427,7 +427,7 @@
       },
       {
         "fecha": "2026-12-29",
-        "valor": 41654.38
+        "valor": 41662.42
       }
     ],
     "dolar": [
@@ -789,7 +789,7 @@
       },
       {
         "fecha": "2026-12-29",
-        "valor": 1015.18
+        "valor": 1019.27
       }
     ],
     "tpm": [
@@ -1518,12 +1518,12 @@
     ]
   },
   "dato_remarcable": {
-    "indicador": "uf",
-    "nombre": "la UF",
-    "cambio_pct": 0.0,
-    "score": 2.06,
+    "indicador": "dolar",
+    "nombre": "el dólar",
+    "cambio_pct": 0.4,
+    "score": 0.582,
     "modo": "zscore",
-    "valor_actual": 41654.38,
+    "valor_actual": 1019.27,
     "fecha": "2026-12-29"
   }
 }
