@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-28T19:55:32.940339+00:00",
+  "generado": "2026-12-29T02:42:17.683928+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
@@ -31,6 +31,12 @@
   },
   "titulares": [
     {
+      "titulo": "Tribunal Ambiental acoge reclamación de vecinos de Brisas del Sol en contra de megaproyecto inmobiliario de Valmar",
+      "link": "http://www.df.cl/regiones/biobio/empresas/tribunal-ambiental-acoge-reclamo-de-vecinos-de-brisas-del-sol-y-rechaza",
+      "fecha": "Tue, 29 Dec 2026 00:40:12 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
       "titulo": "Dólar cierra con leve alza de vuelta del fin de semana largo por compras globales tras el ataque de EEUU contra Cuba",
       "link": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-84yac",
       "fecha": "Mon, 28 Dec 2026 19:07:06 GMT",
@@ -43,36 +49,26 @@
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Inmobiliarias apuestan por un 2027 de recuperación, aunque lejos de sus niveles históricos",
-      "link": "http://www.df.cl/empresas/industria/inmobiliarias-apuestan-por-un-2027-de-recuperacion-aunque-lejos-de-sus",
-      "fecha": "Mon, 28 Dec 2026 11:42:40 GMT",
+      "titulo": "Anglo se compromete a agilizar fondos para afectados y reconoce que persisten filtraciones de ácido al cauce",
+      "link": "http://www.df.cl/empresas/actualidad/anglo-american-reconoce-que-persisten-las-filtraciones-de-acido-al-estero",
+      "fecha": "Tue, 29 Dec 2026 00:25:09 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Trump advierte que el ataque contra Cuba es solo una primera fase y La Habana niega que exista diálogo con Washington",
-      "link": "http://www.df.cl/internacional/politica/trump-afirma-que-eeuu-lanzo-un-ataque-de-precision-contra-objetivos",
-      "fecha": "Mon, 28 Dec 2026 19:51:03 GMT",
+      "titulo": "TAG y peajes subirán 4,8% en 2027: se pone fin a tres años de desaceleración en sus reajustes tarifarios",
+      "link": "http://www.df.cl/empresas/industria/tag-y-peajes-subiran-4-8-en-2027-se-pone-fin-a-tres-anos-de",
+      "fecha": "Mon, 28 Dec 2026 23:35:16 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Luis Carlos Battista, abogado cubanoamericano: “Si Cuba se convierte en otro Irán, se termina la carrera política de Marco Rubio”",
-      "link": "http://www.df.cl/internacional/politica/luis-carlos-battista-abogado-cubanoamericano-si-cuba-se-convierte-en",
-      "fecha": "Mon, 28 Dec 2026 19:40:45 GMT",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "El bitcoin se estanca por debajo de los US$ 50.000 tras los ataques aéreos de EEUU contra Cuba",
-      "link": "http://www.df.cl/internacional/multinacionales/el-bitcoin-se-estanca-por-debajo-de-los-us-50-000-tras-los-ataques-aereos",
-      "fecha": "Mon, 28 Dec 2026 19:24:35 GMT",
+      "titulo": "Gobierno define con alcaldes mecanismo para identificar a los agricultores afectados por emergencia ambiental",
+      "link": "http://www.df.cl/empresas/medio-ambiente/gobierno-se-reune-con-alcaldes-de-zonas-afectas-por-emergencia-ambiental-y",
+      "fecha": "Mon, 28 Dec 2026 22:10:25 GMT",
       "fuente": "Diario Financiero"
     }
   ],
   "historial": {
     "uf": [
-      {
-        "fecha": "2026-09-28",
-        "valor": 41040.82
-      },
       {
         "fecha": "2026-09-29",
         "valor": 41049.01
@@ -428,13 +424,13 @@
       {
         "fecha": "2026-12-28",
         "valor": 41654.38
+      },
+      {
+        "fecha": "2026-12-29",
+        "valor": 41654.38
       }
     ],
     "dolar": [
-      {
-        "fecha": "2026-09-28",
-        "valor": 964.1
-      },
       {
         "fecha": "2026-09-29",
         "valor": 969.7
@@ -790,13 +786,13 @@
       {
         "fecha": "2026-12-28",
         "valor": 1015.18
+      },
+      {
+        "fecha": "2026-12-29",
+        "valor": 1015.18
       }
     ],
     "tpm": [
-      {
-        "fecha": "2026-09-28",
-        "valor": 4.5
-      },
       {
         "fecha": "2026-09-29",
         "valor": 4.5
@@ -1151,15 +1147,15 @@
       },
       {
         "fecha": "2026-12-28",
+        "valor": 4.75
+      },
+      {
+        "fecha": "2026-12-29",
         "valor": 4.75
       }
     ],
     "tasa_hipotecaria": [
       {
-        "fecha": "2026-09-28",
-        "valor": 4.34
-      },
-      {
         "fecha": "2026-09-29",
         "valor": 4.34
       },
@@ -1514,16 +1510,20 @@
       {
         "fecha": "2026-12-28",
         "valor": 4.52
+      },
+      {
+        "fecha": "2026-12-29",
+        "valor": 4.52
       }
     ]
   },
   "dato_remarcable": {
-    "indicador": "dolar",
-    "nombre": "el dólar",
-    "cambio_pct": -0.18,
-    "score": 0.41,
+    "indicador": "uf",
+    "nombre": "la UF",
+    "cambio_pct": 0.0,
+    "score": 2.06,
     "modo": "zscore",
-    "valor_actual": 1015.18,
-    "fecha": "2026-12-28"
+    "valor_actual": 41654.38,
+    "fecha": "2026-12-29"
   }
 }
