@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-29T17:01:28.071231+00:00",
+  "generado": "2026-12-30T01:01:26.162312+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
@@ -31,48 +31,44 @@
   },
   "titulares": [
     {
-      "titulo": "Dólar sube con fuerza sobre los $ 1.020 mientras agentes evalúan riesgos geopolíticos a pocos días de Año Nuevo",
+      "titulo": "Los 10 proyectos inmobiliarios más grandes de Santiago que podrían beneficiarse con los cambios del gobierno a la norma",
+      "link": "http://www.df.cl/empresas/construccion/los-10-proyectos-inmobiliarios-mas-grandes-de-santiago-que-podrian",
+      "fecha": "Tue, 29 Dec 2026 23:59:19 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Dólar cierra con fuerte alza sobre los $ 1.020 mientras siguen las compras globales tras el ataque de EEUU a Cuba",
       "link": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-lr7zv",
-      "fecha": "Tue, 29 Dec 2026 16:02:11 GMT",
+      "fecha": "Tue, 29 Dec 2026 19:17:37 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Tribunal Ambiental acoge reclamación de vecinos de Brisas del Sol en contra de megaproyecto inmobiliario de Valmar en Talcahuano",
-      "link": "http://www.df.cl/regiones/biobio/empresas/tribunal-ambiental-acoge-reclamo-de-vecinos-de-brisas-del-sol-y-rechaza",
-      "fecha": "Tue, 29 Dec 2026 10:20:29 GMT",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Utilidad de Anglo American Sur casi se quintuplica y llega a US$ 523 millones a septiembre",
-      "link": "http://www.df.cl/empresas/mineria/utilidad-de-anglo-american-sur-casi-se-quintuplica-y-llega-a-us-523",
-      "fecha": "Tue, 29 Dec 2026 16:45:07 GMT",
-      "fuente": "Diario Financiero"
+      "titulo": "Dólar cerrará 2026 sobre los mil pesos y se prevé impacto en los viajes de vacaciones al extranjero",
+      "link": "https://www.cooperativa.cl/noticias/economia/divisas/dolar/dolar-cerrara-2026-sobre-los-mil-pesos-y-se-preve-impacto-en-los-viajes/2026-12-29/144046.html",
+      "fecha": "Tue, 29 Dec 2026 14:40:46 -0300",
+      "fuente": "Cooperativa"
     },
     {
       "titulo": "Andrés Roccatagliata vuelve a ENAP: se convertirá en el nuevo presidente de la estatal tras polémica salida de Cristián Muga",
       "link": "http://www.df.cl/empresas/energia/andres-roccatagliata-vuelve-a-enap-se-convertira-en-el-nuevo-presidente-de",
-      "fecha": "Tue, 29 Dec 2026 16:38:18 GMT",
+      "fecha": "Tue, 29 Dec 2026 23:58:46 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "CEO de Empresas Copec: \"Aspiramos a que el 2027 sea el año en que el empleo se convierta en una prioridad compartida, con un acuerdo amplio y metas concretas\"",
-      "link": "http://www.df.cl/empresas/energia/ceo-de-empresas-copec-aspiramos-a-que-el-2027-sea-el-ano-en-que-el-empleo",
-      "fecha": "Tue, 29 Dec 2026 16:06:06 GMT",
+      "titulo": "EFE Sur operará trenes dobles para servicios del Biotrén duplicando capacidad en hora punta a 1.500 pasajeros por viaje",
+      "link": "http://www.df.cl/regiones/biobio/empresas/efe-sur-operara-trenes-dobles-para-servicios-del-biotren-a-partir-de-julio",
+      "fecha": "Tue, 29 Dec 2026 23:48:14 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Bolsa chilena se estabiliza en medio de la calma de los mercados globales a medida en que se acerca el término del 2026",
-      "link": "http://www.df.cl/mercados/bolsa-monedas/bolsas-hoy-g6ui7",
-      "fecha": "Tue, 29 Dec 2026 16:15:14 GMT",
+      "titulo": "Masivo corte de luz afecta a más de 85 mil clientes en Arica y CGE apunta a falla en instalaciones de Transemel",
+      "link": "http://www.df.cl/regiones/arica-y-parinacota/masivo-corte-de-luz-afecta-a-mas-de-85-mil-clientes-en-arica-y-cge-apunta-a",
+      "fecha": "Tue, 29 Dec 2026 22:41:19 GMT",
       "fuente": "Diario Financiero"
     }
   ],
   "historial": {
     "uf": [
-      {
-        "fecha": "2026-09-29",
-        "valor": 41049.01
-      },
       {
         "fecha": "2026-09-30",
         "valor": 41057.2
@@ -428,13 +424,13 @@
       {
         "fecha": "2026-12-29",
         "valor": 41662.42
+      },
+      {
+        "fecha": "2026-12-30",
+        "valor": 41662.42
       }
     ],
     "dolar": [
-      {
-        "fecha": "2026-09-29",
-        "valor": 969.7
-      },
       {
         "fecha": "2026-09-30",
         "valor": 970.46
@@ -790,13 +786,13 @@
       {
         "fecha": "2026-12-29",
         "valor": 1019.27
+      },
+      {
+        "fecha": "2026-12-30",
+        "valor": 1019.27
       }
     ],
     "tpm": [
-      {
-        "fecha": "2026-09-29",
-        "valor": 4.5
-      },
       {
         "fecha": "2026-09-30",
         "valor": 4.5
@@ -1151,15 +1147,15 @@
       },
       {
         "fecha": "2026-12-29",
+        "valor": 4.75
+      },
+      {
+        "fecha": "2026-12-30",
         "valor": 4.75
       }
     ],
     "tasa_hipotecaria": [
       {
-        "fecha": "2026-09-29",
-        "valor": 4.34
-      },
-      {
         "fecha": "2026-09-30",
         "valor": 4.34
       },
@@ -1514,16 +1510,20 @@
       {
         "fecha": "2026-12-29",
         "valor": 4.52
+      },
+      {
+        "fecha": "2026-12-30",
+        "valor": 4.52
       }
     ]
   },
   "dato_remarcable": {
-    "indicador": "dolar",
-    "nombre": "el dólar",
-    "cambio_pct": 0.4,
-    "score": 0.582,
+    "indicador": "uf",
+    "nombre": "la UF",
+    "cambio_pct": 0.0,
+    "score": 2.06,
     "modo": "zscore",
-    "valor_actual": 1019.27,
-    "fecha": "2026-12-29"
+    "valor_actual": 41662.42,
+    "fecha": "2026-12-30"
   }
 }
