@@ -1,23 +1,23 @@
 {
-  "generado": "2026-12-30T01:44:06.704225+00:00",
+  "generado": "2026-12-30T15:40:39.394336+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
       "unidad": "Pesos",
-      "valor": 41662.42,
-      "fecha": "2026-12-29T03:00:00.000Z"
+      "valor": 41670.46,
+      "fecha": "2026-12-30T03:00:00.000Z"
     },
     "dolar": {
       "nombre": "Dólar observado",
       "unidad": "Pesos",
-      "valor": 1019.27,
-      "fecha": "2026-12-29T03:00:00.000Z"
+      "valor": 1021.95,
+      "fecha": "2026-12-30T03:00:00.000Z"
     },
     "tpm": {
       "nombre": "Tasa Política Monetaria (TPM)",
       "unidad": "Porcentaje",
       "valor": 4.75,
-      "fecha": "2026-12-29T03:00:00.000Z"
+      "fecha": "2026-12-30T03:00:00.000Z"
     }
   },
   "tasa_hipotecaria": {
@@ -31,9 +31,39 @@
   },
   "titulares": [
     {
+      "titulo": "Schalper valora reducción de la tasa de desempleo y anticipa que la próxima semana gobierno presentará medidas para incentivar la ocupación",
+      "link": "http://www.df.cl/economia-y-politica/laboral-personas/ministro-schalper-valora-reduccion-de-la-tasa-de-desempleo-y-anticipa-que",
+      "fecha": "Wed, 30 Dec 2026 14:50:38 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Operadores financieros esperan una nueva alza de tasa en enero y suben proyección de inflación a 12 meses",
+      "link": "http://www.df.cl/economia-y-politica/macro/operadores-financieros-esperan-una-nueva-alza-de-tasa-en-enero-y-suben",
+      "fecha": "Wed, 30 Dec 2026 12:50:13 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Dólar abre al alza cerca de $ 1.030 en medio de leves compras globales y pese a una mejora en los términos de intercambio",
+      "link": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-7exsz",
+      "fecha": "Wed, 30 Dec 2026 14:51:39 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Acceso a la vivienda: un problema que exige mirar más allá del crédito",
+      "link": "http://www.df.cl/opinion/columnistas/acceso-a-la-vivienda-un-problema-que-exige-mirar-mas-alla-del-credito",
+      "fecha": "Tue, 29 Dec 2026 23:24:30 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
+      "titulo": "Desde edificios vecinos hasta la inseguridad del barrio: los cambios que incidirán en el avalúo de viviendas en 2027",
+      "link": "http://www.df.cl/economia-y-politica/df-tax/desde-edificios-vecinos-hasta-la-inseguridad-del-barrio-los-cambios-que",
+      "fecha": "Wed, 30 Dec 2026 09:20:37 GMT",
+      "fuente": "Diario Financiero"
+    },
+    {
       "titulo": "Los 10 proyectos inmobiliarios más grandes de Santiago que podrían beneficiarse con los cambios del gobierno a la norma",
       "link": "http://www.df.cl/empresas/construccion/los-10-proyectos-inmobiliarios-mas-grandes-de-santiago-que-podrian",
-      "fecha": "Tue, 29 Dec 2026 23:59:19 GMT",
+      "fecha": "Wed, 30 Dec 2026 10:57:51 GMT",
       "fuente": "Diario Financiero"
     },
     {
@@ -49,22 +79,10 @@
       "fuente": "Cooperativa"
     },
     {
-      "titulo": "Andrés Roccatagliata vuelve a ENAP: se convertirá en el nuevo presidente de la estatal tras polémica salida de Cristián Muga",
-      "link": "http://www.df.cl/empresas/energia/andres-roccatagliata-vuelve-a-enap-se-convertira-en-el-nuevo-presidente-de",
-      "fecha": "Tue, 29 Dec 2026 23:58:46 GMT",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "EFE Sur operará trenes dobles para servicios del Biotrén duplicando capacidad en hora punta a 1.500 pasajeros por viaje",
-      "link": "http://www.df.cl/regiones/biobio/empresas/efe-sur-operara-trenes-dobles-para-servicios-del-biotren-a-partir-de-julio",
-      "fecha": "Tue, 29 Dec 2026 23:48:14 GMT",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Masivo corte de luz afecta a más de 85 mil clientes en Arica y CGE apunta a falla en instalaciones de Transemel",
-      "link": "http://www.df.cl/regiones/arica-y-parinacota/masivo-corte-de-luz-afecta-a-mas-de-85-mil-clientes-en-arica-y-cge-apunta-a",
-      "fecha": "Tue, 29 Dec 2026 22:41:19 GMT",
-      "fuente": "Diario Financiero"
+      "titulo": "A casi un año de los incendios forestales: Inicia reconstrucción de población Ríos de Chile en Penco",
+      "link": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/30/a-casi-un-ano-de-los-incendios-forestales-inicia-reconstruccion-de-poblacion-rios-de-chile-en-penco.shtml",
+      "fecha": "Wed, 30 Dec 2026 15:15:03 +0000",
+      "fuente": "BioBioChile"
     }
   ],
   "historial": {
@@ -427,7 +445,7 @@
       },
       {
         "fecha": "2026-12-30",
-        "valor": 41662.42
+        "valor": 41670.46
       }
     ],
     "dolar": [
@@ -789,7 +807,7 @@
       },
       {
         "fecha": "2026-12-30",
-        "valor": 1019.27
+        "valor": 1021.95
       }
     ],
     "tpm": [
@@ -1518,12 +1536,12 @@
     ]
   },
   "dato_remarcable": {
-    "indicador": "uf",
-    "nombre": "la UF",
-    "cambio_pct": 0.0,
-    "score": 2.06,
+    "indicador": "dolar",
+    "nombre": "el dólar",
+    "cambio_pct": 0.26,
+    "score": 0.342,
     "modo": "zscore",
-    "valor_actual": 41662.42,
+    "valor_actual": 1021.95,
     "fecha": "2026-12-30"
   }
 }
