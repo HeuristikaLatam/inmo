@@ -1,5 +1,5 @@
 {
-  "generado": "2027-01-01T17:13:39.847705+00:00",
+  "generado": "2027-01-02T01:00:10.365336+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
@@ -35,36 +35,32 @@
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Los Bronces: Gobierno reporta 18 medidas de mitigación terminadas y descarta nuevas filtraciones en la faena",
-      "link": "http://www.df.cl/empresas/mineria/los-bronces-gobierno-reporta-18-medidas-de-mitigacion-terminadas-y",
-      "fecha": "Fri, 01 Jan 2027 16:12:07 GMT",
+      "titulo": "El peso argentino, la moneda \"igual a un dólar\" que en la actualidad no alcanza ni para migajas de pan",
+      "link": "https://www.biobiochile.cl/noticias/internacional/america-latina/2027/01/01/el-peso-argentino-la-moneda-igual-a-un-dolar-que-en-la-actualidad-no-alcanza-ni-para-migajas-de-pan.shtml",
+      "fecha": "Fri, 01 Jan 2027 22:39:53 +0000",
+      "fuente": "BioBioChile"
+    },
+    {
+      "titulo": "EEUU e Israel lanzan nuevos ataques aéreos contra Irán tras meses de tregua",
+      "link": "http://www.df.cl/internacional/politica/eeuu-e-israel-lanzan-nuevos-ataques-aereos-contra-iran-tras-meses-de-tregua",
+      "fecha": "Sat, 02 Jan 2027 00:02:47 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "Tarifas eléctricas bajarán 4,6% en promedio desde enero, pero dos regiones registrarán alzas",
-      "link": "http://www.df.cl/empresas/energia/tarifas-electricas-bajaran-4-6-en-promedio-desde-enero-pero-dos-regiones",
-      "fecha": "Fri, 01 Jan 2027 14:49:15 GMT",
+      "titulo": "Las alternativas que tiene Chile ante los nuevos aranceles de Trump al cobre",
+      "link": "http://www.df.cl/senal-df/factor-economico/las-alternativas-que-tiene-chile-ante-los-nuevos-aranceles-de-trump-al",
+      "fecha": "Fri, 01 Jan 2027 21:54:08 GMT",
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "EEUU sube los aranceles a los automóviles canadienses y China amenaza con represalias por la prohibición de sus vehículos",
-      "link": "http://www.df.cl/internacional/economia/eeuu-sube-los-aranceles-a-los-automoviles-canadienses-y-china-amenaza-con",
-      "fecha": "Fri, 01 Jan 2027 12:48:19 GMT",
-      "fuente": "Diario Financiero"
-    },
-    {
-      "titulo": "Las mejores y peores inversiones de 2026",
-      "link": "http://www.df.cl/senal-df/senales-financieras/las-mejores-y-peores-inversiones-de-2026",
-      "fecha": "Fri, 01 Jan 2027 11:10:32 GMT",
+      "titulo": "Trump prepararía nuevos ataques contra Cuba e Irán",
+      "link": "http://www.df.cl/internacional/trump-prepararia-nuevos-ataques-contra-cuba-e-iran",
+      "fecha": "Fri, 01 Jan 2027 22:34:06 GMT",
       "fuente": "Diario Financiero"
     }
   ],
   "historial": {
     "uf": [
-      {
-        "fecha": "2026-10-02",
-        "valor": 41073.57
-      },
       {
         "fecha": "2026-10-03",
         "valor": 41081.76
@@ -420,13 +416,13 @@
       {
         "fecha": "2027-01-01",
         "valor": 41686.55
+      },
+      {
+        "fecha": "2027-01-02",
+        "valor": 41686.55
       }
     ],
     "dolar": [
-      {
-        "fecha": "2026-10-02",
-        "valor": 983.84
-      },
       {
         "fecha": "2026-10-03",
         "valor": 983.84
@@ -782,13 +778,13 @@
       {
         "fecha": "2027-01-01",
         "valor": 1021.95
+      },
+      {
+        "fecha": "2027-01-02",
+        "valor": 1021.95
       }
     ],
     "tpm": [
-      {
-        "fecha": "2026-10-02",
-        "valor": 4.5
-      },
       {
         "fecha": "2026-10-03",
         "valor": 4.5
@@ -1143,6 +1139,10 @@
       },
       {
         "fecha": "2027-01-01",
+        "valor": 4.75
+      },
+      {
+        "fecha": "2027-01-02",
         "valor": 4.75
       }
     ],
@@ -1512,10 +1512,10 @@
   "dato_remarcable": {
     "indicador": "uf",
     "nombre": "la UF",
-    "cambio_pct": 0.02,
-    "score": 0.334,
+    "cambio_pct": 0.0,
+    "score": 2.059,
     "modo": "zscore",
     "valor_actual": 41686.55,
-    "fecha": "2027-01-01"
+    "fecha": "2027-01-02"
   }
 }
