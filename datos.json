@@ -1,11 +1,11 @@
 {
-  "generado": "2027-01-02T01:46:23.133221+00:00",
+  "generado": "2027-01-02T14:58:19.181189+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
       "unidad": "Pesos",
-      "valor": 41686.55,
-      "fecha": "2027-01-01T03:00:00.000Z"
+      "valor": 41694.59,
+      "fecha": "2027-01-02T03:00:00.000Z"
     },
     "dolar": {
       "nombre": "Dólar observado",
@@ -35,15 +35,15 @@
       "fuente": "Diario Financiero"
     },
     {
-      "titulo": "El peso argentino, la moneda \"igual a un dólar\" que en la actualidad no alcanza ni para migajas de pan",
-      "link": "https://www.biobiochile.cl/noticias/internacional/america-latina/2027/01/01/el-peso-argentino-la-moneda-igual-a-un-dolar-que-en-la-actualidad-no-alcanza-ni-para-migajas-de-pan.shtml",
-      "fecha": "Fri, 01 Jan 2027 22:39:53 +0000",
-      "fuente": "BioBioChile"
+      "titulo": "Irán amenaza terminales petroleras del Golfo y paralización de embarques en Qatar eleva la tensión sobre el mercado energético",
+      "link": "http://www.df.cl/internacional/iran-amenaza-terminales-petroleras-del-golfo-y-paralizacion-de-embarques-en",
+      "fecha": "Sat, 02 Jan 2027 12:35:09 GMT",
+      "fuente": "Diario Financiero"
     },
     {
-      "titulo": "EEUU e Israel reanudan los ataques contra Irán y reavivan el riesgo sobre la energía",
+      "titulo": "EEUU e Israel intensifican ofensiva contra Irán y Teherán responde con ataques a bases estadounidenses y países del Golfo",
       "link": "http://www.df.cl/internacional/politica/eeuu-e-israel-lanzan-nuevos-ataques-aereos-contra-iran-tras-meses-de-tregua",
-      "fecha": "Sat, 02 Jan 2027 01:15:32 GMT",
+      "fecha": "Sat, 02 Jan 2027 12:06:14 GMT",
       "fuente": "Diario Financiero"
     },
     {
@@ -419,7 +419,7 @@
       },
       {
         "fecha": "2027-01-02",
-        "valor": 41686.55
+        "valor": 41694.59
       }
     ],
     "dolar": [
@@ -1512,10 +1512,10 @@
   "dato_remarcable": {
     "indicador": "uf",
     "nombre": "la UF",
-    "cambio_pct": 0.0,
-    "score": 2.059,
+    "cambio_pct": 0.02,
+    "score": 0.332,
     "modo": "zscore",
-    "valor_actual": 41686.55,
+    "valor_actual": 41694.59,
     "fecha": "2027-01-02"
   }
 }
